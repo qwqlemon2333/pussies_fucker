@@ -1,27 +1,19 @@
 proxies:
-  - name: "@rayhub_ir-0626-7"
+  - name: ProxyRift-139
     type: hysteria2
-    server: 103.251.167.168
+    server: 132.243.167.204
     port: 443
-    password: gdubbi2zb6gdp0c8
     udp: true
-    sni: gettestin.xxee.ru
-    obfs: salamander
-    obfs-password: 2a7e8084206388f4
-  - name: "EST-#2"
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    tls: true
+    servername: ch.alderfield.apruxdomain.xyz
+  - name: "DEU-#19"
     type: hysteria2
-    server: 13.143.239.127
+    server: 135.126.21.107
     port: 443
-    password: 2a0fc918-9c61-451b-a9ad-e8f796e70f52
+    password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
     udp: true
-    sni: nl1.obxodvpn.us
-  - name: "SGP-#2"
-    type: hysteria2
-    server: 13.229.50.232
-    port: 443
-    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-    udp: true
-    sni: www.bing.com
+    sni: de2-balance.rezproffx.ru
   - name: "@OutlineReleasedKey-#3"
     type: hysteria2
     server: 136.148.83.69
@@ -29,45 +21,46 @@ proxies:
     password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
     udp: true
     sni: szqbx-ru-77dc.my-fade.cloud
-  - name: 88@oneclickvpnkeys
+  - name: 84@oneclickvpnkeys
     type: hysteria2
-    server: 143.246.136.159
+    server: 144.31.93.173
     port: 443
-    password: 67a1454f-5a95-4e30-9723-1ffcbe7e97f9
+    password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
     udp: true
-    sni: taga2.api3-max.ru
-  - name: ProxyRift-206
+    sni: germany1.h2corp.local
+  - name: ProxyRift-035
     type: hysteria2
-    server: 153.52.144.31
+    server: 147.45.126.191
     port: 443
     udp: true
-    password: 00e78e31-8898-4bb9-a772-98338e9721c5
+    password: ab92c3c2-8ffa-4818-a54b-d901b00e348b
     tls: true
-    servername: netherlands.b240i4.apruxdomain.site
-  - name: ProxyRift-1878
+    servername: barnaul.autorazbor.org
+  - name: AUS-2
     type: hysteria2
-    server: 156.246.93.237
+    server: 152.67.115.203
     port: 443
+    password: 633bc3be486b646190661ac2387c150a
     udp: true
-    password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
-    tls: true
-    servername: jpk.wentibuxiaobuda.xyz
-  - name: "@filembad-#1"
+    sni: www.bing.com
+    obfs: salamander
+    obfs-password: 850a3fb1cd33a28f12d837578ae1a2e7
+  - name: "[-]-@Cfox_SerVer-#1"
     type: hysteria2
     server: 162.249.125.133
     port: 443
     password: QCgqi_I4EkV8UR-OgQ_tG4EnVTEVvIyR2GgRBzrIn2s
     udp: true
     sni: hy2-new.aspidnet.xyz
-    obfs: salamander
-    obfs-password: c1b4086fea89914496c7e10967a419216566
-  - name: 172.87.24.53
+  - {name: SS44-060, type: hysteria2, server: 172.87.24.53, port: 8443}
+  - name: ProxyRift-083
     type: hysteria2
-    server: 172.87.24.53
-    port: 8443
-    password: fce629d692a7b1ad71a17dae29d8b3c6
+    server: 177.202.65.183
+    port: 443
     udp: true
-    sni: hy2k2p.local
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    tls: true
+    servername: fi.alderfield.apruxdomain.xyz
   - name: hysteria2-1854026574
     type: hysteria2
     server: 178.17.58.55
@@ -75,7 +68,7 @@ proxies:
     password: M2NbFywBXjS9Ova8SgqRrQkp
     udp: true
     sni: de-tg.fastlanehosting.ru
-  - name: "Telegram@vpnjey-#1,"
+  - name: "Channel-:-@Daily_Configs-#1"
     type: hysteria2
     server: 179.61.138.145
     port: 443
@@ -84,52 +77,51 @@ proxies:
     sni: de2.jey.cc.cd
     obfs: salamander
     obfs-password: Telegram@vpnjey
-  - name: "@VPsave"
+  - name: "@V2rayNPVTConfig-#4"
+    type: hysteria2
+    server: 185.151.243.186
+    port: 443
+    password: be986553-5976-0001-9209-3050366e40d1
+    udp: true
+    sni: piodr-ru-74sel.my-fade.cloud
+  - name: "#1"
     type: hysteria2
     server: 185.156.44.99
     port: 443
     password: gf1
     udp: true
-    sni: speedtest.tinkoff.ru
-  - name: EPODONIOS
+    sni: www.amazon.com
+  - name: "@V2rayNPVTConfig-#1"
     type: hysteria2
-    server: 194.180.188.97
-    port: 8443
-    password: dsfa_k0123WFzerrf_kZ3490VNb03J_m30_s
-    udp: true
-    sni: keyhop-offshore.roxa.org
-  - name: 194.238.79.214
-    type: hysteria2
-    server: 194.238.79.214
+    server: 188.68.216.27
     port: 443
-    password: 1060.d00e8cdf703966d08413ee98
+    password: 49b5c86a-fbfc-0001-82af-171a932d04e7
     udp: true
-    sni: is.nxs-cloud.online
+    sni: qtuod-ru-56sel.fade.mom
   - name: NL-U0001F1F3U0001F1F1-@Raydikalx-432B4C
     server: 195.133.24.124
     port: 443
     type: hysteria2
     password: OD6gGbGU9a
     sni: hys26.wba-pn.ru
-  - name: "Join->@ATLAS_V2VPN432"
+  - name: DE-@VPNine1
     type: hysteria2
-    server: 2.26.49.16
+    server: 198.13.140.193
     port: 443
-    password: 653m8mmiy7048p0f
+    password: 59018379-d5df-4314-ab23-df0e838d7953
     udp: true
-    sni: social.klipp.su
+    sni: efa11.lumariqis.com
     obfs: salamander
-    obfs-password: 3sv5vpdl9xr84lyb
-  - name: FI_22.1MB/s
+    obfs-password: litevpn
+  - name: ProxyRift-036
     type: hysteria2
-    server: 2.26.97.21
-    port: 8443
-    password: 653m8mmiy7048p0f
+    server: 2.26.6.2
+    port: 443
     udp: true
-    sni: musicclips.videolinks.ru
-    obfs: salamander
-    obfs-password: 8zzng75tz4tf82pj
-  - name: "t.me/bigAVPN-#1"
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    tls: true
+    servername: pl.alderfield.apruxdomain.xyz
+  - name: ConfigV2RayNG
     type: hysteria2
     server: 2.27.249.79
     port: 443
@@ -144,29 +136,23 @@ proxies:
     type: hysteria2
     password: oCYFcbOo8s
     sni: hys22.wba-pn.ru
-  - name: hysteria2-2068862789
+  - name: ProxyRift-066
+    type: hysteria2
+    server: 201.58.182.202
+    port: 443
+    udp: true
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    tls: true
+    servername: nl.alderfield.apruxdomain.xyz
+  - name: ProxyRift-445
     type: hysteria2
     server: 209.33.171.73
     port: 443
+    udp: true
     password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
-    udp: true
-    sni: counterorder.newbuzideas.org
-  - name: 99@oneclickvpnkeys
-    type: hysteria2
-    server: 23.94.78.254
-    port: 443
-    password: 8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6
-    udp: true
-    sni: dl2.yuanshicheng.com
-  - name: Telegram@vpnjey
-    type: hysteria2
-    server: 31.76.27.23
-    port: 443
-    password: Telegram
-    udp: true
-    sni: de.vpnjey.store
-    obfs: salamander
-    obfs-password: Telegram@vpnjey
+    tls: true
+    servername: counterorder.newbuzideas.org
+  - {name: SS44-026, type: hysteria2, server: 23.94.78.254, port: 443}
   - name: "@confiig_hub"
     type: hysteria2
     server: 31.76.80.69
@@ -176,67 +162,31 @@ proxies:
     sni: fiproxy1.lockdwn.com
     obfs: salamander
     obfs-password: uw9b2qq5rx
-  - name: 31.77.156.33
+  - name: ProxyRift-146
     type: hysteria2
-    server: 31.77.156.33
+    server: 48.102.142.245
     port: 443
-    password: 1060.d00e8cdf703966d08413ee98
     udp: true
-    sni: edge-c6.fastengop.online
-  - name: "@vmesskhodam"
-    type: hysteria2
-    server: 37.156.46.29
-    port: 443
-    password: Masir_Sefid
-    udp: true
-    sni: api.masir-sefid-1.my
-    obfs: salamander
-    obfs-password: Masir_Sefid
-  - name: "USA-#1"
-    type: hysteria2
-    server: 45.86.74.193
-    port: 443
-    password: 3a17ce52-4547-45aa-9820-a7d03ad5faca
-    udp: true
-    sni: media.embrofree.org
-  - name: 46.229.243.141
-    type: hysteria2
-    server: 46.229.243.141
-    port: 8080
-    password: s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z
-    udp: true
-    sni: grape-turbo-fr.roxa.org
-  - name: 79@oneclickvpnkeys
-    type: hysteria2
-    server: 46.247.41.120
-    port: 443
-    password: 8fb328f0-d8e0-4b11-a6db-3dadfc4f02a3
-    udp: true
-    sni: kz03hy01.tcp-reset-club.net
-  - name: 32@oneclickvpnkeys
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    tls: true
+    servername: fi-reserv.alderfield.apruxdomain.xyz
+  - name: 18@oneclickvpnkeys
     type: hysteria2
     server: 5.129.235.85
     port: 443
     password: gf1
     udp: true
     sni: www.linux.com
-  - name: NL_12.8MB/s
-    type: hysteria2
-    server: 5.255.102.165
-    port: 443
-    password: LzMWgm6LaNWCm11bFTbynDPq2TqQj03t
-    udp: true
-    sni: www.microsoft.com
-  - name: 33@oneclickvpnkeys
+  - name: "@V2rayNPVTConfig-#1-2"
     type: hysteria2
     server: 51.15.16.68
     port: 443
-    password: capadm54312235
+    password: capadmae6e0190
     udp: true
     sni: vpn.local
     obfs: salamander
-    obfs-password: ypvL8T4HFIBLoH8q
-  - name: 11@oneclickvpnkeys
+    obfs-password: HVD1C0uyo38mMz8B
+  - name: 91@oneclickvpnkeys
     type: hysteria2
     server: 51.15.19.206
     port: 8443
@@ -245,68 +195,59 @@ proxies:
     sni: sni-here.com
     obfs: salamander
     obfs-password: HysteriaHowdy
-  - name: ",-Paris-[BL]"
+  - name: =-@xx
     type: hysteria2
     server: 62.210.124.146
     port: 22000
     password: dongtaiwang.com
     udp: true
     sni: www.microsoft.com
-  - name: 89@oneclickvpnkeys
+  - name: hysteria2-1832764823
     type: hysteria2
     server: 66.94.121.46
     port: 443
-    password: gf1
+    password: "gf1:gfhysteria2024"
     udp: true
     sni: www.broadcom.com
-  - name: "USA-#11"
-    type: hysteria2
-    server: 6da2289f-tmm5c0-tpmc23-1s3lb.los.hyhuawei.com
-    port: 443
-    password: fbf91120-50ba-11ef-a203-f23c91cfbbc9
-    udp: true
-    sni: 6da2289f-tmm5c0-tpmc23-1s3lb.los.hyhuawei.com
   - name: hysteria2-1828371120
     type: hysteria2
     server: 8.209.247.109
     port: 443
     password: usqmqUKJFIlCmvkCNSY64L3k
     udp: true
-  - name: 141447-Telegram-=-t.me/S
+  - name: EPODONIOS
     type: hysteria2
-    server: 82.22.41.125
-    port: 443
-    password: 2b5f7fc3d38f4798a0f62d4ef8876528
+    server: 82.117.87.248
+    port: 8443
+    password: 71cada65-d23e-418c-88e4-a06188d14689
     udp: true
-    sni: pl6.lckdwn.ru
-    obfs: salamander
-    obfs-password: 1yvnm8sv41
-  - name: "#1"
+    sni: de-two.quiet-rogue.site
+  - name: "#2"
     type: hysteria2
     server: 85.209.157.177
     port: 8080
     password: dsmO0439gj_nX942GJRE_9j39fbcxv52_R
     udp: true
     sni: hopp-transit.1cooldns.com
-  - name: 28@exclavevpn
+  - name: 156888-Telegram-=-t.me/S
     type: hysteria2
-    server: 85.8.201.247
+    server: 87.239.111.109
     port: 443
-    password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+    password: hysteria2_fastlane_f6dt3q19m
     udp: true
-    sni: cdn.mornismp.ru
-  - name: DE-@VPNine1
+    sni: ru2.h.smartaisupport.ru
+  - name: "@VPsave-#1"
     type: hysteria2
     server: 94.249.225.71
     port: 443
     password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
     udp: true
     sni: nl2.nuvoryxdata.com
-  - name: Tele
+  - name: "@FreakConfig"
     type: hysteria2
-    server: assets.gateway-stream.com
+    server: 95.217.96.131
     port: 52000
-    password: ik0zt621uw9iqvsi
+    password: m3bqxk03mg221yi2
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
@@ -314,40 +255,92 @@ proxies:
   - name: "FI-@VPNine1-#1"
     type: hysteria2
     server: assets.gateway-stream.com
-    port: 52008
-    password: elknam6l7izf3z71
+    port: 52000
+    password: kjq3gpn1xom1ted9
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
-    obfs-password: 93lc6r07zfx4crct
-  - name: dc-udp--Czech-Republic-Pragu
+    obfs-password: gu74jg3ym0e21zco
+  - name: FI-@VPNine1
     type: hysteria2
     server: assets.gateway-stream.com
-    port: 52020
-    password: 3ff7b2e75ce84d05ae16572b60a9b707
+    port: 52002
+    password: elknam6l7izf3z71
+    udp: true
+    obfs: salamander
+    obfs-password: ielzukpwth087afx
+  - name: "@filembad-#3"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52004
+    password: 4z2oldt85p494bgb
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
-    obfs-password: kkh2qmrbxmh8h22a
-  - name: 141127-Telegram-=-t.me/S
+    obfs-password: mczdcsrottar7v8t
+  - name: "@v2ray313"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52009
+    password: t8t2qojzsykqazfu
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: kf1lypzqidy6pimt
+  - name: "@filembad-#7"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52010
+    password: 4z2oldt85p494bgb
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: ntygj5lde0e7tm1m
+  - name: "@filembad-#12"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52015
+    password: 4z2oldt85p494bgb
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: jguj75v4supsi4fm
+  - name: "FI-@VPNine1-#8"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52016
+    password: 4z2oldt85p494bgb
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: fsc92dsh321o5h3r
+  - name: "@v2ray_configs_poolFinl...-#1"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52018
+    password: t8t2qojzsykqazfu
+    udp: true
+    obfs: salamander
+    obfs-password: 53cgqwhojoxri5lr
+  - name: "FI-@VPNine1-#7"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52019
+    password: t8t2qojzsykqazfu
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: 3edox66dvnvwdyop
+  - name: "@Daily_Configs-#2"
     type: hysteria2
     server: assets.gateway-stream.com
     port: 52021
-    password: 3ff7b2e75ce84d05ae16572b60a9b707
+    password: xbr3ppxk7rv068c4
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
     obfs-password: mtg2vchyir6la3et
-  - name: "FI-@VPNine1-#6"
-    type: hysteria2
-    server: assets.gateway-stream.com
-    port: 52022
-    password: 3ff7b2e75ce84d05ae16572b60a9b707
-    udp: true
-    sni: assets.gateway-stream.com
-    obfs: salamander
-    obfs-password: 1wcfqg6gwoyxlplo
-  - name: "[-]-@Cfox_SerVer-#3"
+  - name: "@Daily_Configs-#3"
     type: hysteria2
     server: assets.gateway-stream.com
     port: 52023
@@ -356,7 +349,7 @@ proxies:
     sni: assets.gateway-stream.com
     obfs: salamander
     obfs-password: detgimgm8qh8i2g2
-  - name: "@vmesskhodam-2"
+  - name: assets.gateway-stream.com
     type: hysteria2
     server: assets.gateway-stream.com
     port: 52025
@@ -365,37 +358,56 @@ proxies:
     sni: assets.gateway-stream.com
     obfs: salamander
     obfs-password: iknjsvsjagi449mm
-  - name: "@freenettirFinlandHel...-#2"
+  - name: "@filembad-#20"
     type: hysteria2
     server: assets.gateway-stream.com
-    port: 52026
-    password: t8t2qojzsykqazfu
+    port: 52028
+    password: 4z2oldt85p494bgb
     udp: true
+    sni: assets.gateway-stream.com
     obfs: salamander
-    obfs-password: d6pv15sghiq1onts
-  - name: "N"
+    obfs-password: ouj48apgfcguvwc5
+  - name: "FI-@VPNine1-#12"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52030
+    password: 3ff7b2e75ce84d05ae16572b60a9b707
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: x5y77oxwfcl868u3
+  - name: "@filembad-#26"
     type: hysteria2
     server: assets.gateway-stream.com
     port: 52050
-    password: k1dom6dyqelryllv
+    password: 4z2oldt85p494bgb
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
     obfs-password: gv77dpwof5y7lm3n
-  - name: "Tele...-#5"
+  - name: "@filembad-#28"
     type: hysteria2
     server: assets.gateway-stream.com
-    port: 52051
-    password: ik0zt621uw9iqvsi
+    port: 52056
+    password: 4z2oldt85p494bgb
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
-    obfs-password: l6l4n5a0q9epnr5k
-  - name: NeTMeli@prrofile_purple
+    obfs-password: pha76a5o7ormjepb
+  - name: "@Nexus_Panell"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52057
+    password: t8t2qojzsykqazfu
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: auw7lhtk2kxyq4g9
+  - name: "@IRan_V2ray1-VIP15"
     type: hysteria2
     server: assets.gateway-stream.com
     port: 52060
-    password: 84eyebdtl3tcbssn
+    password: 4z2oldt85p494bgb
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
@@ -409,188 +421,161 @@ proxies:
     sni: assets.gateway-stream.com
     obfs: salamander
     obfs-password: fd3olglr2bmimgje
-  - name: "FI-@VPNine1-#6-2"
+  - name: 145205-Telegram-=-t.me/S
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52062
+    password: t8t2qojzsykqazfu
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: hg7rfvz151ftjh0w
+  - name: "FI-@VPNine1-#1-2"
     type: hysteria2
     server: assets.gateway-stream.com
     port: 52068
-    password: 544a7fdaa05a4dbe868288f8a9fb023c
+    password: d86efa900c2f4bb6bde662f1ef6413b8
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
     obfs-password: ene2f0oo4n8i3inf
-  - name: "@v2rayng_Fast"
+  - name: "@filembad-#33"
     type: hysteria2
     server: assets.gateway-stream.com
-    port: 52086
-    password: kjq3gpn1xom1ted9
+    port: 52074
+    password: 4z2oldt85p494bgb
     udp: true
     sni: assets.gateway-stream.com
     obfs: salamander
-    obfs-password: dscbu47eev49tv84
+    obfs-password: 78mszx8jbd3mfivf
+  - name: "@filembad-#36"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52077
+    password: 4z2oldt85p494bgb
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: tbr67i9x0xqtlza1
+  - name: "@filembad-#38"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52079
+    password: 4z2oldt85p494bgb
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: gazf7r9a0d4hc5nz
+  - name: "@filembad-#41"
+    type: hysteria2
+    server: assets.gateway-stream.com
+    port: 52083
+    password: 4z2oldt85p494bgb
+    udp: true
+    sni: assets.gateway-stream.com
+    obfs: salamander
+    obfs-password: 6e232hr6a65ce4xg
+  - name: ProxyRift-040
+    type: hysteria2
+    server: barnaul.autorazbor.org
+    port: 443
+    udp: true
+    password: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+    tls: true
+    servername: barnaul.autorazbor.org
+    alpn:
+    - h3
+  - name: ch.alderfield.apruxdomain.xyz
+    type: hysteria2
+    server: ch.alderfield.apruxdomain.xyz
+    port: 443
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    udp: true
+    sni: ch.alderfield.apruxdomain.xyz
   - name: hysteria2-1832765996
     type: hysteria2
     server: de-tg.fastlanehosting.ru
     port: 443
     password: M2NbFywBXjS9Ova8SgqRrQkp
     udp: true
-  - name: DE
+  - name: "JPN-#1"
     type: hysteria2
-    server: de1.apexvpn.space
+    server: edge.hankli1214.xyz
     port: 443
-    password: dffb4c3d-1e84-4938-8881-cad917e8efb2
+    password: 02df03e3-3029-4c95-bffe-8f211b480672
     udp: true
-    sni: de1.apexvpn.space
-  - name: fi1.obxodvpn.us
-    type: hysteria2
-    server: fi1.obxodvpn.us
-    port: 443
-    password: 146d567c-6335-4e63-a8aa-7ec068642440
-    udp: true
-    sni: fi1.obxodvpn.us
-  - name: 76@oneclickvpnkeys
-    type: hysteria2
-    server: hy2-new.aspidnet.xyz
-    port: 443
-    password: QCgqi_I4EkV8UR-OgQ_tG4EnVTEVvIyR2GgRBzrIn2s
-    udp: true
-    sni: hy2-new.aspidnet.xyz
+    sni: hank.hankli1214.xyz
     obfs: salamander
-    obfs-password: c1b4086fea89914496c7e10967a419216566
-  - name: NL-@VPNine1
+    obfs-password: salamander
+  - name: 95@oneclickvpnkeys
     type: hysteria2
-    server: hysteria.udpgw.com
-    port: 8443
-    password: HowdyHysteria2023w0W
-    udp: true
-    sni: sni-here.com
-    obfs: salamander
-    obfs-password: HysteriaHowdy
-  - name: TW_24.5MB/s
-    type: hysteria2
-    server: k8i4gd320.d33tqmk.cc
-    port: 20002
-    password: 1dcc3b89-0b45-3908-9120-19741361d55d
-    udp: true
-    sni: f132cdn-tw.ckpfef.top
-    obfs: salamander
-    obfs-password: 1ol3tasb90
-  - name: hysteria2-1005580180
-    type: hysteria2
-    server: labs.frkn.org
+    server: f452bbe9-tmm5c0-tpda83-1lkbs.los.hyhuawei.com
     port: 443
-    password: 3b8c82ed-fe66-472d-915e-034ccb57103f
+    password: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
     udp: true
-    sni: labs.frkn.org
-  - name: 89@oneclickvpnkeys-2
+    sni: f452bbe9-tmm5c0-tpda83-1lkbs.los.hyhuawei.com
+  - name: "#3"
     type: hysteria2
-    server: musicclips.videolinks.ru
-    port: 8443
-    password: 22j0d00lev7mq0yv
-    udp: true
-    sni: musicclips.videolinks.ru
-    obfs: salamander
-    obfs-password: 8zzng75tz4tf82pj
-  - name: "@OutlineReleasedKey-#8"
-    type: hysteria2
-    server: n42.neproxy.net
+    server: faq.wwwinternetvideo.click
     port: 443
-    password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf
+    password: sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX
     udp: true
-    sni: n34.neproxy.net
-  - name: pixelcast.wwwinternetvideo.click
+    sni: cabinet.wwwinternetvideo.click
+  - name: ProxyRift-051
     type: hysteria2
-    server: pixelcast.wwwinternetvideo.click
+    server: fi-reserv.alderfield.apruxdomain.xyz
     port: 443
-    password: 2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o
     udp: true
-    sni: pixelcast.wwwinternetvideo.click
-  - name: 69@oneclickvpnkeys
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    tls: true
+    servername: fi-reserv.alderfield.apruxdomain.xyz
+    alpn:
+    - h3
+  - name: ProxyRift-056
     type: hysteria2
-    server: s5.libertyrunet.store
+    server: fi.alderfield.apruxdomain.xyz
     port: 443
-    password: 307ee0e53ea04dfd86a7f2f9fcd53844
     udp: true
-    sni: s5.libertyrunet.store
-  - name: US_33.1MB/s
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    tls: true
+    servername: fi.alderfield.apruxdomain.xyz
+    alpn:
+    - h3
+  - name: FI@wxgqlfx221
     type: hysteria2
-    server: us3.dexlos.com
-    port: 20450
-    password: ABBB1AFA-AD9F-4EF9-9AEE-47C43557557D
-    udp: true
-    obfs: salamander
-    obfs-password: xK9mN2pLq5vR8wB3
-  - name: 13270-Telegram-=-t.me/SOSkeyNET
-    type: hysteria2
-    server: vpn-jp-001.fastervpn.world
+    server: h2.vpnushka.lol
     port: 443
-    password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+    password: 133f76fc-a5ab-463e-b46d-9587d7137e55
     udp: true
-    sni: vpn-jp-001.fastervpn.world
-  - name: 13275-Telegram-=-t.me/SOSkeyNET
-    type: hysteria2
-    server: vpn-jp-002.fastervpn.world
-    port: 443
-    password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-    udp: true
-    sni: vpn-jp-002.fastervpn.world
-  - name: "A---JP-05-TG:-@nodpai"
-    type: hysteria2
-    server: vpn-jp-010.fastervpn.world
-    port: 443
-    password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-    udp: true
-  - name: "1359"
-    type: hysteria2
-    server: vpn-jp-016.fastervpn.world
-    port: 443
-    password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-    udp: true
-    sni: vpn-jp-016.fastervpn.world
-  - name: KR_52.6MB/s
-    type: hysteria2
-    server: vpn-kr-001.fastervpn.world
-    port: 443
-    password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-    udp: true
-    sni: vpn-kr-001.fastervpn.world
-  - name: ProxyRift-1692
+    sni: h2.vpnushka.lol
+  - name: "@ghand_sheken"
     type: ss
     server: 102.133.165.160
     port: 16233
-    cipher: chacha20-ietf-poly1305
     password: Xsy8Ox4yOV3xLlpxtjzs3X
+    cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ProxyRift-1790
+  - name: ProxyRift-1690
     type: ss
     server: 102.37.156.224
     port: 443
     cipher: chacha20-ietf-poly1305
     password: aduB9HGxQHjA2SBMRjkHX6
     udp: true
-  - name: shadowsocks-2090292513
+  - name: ProxyRift-1416
+    type: ss
+    server: 103.106.228.33
+    port: 17938
+    cipher: aes-128-gcm
+    password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
+    udp: true
+  - name: ZikkOVpnBot
     type: ss
     server: 104.105.136.111
     port: 1081
     password: JGDTowVz1zQjcA3II5u6mA
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: "Uukn[]_dokng.com_d9e3a5d9"
-    type: ss
-    server: 104.128.72.119
-    port: 80
-    password: "YTE1ZWU4ZTEyZjc3YmEzZA==:NjRjZGI3OTgtZWUyMS00OA=="
-    cipher: 2022-blake3-aes-128-gcm
-    udp: true
-    plugin: gost-plugin
-    plugin-opts:
-      tls: "false"
-      host: one.local
-      mode: websocket
-      mux: "true"
-      path: /ws
-    udp-over-tcp: true
-    udp-over-tcp-version: "2"
-    x-toolall-mihomo: "true"
   - name: shadowsocks-1382489667
     type: ss
     server: 107.174.88.128
@@ -598,63 +583,56 @@ proxies:
     password: 063aee2ed1124285b5d8a8b049e24cba
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: shadowsocks-2088939980
+  - name: "@vasl_bashim"
     type: ss
     server: 107.181.155.182
     port: 1080
     password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: shadowsocks-2077881314
-    type: ss
-    server: 107.181.155.208
-    port: 2089
-    password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-    cipher: chacha20-ietf-poly1305
-    udp: true
-  - name: ProxyRift-1476
+  - name: ProxyRift-1070
     type: ss
     server: 108.181.121.170
     port: 443
     cipher: chacha20-ietf-poly1305
     password: qItG8SueYQcP
     udp: true
-  - name: ProxyRift-418
+  - name: ZikkOVpnBot-2
     type: ss
     server: 108.181.121.178
     port: 443
-    cipher: chacha20-ietf-poly1305
     password: WSyL4XTwNsdv
+    cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ProxyRift-1973
+  - name: ProxyRift-1918
     type: ss
     server: 108.181.122.170
     port: 443
     cipher: chacha20-ietf-poly1305
     password: CJmTCCx7Ltud
     udp: true
-  - name: Other_13161KB/sM003-260806
+  - name: ProxyRift-017
     type: ss
     server: 108.181.124.226
     port: 443
-    password: 6daLqV3AjUb3
     cipher: chacha20-ietf-poly1305
+    password: 6daLqV3AjUb3
     udp: true
-  - name: ProxyRift-021
+  - name: ProxyRift-001
     type: ss
     server: 108.181.133.138
     port: 443
     cipher: chacha20-ietf-poly1305
     password: H12pAAJYL
     udp: true
-  - name: ProxyRift-036
+  - name: ProxyRift-012
     type: ss
     server: 108.181.88.2
     port: 443
     cipher: chacha20-ietf-poly1305
     password: 6yzcGxLalx0T
     udp: true
-  - name: ProxyRift-020
+  - name: ProxyRift-018
     type: ss
     server: 108.181.9.202
     port: 443
@@ -668,19 +646,12 @@ proxies:
     password: EE2VWeKohIwTx6HGOo1X2p1jjNAUfRWS
     cipher: aes-128-gcm
     udp: true
-  - name: ProxyRift-375
+  - name: ZikkOVpnBot-3
     type: ss
     server: 115.161.136.145
     port: 10099
+    password: "12242"
     cipher: chacha20-ietf-poly1305
-    password: '12242'
-    udp: true
-  - name: ProxyRift-1972
-    type: ss
-    server: 129.150.59.74
-    port: 14384
-    cipher: 2022-blake3-aes-256-gcm
-    password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
     udp: true
   - name: shadowsocks-2024424092
     type: ss
@@ -689,19 +660,19 @@ proxies:
     password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: Channel
-    type: ss
-    server: 130.94.69.15
-    port: 7001
-    password: RexnBgU7EV5ADxG
-    cipher: aes-256-gcm
-    udp: true
-  - name: ProxyRift-406
+  - name: ProxyRift-069
     type: ss
     server: 134.195.198.163
     port: 443
     cipher: chacha20-ietf-poly1305
     password: PmCqK98WqhSC
+    udp: true
+  - name: ProxyRift-020
+    type: ss
+    server: 135.148.42.13
+    port: 8388
+    cipher: aes-256-gcm
+    password: itzvpn@321
     udp: true
   - name: "@NOFILTERING2"
     type: ss
@@ -710,33 +681,26 @@ proxies:
     password: SWBJ2eOCrLJk
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ProxyRift-239
+  - name: ProxyRift-1548
     type: ss
     server: 137.184.89.151
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-028
+  - name: ProxyRift-013
     type: ss
     server: 138.197.89.234
     port: 28960
     cipher: chacha20-ietf-poly1305
     password: DZRy4Q3QH0jUGfKFl2jDCZ
     udp: true
-  - name: ProxyRift-210
+  - name: ProxyRift-342
     type: ss
     server: 138.199.55.243
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: US-87
-    type: ss
-    server: 14.1.28.74
-    port: 10740
-    password: 30add54b852b21b7dd01f729d7b09471
-    cipher: aes-128-gcm
     udp: true
   - name: "@confiig_hub-2"
     type: ss
@@ -745,47 +709,33 @@ proxies:
     password: e936372a-d976-4e25-8b3b-29c1a5841e06
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ProxyRift-431
-    type: ss
-    server: 140.82.56.38
-    port: 8388
-    cipher: aes-256-gcm
-    password: iOaIXNsQXVIxwmkY
-    udp: true
-  - name: 141.95.29.163
-    type: ss
-    server: 141.95.29.163
-    port: 2083
-    password: "cOiC+3JhAXMwdGV5exnrMSorJU0Rl5qlLCbCAuDlWY4=:JTou+JSmZOAyrMLdvNBcXFm0Y9luZ/8u17ie48jQfVc="
-    cipher: 2022-blake3-aes-256-gcm
-    udp: true
-  - name: ProxyRift-049
+  - name: ProxyRift-1435
     type: ss
     server: 141.98.101.178
     port: 443
     cipher: aes-128-gcm
     password: shadowsocks
     udp: true
-  - name: ProxyRift-052
+  - name: ProxyRift-1430
     type: ss
     server: 141.98.101.179
     port: 443
     cipher: aes-128-gcm
     password: shadowsocks
     udp: true
-  - name: ProxyRift-051
+  - name: ProxyRift-1431
     type: ss
     server: 141.98.101.181
     port: 443
     cipher: aes-128-gcm
     password: shadowsocks
     udp: true
-  - name: ProxyRift-050
+  - name: "@vasl_bashim-2"
     type: ss
     server: 141.98.101.182
     port: 443
-    cipher: aes-128-gcm
     password: shadowsocks
+    cipher: aes-128-gcm
     udp: true
   - name: 142.202.48.52
     type: ss
@@ -794,14 +744,7 @@ proxies:
     password: KixLvKzwjekG00rm
     cipher: aes-256-gcm
     udp: true
-  - name: US-142.202.48.74-6882
-    type: ss
-    server: 142.202.48.74
-    port: 443
-    password: pKEW8JPByTVTLtM
-    cipher: aes-256-gcm
-    udp: true
-  - name: ProxyRift-338
+  - name: ProxyRift-1557
     type: ss
     server: 142.202.51.22
     port: 19999
@@ -871,229 +814,196 @@ proxies:
     password: XF0klw7870vXn3uQIxe19Q
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: 148.72.168.41
+  - name: shadowsocks-2079257486
     type: ss
     server: 148.72.168.41
     port: 11675
     password: GtoeG8gMOXo1U0witnzpEpQcqxOmdxFp
     cipher: aes-128-gcm
     udp: true
-  - name: ProxyRift-1717
+  - name: ProxyRift-089
     type: ss
     server: 149.104.107.41
     port: 8090
     cipher: aes-256-gcm
     password: PCnnH6SQSnfoS27
     udp: true
-  - name: PH-Manila-Shadowsocks-717ms-350
+  - name: PH-Manila-Shadowsocks-562ms-315
     type: "ss"
     server: "149.104.109.252"
     port: 8882
     cipher: "aes-256-gcm"
     password: "kDWvXYZoTBcGkC4"
     udp: true
-  - name: ProxyRift-046
-    type: ss
-    server: 149.22.87.204
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: ProxyRift-044
-    type: ss
-    server: 149.22.87.240
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: ProxyRift-045
-    type: ss
-    server: 149.22.87.241
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: ProxyRift-042
-    type: ss
-    server: 149.22.95.183
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: ProxyRift-267
+  - name: ProxyRift-1533
     type: ss
     server: 149.40.57.133
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-262
+  - name: ProxyRift-1524
     type: ss
     server: 149.40.57.134
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-013
+  - name: ProxyRift-008
     type: ss
     server: 149.40.57.135
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-088
+  - name: ProxyRift-063
     type: ss
     server: 149.40.57.138
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-379
+  - name: SG-SS-clashmeta-4A280760
     type: ss
     server: 149.88.106.73
     port: 19999
     cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    sub_tag: M003-260806
     udp: true
-  - name: ProxyRift-391
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: ProxyRift-1638
     type: ss
     server: 149.88.106.74
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-376
+  - name: ProxyRift-1637
     type: ss
     server: 149.88.107.47
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-378
+  - name: ProxyRift-1636
     type: ss
     server: 149.88.107.74
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-1971
+  - name: ProxyRift-1519
     type: ss
     server: 15.204.233.41
     port: 8882
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
     udp: true
-  - name: ProxyRift-1612
+  - name: ProxyRift-201
     type: ss
     server: 15.204.246.107
     port: 8888
     cipher: aes-256-gcm
     password: Y6R9pAtvxxzmGC
     udp: true
-  - name: ProxyRift-1830
+  - name: ProxyRift-1859
     type: ss
     server: 15.204.246.108
     port: 8881
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
     udp: true
-  - name: ProxyRift-1580
+  - name: ProxyRift-190
     type: ss
     server: 15.204.246.111
     port: 5498
     cipher: aes-256-gcm
     password: lGqs95QkFHo2NV
     udp: true
-  - name: "@ConfigV2RayNG"
+  - name: ProxyRift-1921
     type: ss
     server: 15.204.246.132
     port: 7307
-    password: FoOiGlkAA9yPEGP
     cipher: aes-256-gcm
+    password: FoOiGlkAA9yPEGP
     udp: true
-  - name: AetrisVPN
+  - name: "@ConfigV2RayNG"
     type: ss
     server: 15.204.247.124
     port: 2375
     password: faBAoD54k87UJG7
     cipher: aes-256-gcm
     udp: true
-  - name: ProxyRift-1887
+  - name: AetrisVPN
     type: ss
     server: 15.204.247.175
     port: 8008
-    cipher: aes-256-gcm
     password: XKFKl2rULjIp74
+    cipher: aes-256-gcm
     udp: true
-  - name: ProxyRift-1795
+  - name: AetrisVPN-2
     type: ss
     server: 15.204.247.206
     port: 4444
-    cipher: aes-256-gcm
     password: pKEW8JPByTVTLtM
+    cipher: aes-256-gcm
     udp: true
-  - name: ProxyRift-1750
+  - name: ProxyRift-1860
     type: ss
     server: 15.204.247.244
     port: 443
     cipher: aes-256-gcm
     password: pKEW8JPByTVTLtM
     udp: true
-  - name: ProxyRift-410
+  - name: ProxyRift-129
     type: ss
     server: 15.204.247.244
     port: 4444
     cipher: aes-256-gcm
     password: pKEW8JPByTVTLtM
     udp: true
-  - name: CA-15.235.57.6-0214
+  - name: CA-SS-clashmeta-7083B96A
+    type: ss
+    server: 15.235.121.109
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    sub_tag: M003-260806
+    udp: true
+    password: bel7vxco6e742k9y
+  - name: CA-15.235.57.6-0634
     type: ss
     server: 15.235.57.6
     port: 8080
     password: kxhnt5jtykd328cg
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ProxyRift-340
+  - name: ProxyRift-1560
     type: ss
     server: 151.241.19.29
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-339
+  - name: ProxyRift-1558
     type: ss
     server: 151.241.19.36
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: ProxyRift-1841
+  - name: ProxyRift-1049
     type: ss
     server: 152.53.1.57
     port: 8388
     cipher: chacha20-ietf-poly1305
     password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
     udp: true
-  - name: ProxyRift-041
+  - name: US-shadowsocks-738053653
     type: ss
-    server: 156.146.38.168
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: ProxyRift-040
-    type: ss
-    server: 156.146.38.169
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: ProxyRift-003
-    type: ss
-    server: 156.146.38.170
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
+    server: 154.53.60.212
+    port: 80
+    password: Nxv8ypErRfCSczD7
+    cipher: aes-256-gcm
     udp: true
   - name: SS-391-free-nodes
     type: ss
@@ -1109,26 +1019,75 @@ proxies:
     password: Vr06rU_v1vFPYeXq9zbsAA
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ProxyRift-362
+  - name: ProxyRift-1574
     type: ss
     server: 156.67.120.205
     port: 51628
     cipher: chacha20-ietf-poly1305
     password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
     udp: true
-  - name: ProxyRift-054
+  - name: SS-545-free-nodes
     type: ss
-    server: 158.173.20.171
-    port: 443
+    server: 161.129.71.148
+    port: 17913
+    password: wcjMniCODfhz26P7L2BvpEDQfhogbFTl
     cipher: aes-128-gcm
-    password: shadowsocks
     udp: true
-  - name: ProxyRift-057
+  - name: ProxyRift-1437
     type: ss
-    server: 158.173.20.208
+    server: 161.33.200.217
     port: 443
     cipher: aes-128-gcm
-    password: shadowsocks
+    password: nz5ZH0UdJ3ETvoF48hSwtxbp
+    udp: true
+  - name: 161.97.68.139
+    type: ss
+    server: 161.97.68.139
+    port: 443
+    password: 94dvoW0TdKRq
+    cipher: chacha20-ietf-poly1305
+    udp: true
+  - name: 162.251.62.31
+    type: ss
+    server: 162.251.62.31
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+  - name: ProxyRift-1565
+    type: ss
+    server: 167.17.64.175
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: ProxyRift-1561
+    type: ss
+    server: 167.17.64.22
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: ProxyRift-016
+    type: ss
+    server: 167.17.64.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 167.88.61.50
+    type: ss
+    server: 167.88.61.50
+    port: 3389
+    password: Y6R9pAtvxxzmGC
+    cipher: aes-256-gcm
+    udp: true
+  - name: 167.88.62.62
+    type: ss
+    server: 167.88.62.62
+    port: 8080
+    password: KixLvKzwjekG00rm
+    cipher: aes-256-gcm
     udp: true
   - name: trojan-760923166
     type: trojan
@@ -1818,7 +1777,7 @@ proxies:
       headers:
         Host: www.ignitelimit.com
       path: /assignment
-  - name: 104.16.174.117-443
+  - name: 104.16.174.117
     type: trojan
     server: 104.16.174.117
     port: 443
@@ -1828,8 +1787,6 @@ proxies:
     sni: www.ignitelimit.com
     network: ws
     ws-opts:
-      headers:
-        Host: www.ignitelimit.com
       path: /assignment
   - name: 104.16.174.121-443
     type: trojan
@@ -1855,9 +1812,20 @@ proxies:
     network: ws
     ws-opts:
       path: /assignment
-  - name: 104.16.174.12-443
+  - name: 104.16.174.12
     type: trojan
     server: 104.16.174.12
+    port: 443
+    password: humanity
+    udp: true
+    tls: true
+    sni: www.ignitelimit.com
+    network: ws
+    ws-opts:
+      path: /assignment
+  - name: 104.16.174.143-443
+    type: trojan
+    server: 104.16.174.143
     port: 443
     password: humanity
     udp: true
@@ -1868,18 +1836,7 @@ proxies:
       headers:
         Host: www.ignitelimit.com
       path: /assignment
-  - name: 104.16.174.143
-    type: trojan
-    server: 104.16.174.143
-    port: 443
-    password: humanity
-    udp: true
-    tls: true
-    sni: www.ignitelimit.com
-    network: ws
-    ws-opts:
-      path: /assignment
-  - name: 104.16.174.148
+  - name: 104.16.174.148-443
     type: trojan
     server: 104.16.174.148
     port: 443
@@ -1889,6 +1846,8 @@ proxies:
     sni: www.ignitelimit.com
     network: ws
     ws-opts:
+      headers:
+        Host: www.ignitelimit.com
       path: /assignment
   - name: 104.16.174.14-443
     type: trojan
@@ -1914,7 +1873,7 @@ proxies:
     network: ws
     ws-opts:
       path: /
-  - name: 104.16.174.185
+  - name: 104.16.174.185-443
     type: trojan
     server: 104.16.174.185
     port: 443
@@ -1924,6 +1883,8 @@ proxies:
     sni: www.ignitelimit.com
     network: ws
     ws-opts:
+      headers:
+        Host: www.ignitelimit.com
       path: /assignment
   - name: 104.16.174.22-443
     type: trojan
@@ -1962,7 +1923,7 @@ proxies:
     network: ws
     ws-opts:
       path: /assignment
-  - name: 104.16.174.36-443
+  - name: 104.16.174.36
     type: trojan
     server: 104.16.174.36
     port: 443
@@ -1972,16 +1933,26 @@ proxies:
     sni: www.ignitelimit.com
     network: ws
     ws-opts:
-      headers:
-        Host: www.ignitelimit.com
       path: /assignment
-  - name: 178.236.246.236
+  - name: "B---HK-06-TG:-@nodpai"
     type: tuic
-    server: 178.236.246.236
+    server: 3edd5edb-tegxs0-tqgocx-1plv4.hk2.hyhuawei.com
     port: 443
-    uuid: ee982251-246b-4c5c-b5f2-dbc43d78058e
-    password: 23fc8eecf7eab4ac
+    uuid: 28213b50-7ed5-11ee-add6-f23c91369f2d
+    password: 28213b50-7ed5-11ee-add6-f23c91369f2d
     udp: true
+    sni: 3edd5edb-tegxs0-tqgocx-1plv4.hk2.hyhuawei.com
+    alpn: ["h3"]
+    congestion-controller: bbr
+  - name: "A---US-19-TG:-@nodpai"
+    type: tuic
+    server: c6cc4413-tegxs0-tehvdy-1j0a4.sjc.oshuawei.com
+    port: 443
+    uuid: 4eedcde6-d16a-11ef-973a-f23c913c8d2b
+    password: 4eedcde6-d16a-11ef-973a-f23c913c8d2b
+    udp: true
+    sni: c6cc4413-tegxs0-tehvdy-1j0a4.sjc.oshuawei.com
+    alpn: ["h3"]
     congestion-controller: bbr
   - name: "United-States,-Secaucus-[BL]"
     type: vless
@@ -2004,7 +1975,7 @@ proxies:
     client-fingerprint: chrome
     grpc-opts:
       grpc-service-name: ""
-  - name: VLESS-@PulseConfigs-9d00f9
+  - name: USA-36
     type: vless
     server: 0.1127-05.ccwu.cc
     port: 443
@@ -2015,7 +1986,7 @@ proxies:
     network: grpc
     client-fingerprint: chrome
     grpc-opts:
-      grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+      grpc-service-name: ""
   - name: USA-2
     type: vless
     server: 0.1128-1.ggff.net
@@ -2042,7 +2013,7 @@ proxies:
       headers:
         Host: 0.I0-6.de5.neT
       path: /FbLtzaav4GSW7GPL6LUGsEkZ
-  - name: "@happ_tmn-2"
+  - name: "0162"
     type: vless
     server: 00253ex.pl11.h1clayd.shop
     port: 443
@@ -2054,18 +2025,6 @@ proxies:
     reality-opts:
       public-key: CvKoVpvx4NDm2gA2IyDMLZDCOosFw37kaA-uuux_niw
       short-id: 6fceec6035ada499
-  - name: ISR
-    type: vless
-    server: 00a70eg.il1.h1clayd.click
-    port: 443
-    uuid: adc1bb9f-9685-49f9-9d21-9607268a2bf9
-    udp: true
-    tls: true
-    servername: 00a70eg.il1.h1clayd.click
-    network: grpc
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: 6b8f273de0a8
   - name: "Russia---Unknown-01.cdnstream.win:443"
     type: vless
     server: 01.cdnstream.win
@@ -2088,23 +2047,18 @@ proxies:
       headers:
         Host: 014.ELectRoceLlCO
       path: "/eyJqdW5rIjoiQkdrUldRNHQzR2MzVHkiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560"
-  - name: ProxyRift-987
+  - name: AetrisVPN-3
     type: vless
     server: 01deb3x.us17.h1clayd.shop
     port: 443
-    udp: true
     uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    encryption: none
+    udp: true
     tls: true
     servername: 01deb3x.us17.h1clayd.shop
     client-fingerprint: ios
     reality-opts:
       public-key: _KvZowxMwXAMrM3M4oTa8pEARpwfqfHPxGUoc5qDlTo
       short-id: ce45a2d49b7ee09d
-    network: xhttp
-    xhttp-opts:
-      path: "/75a1cf27e689"
-      mode: auto
   - name: United-States---Unknown-020684g.us3.h1cl
     type: vless
     server: 020684g.us3.h1clayd.click
@@ -2120,7 +2074,7 @@ proxies:
     reality-opts:
       public-key: CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o
       short-id: 49fc8f7b5d9f71ad
-  - name: "@happ_tmn-3"
+  - name: _1201171157
     type: vless
     server: 022xw1dmczg0c6165pcla6.tomborn69.workers.dev
     port: 443
@@ -2161,7 +2115,7 @@ proxies:
       headers:
         Host: 029.electrocellco-cf-029.workers.dev
       path: "/eyJqdW5rIjoiVkszbkhyU1UxMWtoNzE5IiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOlsiNzcuMjM4LjIzMS4xNzkiLCIzMS40NC4yLjU3Il19?ed=2560"
-  - name: "@happ_tmn-4"
+  - name: Netherlands---Amsterdam-03e488t.es12.h1c
     type: vless
     server: 03e488t.es12.h1clayd.shop
     port: 443
@@ -2175,216 +2129,7 @@ proxies:
     reality-opts:
       public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
       short-id: bd35558b17a4930b
-  - name: vless-1351434248
-    type: vless
-    server: 0406.infinityconfig7.workers.dev
-    port: 2053
-    uuid: d682c8f4-e719-577e-cbe9-2e5b00000001
-    udp: true
-    tls: true
-    servername: 0406.infinityconfig7.workers.dev
-    network: ws
-    client-fingerprint: chrome
-    ws-opts:
-      headers:
-        Host: 0406.infinityconfig7.workers.dev
-      path: /
-  - name: vless-1276641926
-    type: vless
-    server: 0406.infinityconfig7.workers.dev
-    port: 443
-    uuid: d682c8f4-e719-577e-cbe9-2e5b00000000
-    udp: true
-    tls: true
-    servername: 0406.infinityconfig7.workers.dev
-    network: ws
-    ws-opts:
-      path: /fp=chrome
-  - name: Seychelles---Unknown-04535dt.us8.h1clayd
-    type: vless
-    server: 04535dt.us8.h1clayd.click
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-    tls: true
-    servername: 04535dt.us8.h1clayd.click
-    network: tcp
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-      short-id: ba2a3dce62b99092
-  - name: Germany---Frankfurt-am-Main-04535dt.us9
-    type: vless
-    server: 04535dt.us9.h1clayd.click
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-    tls: true
-    servername: 04535dt.us9.h1clayd.click
-    network: tcp
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-      short-id: ba2a3dce62b99092
-  - name: _1202151581
-    type: vless
-    server: 04b51566-9333-492b-b680-8f80752411f9.fly.dev
-    port: 443
-    uuid: 996d5cc2-defd-b038-4728-6a450d1c373a
-    udp: true
-    tls: true
-    servername: 04b51566-9333-492b-b680-8f80752411f9.fly.dev
-    network: ws
-    client-fingerprint: chrome
-    ws-opts:
-      headers:
-        Host: 04b51566-9333-492b-b680-8f80752411f9.fly.dev
-      path: /ws/996d5cc2-defd-b038-4728-6a450d1c373a
-  - name: Iran---Tehran-053fcbd4ab1babc2.web.viper
-    type: vless
-    server: 053fcbd4ab1babc2.web.vipercloud.ir
-    port: 38780
-    uuid: c224a3cc-e575-4212-9e4f-d85ec9f2085d
-    udp: true
-    tls: true
-    servername: ask.w-ert.org
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-  - name: Seychelles---Unknown-0592efg.us8.h1clayd
-    type: vless
-    server: 0592efg.us8.h1clayd.click
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-    tls: true
-    servername: 0592efg.us8.h1clayd.click
-    network: grpc
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: ""
-    reality-opts:
-      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-      short-id: bd8f712209a9c283
-  - name: 05a5f9v5a6cm563ieoye7j-8tnpd.hsysyegegry
-    type: vless
-    server: 05a5f9v5a6cm563ieoye7j-8tnpd.hsysyegegrygvvvdujhh.workers.dev
-    port: 443
-    uuid: 527451fe-ee1f-4e6f-94ca-808f055f7c9b
-    udp: true
-    tls: true
-    servername: 05a5f9v5a6cm563ieoye7j-8tnpd.hsysyegegrygvvvdujhh.workers.dev
-    network: ws
-    client-fingerprint: chrome
-    ws-opts:
-      path: /
-  - name: Netherlands---The-Netherlands-079b6et.ee
-    type: vless
-    server: 079b6et.ee5.h1clayd.shop
-    port: 443
-    uuid: 73ebb72a-e2a8-44c8-a0e3-938740a4f578
-    udp: true
-    tls: true
-    servername: 079b6et.ee5.h1clayd.shop
-    network: tcp
-    client-fingerprint: firefox
-  - name: "@happ_tmn-5"
-    type: vless
-    server: 07f602x.de27.h1clayd.lol
-    port: 443
-    uuid: edf83bb6-84c1-4430-ad1d-8d4f6c0ec81f
-    udp: true
-    tls: true
-    servername: 07f602x.de27.h1clayd.lol
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: iT6GHsKkSBkntDt-8M6Q2WAYXjnJ72A0Meg--_mvcDY
-      short-id: 693a6f7bb03362ce
-  - name: United-States---Unknown-08183979-836e-ac
-    type: vless
-    server: 08183979-836e-ac85-15db-8a5a48eae531-production-abf6.up.railway.app
-    port: 443
-    uuid: 88888888-8888-8888-8888-888888888888
-    udp: true
-    tls: true
-    servername: ansooyefilter-production-abf6.up.railway.app
-    network: ws
-    ws-opts:
-      headers:
-        Host: ansooyefilter-production-abf6.up.railway.app
-      path: /ws/08183979-836e-ac85-15db-8a5a48eae531
-  - name: Singapore---Unknown-084g2coae.sg-node.55
-    type: vless
-    server: 084g2coae.sg-node.552213.xyz
-    port: 20000
-    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    udp: true
-    tls: true
-    servername: drive.a1call.me
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: msxFgfHEJh5Mc9qYmESPNONYYuq4EAnN1unq_EXFCnU
-      short-id: c048bef5
-  - name: vless-2089233561
-    type: vless
-    server: 097653g.pl6.h1clayd.click
-    port: 443
-    uuid: 092213fb-7001-4db9-a9c7-818124d84ea9
-    udp: true
-    tls: true
-    servername: 097653g.pl6.h1clayd.click
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: W8j8uXbhRihG5Q4Wv8bIrcbKg_ppMUEizozntj4H8xY
-      short-id: 9ec497c7dfe0e956
-  - name: "@happ_tmn-6"
-    type: vless
-    server: 099bd0t.de36.h1clayd.shop
-    port: 443
-    uuid: e5d459ef-25e2-41dd-a831-99952c9f5805
-    udp: true
-    tls: true
-    servername: 099bd0t.de36.h1clayd.shop
-    network: tcp
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: itP_dMDAq_hobMA0fC4Ss40ZUa3kV_clgbGmyLdOrho
-      short-id: 48c5402f502c84b5
-  - name: Russia---Unknown-099eacg.pl7.h1clayd.cli
-    type: vless
-    server: 099eacg.pl7.h1clayd.click
-    port: 443
-    uuid: 0ab79099-18de-467b-90ff-6ae8ccf7291c
-    udp: true
-    tls: true
-    servername: 099eacg.pl7.h1clayd.click
-    network: grpc
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: ""
-    reality-opts:
-      public-key: VZY5iJTofaYXD5WJHPtpJhM_QK5ob8WbhQ9gIWL1fiM
-      short-id: 8c67c32859dbe99f
-  - name: Switzerland---Unknown-0a4ba9g.fi17.h1cla
-    type: vless
-    server: 0a4ba9g.fi17.h1clayd.shop
-    port: 443
-    uuid: 9de40432-8f2d-48ed-a140-2ca7d35ccdba
-    udp: true
-    tls: true
-    servername: 0a4ba9g.fi17.h1clayd.shop
-    network: grpc
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: f2567f97960c
-    reality-opts:
-      public-key: Z5Q3FIJZqur9up4x5cQlwlSBiSRgharb3ZqXZiiB3Ec
-      short-id: 48ee73a5f3a6e67a
-  - name: Estonia---Tallinn-0ae841g.ee3.h1clayd.cl
+  - name: "0177"
     type: vless
     server: 0ae841g.ee3.h1clayd.click
     port: 443
@@ -2393,13 +2138,13 @@ proxies:
     tls: true
     servername: 0ae841g.ee3.h1clayd.click
     network: grpc
-    client-fingerprint: edge
+    client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: c202f45df63d
     reality-opts:
       public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
       short-id: 387cae96238a0ff2
-  - name: Netherlands---Amsterdam-0d0f87t.pl9.h1cl
+  - name: "0133"
     type: vless
     server: 0d0f87t.pl9.h1clayd.click
     port: 443
@@ -2409,7 +2154,7 @@ proxies:
     servername: 0d0f87t.pl9.h1clayd.click
     network: tcp
     flow: xtls-rprx-vision
-    client-fingerprint: edge
+    client-fingerprint: firefox
     reality-opts:
       public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
       short-id: 9735c9b8cc6b0277
@@ -2437,18 +2182,6 @@ proxies:
     reality-opts:
       public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
       short-id: ""
-  - name: Netherlands---Amsterdam-0ef47cx.se4.h1cl
-    type: vless
-    server: 0ef47cx.se4.h1clayd.click
-    port: 443
-    uuid: d3863595-3afe-4a74-8305-612ab69cd21c
-    udp: true
-    tls: true
-    servername: 0ef47cx.se4.h1clayd.click
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: LZhuBYUqlo8epvzFF3tOPMZ_vjZPN1sraOYy2CKtcz4
-      short-id: 356cc54d885a4036
   - name: Hong-Kong-SAR-China---Hong-Kong-0f82a87b
     type: vless
     server: 0f82a87b-tovmo0-tou0p4-1ji20.hk2.hyhuawei.com
@@ -2476,7 +2209,7 @@ proxies:
       headers:
         Host: rubifen.adaspoloandco.com
       path: /GOrbEh
-  - name: "@happ_tmn-7"
+  - name: "@happ_tmn-2"
     type: vless
     server: 0wznu8e3ut0s.q2znzkeiurys.workers.dev
     port: 8443
@@ -2490,7 +2223,7 @@ proxies:
       headers:
         Host: 0wznu8e3ut0s.q2znzkeiurys.workers.dev
       path: /stream/PANEL_ZEUS/f277a169a331
-  - name: "[32482][AU][0][VLESS][None]"
+  - name: ":)"
     type: vless
     server: 1.0.0.0
     port: 443
@@ -2504,7 +2237,7 @@ proxies:
       headers:
         Host: vincent-jackson2021.ga
       path: /The-Great-Awakening_ws
-  - name: "United-States,-Secaucus-[BL]-2"
+  - name: US(mibei77.com-)-6
     type: vless
     server: 1.02o.ccwu.cc
     port: 443
@@ -2512,8 +2245,7 @@ proxies:
     udp: true
     tls: true
     servername: 1.02o.ccwu.cc
-    client-fingerprint: chrome
-  - name: adi0620+-+VLESS
+  - name: "[10066][AU][0][VLESS][None]"
     type: vless
     server: 1.1.1.0
     port: 443
@@ -2564,20 +2296,16 @@ proxies:
       headers:
         Host: edgetunnel-2z2.pages.dev
       path: "/?ed=2048"
-  - name: ProxyRift-983
+  - name: AetrisVPN-4
     type: vless
     server: 1.55-p1.kdns.fr
     port: 443
-    udp: true
     uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-    encryption: none
+    udp: true
     tls: true
     servername: 1.55-p1.kdns.fr
-    client-fingerprint: chrome
-    alpn:
-    - h2
-    - http/1.1
     network: grpc
+    client-fingerprint: chrome
     grpc-opts:
       grpc-service-name: h7T8PrjRuTRhenY9KLDNo
   - name: "1.8"
@@ -2594,139 +2322,6 @@ proxies:
       headers:
         Host: edgetunnel-2z2.pages.dev
       path: "/?ed=2048"
-  - name: "@happ_tmn-8"
-    type: vless
-    server: 1.bmi.ir.asopardaz.ir
-    port: 443
-    uuid: ce71b8c2-54a4-4dd0-b780-a4521b16f2fc
-    udp: true
-    tls: true
-    servername: www.sony.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: JtA0d5K6Jnmg35oWP9SDOsc1ceuqaxOsNg33fiPHJQs
-      short-id: e915
-  - name: IR-U0001F1EEU0001F1F7-@Raydikalx-C3DA37
-    server: 1.call-me-seyed.ir
-    port: 8080
-    type: vless
-    uuid: 2e409cdc-d0c9-4fc0-b285-9371034b8002
-    udp: true
-    tls: false
-    network: ws
-    ws-opts:
-      path: /
-  - name: France---Vlizy-Villacoublay-1.frconnecti
-    type: vless
-    server: 1.frconnectiusmeow.com
-    port: 443
-    uuid: e7e8f531-d60e-4a78-ad15-c63a01b425b8
-    udp: true
-    tls: true
-    servername: 1.frconnectiusmeow.com
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: Ce4KmSc_2Eh5HwOAw81Vh1LwFVagxb_mPJ8h-1uLFGg
-      short-id: 677541a1
-  - name: IR-U0001F1EEU0001F1F7-@Raydikalx-D65133
-    server: 1.glitchout.ir
-    port: 443
-    type: vless
-    uuid: 2e409cdc-d0c9-4fc0-b285-9371034b8002
-    udp: true
-    tls: false
-    network: tcp
-  - name: "@happ_tmn-9"
-    type: vless
-    server: 1.i0-4.De5.nEt
-    port: 443
-    uuid: 62e499fe-458e-47da-a0c8-cae69144ebe9
-    udp: true
-    tls: true
-    servername: 1.I0-4.de5.Net
-    network: ws
-    client-fingerprint: chrome
-    ws-opts:
-      headers:
-        Host: 1.i0-4.De5.nEt
-      path: /FbLtzaav4GSW7GPL6LUGsEkZ
-  - name: VLESS-99-free-nodes
-    type: vless
-    server: 1.kkcweb.ir
-    port: 2083
-    uuid: c805b05e-339d-40e0-8787-432d97a27345
-    udp: true
-    tls: true
-    servername: hajames.amirconfigpaanelllll.com
-    network: ws
-    ws-opts:
-      headers:
-        Host: hajames.amirconfigpaanelllll.com
-      path: /
-  - name: United-States---Unknown-1.next.westlaw.c
-    type: vless
-    server: 1.next.westlaw.com
-    port: 8443
-    uuid: 24b04275-3faf-49dc-995a-916433bce6a9
-    udp: true
-    tls: true
-    servername: panel.eightseek3.qzz.io
-    client-fingerprint: chrome
-  - name: Japan---Unknown-1.ppap.a1.zjs.ppt.998.kf
-    type: vless
-    server: 1.ppap.a1.zjs.ppt.998.kfc-520.com
-    port: 10002
-    uuid: 8cb0c4fb-03ee-35b8-a47b-cd1d7e76dfd3
-    udp: true
-    tls: true
-    servername: www.nvidia.com
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 3CzFme1556AXsnF-1bVjlvxYtU_rG2i50piDBR_NBjw
-      short-id: f61f173b
-  - name: United-States---Los-Angeles-1.sdwan.real
-    type: vless
-    server: 1.sdwan.realm-sync.com
-    port: 5454
-    uuid: 8faf6e38-0531-4d63-91f0-2aba5b9ff864
-    udp: true
-    tls: true
-    servername: swcdn.apple.com
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 7Mb18pl7fH3NvhVevIVTgRdPlAorUucOWMlUaTrDV0o
-      short-id: 4265cc8365
-  - name: United-States---Los-Angeles-1.sdwan.real-2
-    type: vless
-    server: 1.sdwan.realm-sync.com
-    port: 5457
-    uuid: 8faf6e38-0531-4d63-91f0-2aba5b9ff864
-    udp: true
-    tls: true
-    servername: swcdn.apple.com
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
-      short-id: 9da3779ceafd
-  - name: United-States---Los-Angeles-1.sdwan.real-3
-    type: vless
-    server: 1.sdwan.realm-sync.com
-    port: 55567
-    uuid: da4f61d1-8ca2-4bbf-a79a-1dfff04073e6
-    udp: true
-    tls: true
-    servername: www.discoverasr.com
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
   - name: United-States---Boardman-100.21.232.129
     type: vless
     server: 100.21.232.129
@@ -2741,19 +2336,6 @@ proxies:
       headers:
         Host: us2.wxgqlfx.icu
       path: /TG@wxgqlfx
-  - name: Germany---Frankfurt-am-Main-100497t.de2
-    type: vless
-    server: 100497t.de2.h1clayd.click
-    port: 443
-    uuid: 94042dd1-d32a-4797-b88c-dc48459e2b34
-    udp: true
-    tls: true
-    servername: 100497t.de2.h1clayd.click
-    network: tcp
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: x-7K9P2E91DCL-0ONwm14gxDkUseukg98hYzB-1dW1A
-      short-id: 5be240e45d3c445c
   - name: "Thailand---Unknown-101.108.49.121:443"
     type: vless
     server: 101.108.49.121
@@ -2782,7 +2364,7 @@ proxies:
       headers:
         Host: xy1ej.stream-node-us.danfeng.qzz.io
       path: "/danfeng?ed=2560"
-  - name: "@happ_tmn-10"
+  - name: "@happ_tmn-3"
     type: vless
     server: 101.33.45.201
     port: 54321
@@ -2933,20 +2515,19 @@ proxies:
     reality-opts:
       public-key: Cw04nkURk7InPCPZl-0PovP44rh5o74dMHBUFOsjFig
       short-id: a1b2c3d4e5f60718
-  - name: ProxyRift-1770
+  - name: ProxyRift-1789
     type: vless
     server: 103.106.229.177
     port: 21001
     udp: true
     uuid: 67952583-8572-42e1-943d-0602794f885b
-    encryption: none
     tls: true
     servername: www.cloudflare.com
-    client-fingerprint: chrome
+    client-fingerprint: firefox
     reality-opts:
       public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
       short-id: a51c3ccb2320024a
-  - name: ProxyRift-1956
+  - name: ProxyRift-1770
     type: vless
     server: 103.106.229.177
     port: 21002
@@ -2954,11 +2535,11 @@ proxies:
     uuid: 67952583-8572-42e1-943d-0602794f885b
     tls: true
     servername: www.cloudflare.com
-    client-fingerprint: chrome
+    client-fingerprint: random
     reality-opts:
       public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
       short-id: d9a6b52e98121db2
-  - name: ProxyRift-1955
+  - name: ProxyRift-1950
     type: vless
     server: 103.106.229.177
     port: 21003
@@ -2970,7 +2551,7 @@ proxies:
     reality-opts:
       public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
       short-id: f3602a3a1cf928b7
-  - name: ProxyRift-1976
+  - name: ProxyRift-1656
     type: vless
     server: 103.106.229.177
     port: 21004
@@ -3051,6 +2632,403 @@ proxies:
     reality-opts:
       public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
       short-id: 6ba85179e30d4fc2
+  - name: Germany---Frankfurt-am-Main-103.109.234-5
+    type: vless
+    server: 103.109.234.43
+    port: 443
+    uuid: 379b1f28-8109-43bc-9317-8f1f24cdc85b
+    udp: true
+    tls: true
+    servername: tyxlya.plus-hit.ru
+    network: tcp
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ayJjf8TJwT_INFKDDHk9uv3zyoERmbG2gECNX1fwFxo
+      short-id: 7c8e3d4a9b1f26d3
+  - name: USA-3
+    type: vless
+    server: 103.11.76.116
+    port: 443
+    uuid: 62b94836-6a13-433f-958c-f40362e9c272
+    udp: true
+    tls: true
+    servername: xinlove.pages.dev
+    network: ws
+    client-fingerprint: chrome
+    ws-opts:
+      headers:
+        Host: xinlove.pages.dev
+      path: /proxyip=147.90.229.229,147.90.229.226,146.185.156.65,2.56.212.172,81.22.132.136,188.226.164.231,188.226.171.114,77.83.85.158
+  - name: "@happ_tmn-4"
+    type: vless
+    server: 103.11.78.211
+    port: 8443
+    uuid: 3305c285-8d55-4f52-a3b0-2a582f5ffd59
+    udp: true
+    tls: true
+    servername: sdwf-amq.pages.dev
+    network: ws
+    client-fingerprint: chrome
+    ws-opts:
+      headers:
+        Host: sdwf-amq.pages.dev
+      path: "/?ed=2048"
+  - name: United-States---Los-Angeles-103.11.78.25
+    type: vless
+    server: 103.11.78.25
+    port: 443
+    uuid: b782eda8-7846-437c-ab93-07c3476c2887
+    udp: true
+    tls: true
+    servername: jp-osa.862400.xyz
+    network: ws
+    ws-opts:
+      headers:
+        Host: jp-osa.862400.xyz
+      path: "/announcement?ed=2048fp=random"
+  - name: "India---Mumbai-103.111.114.136:443"
+    type: vless
+    server: 103.111.114.136
+    port: 443
+    uuid: 555b35c4-30f9-40c6-a61a-7f53ab1bea45
+    udp: true
+    tls: true
+    servername: videos.porsche.com
+    network: tcp
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: kBTMVLCNE0jjwuJF6H5-65l5Pe0QToS0Hg-9Tmaa7Sk
+      short-id: 1a2b3c4d
+  - name: "@happ_tmn-5"
+    type: vless
+    server: 103.114.201.154
+    port: 443
+    uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+    udp: true
+    tls: true
+    servername: snip.edgeoneai.cc.cd
+    network: ws
+    client-fingerprint: chrome
+    ws-opts:
+      headers:
+        Host: snip.edgeoneai.cc.cd
+      path: /
+  - name: 103.115.18.54
+    type: vless
+    server: 103.115.18.54
+    port: 443
+    uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+    udp: true
+    tls: true
+    servername: cdn8848.776676.xyz
+    network: ws
+    client-fingerprint: chrome
+    ws-opts:
+      headers:
+        Host: cdn8848.776676.xyz
+      path: /
+  - name: US-031-_1201172232
+    type: vless
+    server: 103.116.7.100
+    port: 2087
+    uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+    udp: true
+    tls: true
+    servername: proxy-1cu.pages.dev
+    network: ws
+    client-fingerprint: android
+    ws-opts:
+      headers:
+        Host: proxy-1cu.pages.dev
+      path: /
+  - name: 103.116.7.103
+    type: vless
+    server: 103.116.7.103
+    port: 2083
+    uuid: ee6774c0-9b19-4ff1-8b30-2da4b71977e2
+    udp: true
+    tls: true
+    servername: edgb.esslh.filegear-sg.me
+    network: ws
+    ws-opts:
+      headers:
+        Host: edgb.esslh.filegear-sg.me
+      path: "/?ed=2560&proxyip=ts.hpc.tw"
+  - name: US-020-_1201173694
+    type: vless
+    server: 103.116.7.10
+    port: 2053
+    uuid: 50414e45-4c5f-5a45-5553-9c45f3fee7fb
+    udp: true
+    tls: true
+    servername: dzzxiyeku44s.mahdihonarvar5.workers.dev
+    network: ws
+    client-fingerprint: unsafe
+    ws-opts:
+      headers:
+        Host: dzzxiyeku44s.mahdihonarvar5.workers.dev
+      path: /stream/PANEL_ZEUS/9c45f3fee7fb
+  - name: vless-1380366755
+    type: vless
+    server: 103.116.7.133
+    port: 2083
+    uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+    udp: true
+    tls: true
+    servername: proxy-34l.pages.dev
+    network: ws
+    client-fingerprint: qq
+    ws-opts:
+      headers:
+        Host: proxy-34l.pages.dev
+      path: /
+  - name: ":dafei.de-113"
+    type: vless
+    server: 103.116.7.138
+    port: 2096
+    uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+    udp: true
+    tls: true
+    servername: sni.111000.indevs.in
+    network: ws
+    client-fingerprint: chrome
+    ws-opts:
+      headers:
+        Host: sni.111000.indevs.in
+      path: "/?ed=2560&Telegram🇨🇳@WangCai2"
+  - name: _1203202632
+    type: vless
+    server: 103.116.7.154
+    port: 80
+    uuid: 2c79b667-b103-4d22-86d0-5ef23f303c06
+    udp: true
+    tls: true
+    servername: japan.freenods-8d6.workers.dev
+    network: ws
+    ws-opts:
+      headers:
+        Host: japan.freenods-...
+      path: /
+  - name: 103.116.7.158
+    type: vless
+    server: 103.116.7.158
+    port: 443
+    uuid: 401374e6-df77-41fb-f638-dad8184f175b
+    udp: true
+    tls: true
+    servername: pqh36v4.hiddendom.shop
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: 103.116.7.202
+    type: vless
+    server: 103.116.7.202
+    port: 2053
+    uuid: 8b562c77-fc99-4d25-9100-d8c0849cc9ff
+    udp: true
+    tls: true
+    servername: 8b562c77-fc99-4d25-9100-d8c0849cc9ff.bvzizx.com
+    network: ws
+    ws-opts:
+      headers:
+        Host: cosi.bvzizx.com
+      path: /wss37193
+  - name: Unknown---hope-of-freedom---@anotherme_n
+    type: vless
+    server: 103.116.7.21
+    port: 2087
+    uuid: 9d6104a5-fc6d-4fe6-95b7-80d8f699e09d
+    udp: true
+    tls: true
+    servername: ch-de.sdcards.ir
+  - name: US-027-_1201171024
+    type: vless
+    server: 103.116.7.220
+    port: 2096
+    uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+    udp: true
+    tls: true
+    servername: proxy-34l.pages.dev
+    network: ws
+    client-fingerprint: edge
+    ws-opts:
+      headers:
+        Host: proxy-34l.pages.dev
+      path: /
+  - name: "@happ_tmn-6"
+    type: vless
+    server: 103.116.7.230
+    port: 443
+    uuid: ee6774c0-9b19-4ff1-8b30-2da4b71977e2
+    udp: true
+    tls: true
+    servername: edcch.ambercc.filegear-sg.me
+    network: ws
+    ws-opts:
+      headers:
+        Host: edcch.ambercc.filegear-sg.me
+      path: "/?ed=2560&proxyip=ts.hpc.tw"
+  - name: "@happ_tmn-7"
+    type: vless
+    server: 103.116.7.235
+    port: 443
+    uuid: ee6774c0-9b19-4ff1-8b30-2da4b71977e2
+    udp: true
+    tls: true
+    servername: edccy.ambercc.filegear-sg.me
+    network: ws
+    ws-opts:
+      headers:
+        Host: edccy.ambercc.filegear-sg.me
+      path: "/?ed=2560&proxyip=ts.hpc.tw"
+  - name: "@happ_tmn-8"
+    type: vless
+    server: 103.116.7.246
+    port: 443
+    uuid: 50414e45-4c5f-5a45-5553-aaa41f0d0cbc
+    udp: true
+    tls: true
+    servername: z-e-u-s-panel-xxqeq4.hwiwkcmekwk.workers.dev
+    network: ws
+    ws-opts:
+      headers:
+        Host: z-e-u-s-panel-xxqeq4.hwiwkcmekwk.workers.dev
+      path: /stream/PANEL_ZEUS/aaa41f0d0cbc
+  - name: _1203202640
+    type: vless
+    server: 103.116.7.248
+    port: 443
+    uuid: ee6774c0-9b19-4ff1-8b30-2da4b71977e2
+    udp: true
+    tls: true
+    servername: edcch.ambercc.filegear-sg.me
+    network: ws
+    ws-opts:
+      headers:
+        Host: edcch.ambercc.filegear-sg.me
+      path: "/?ed"
+  - name: "Anycast-IP-[BL]"
+    type: vless
+    server: 103.116.7.67
+    port: 2083
+    uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+    udp: true
+    tls: true
+    servername: proxy-1cu.pages.dev
+    network: ws
+    ws-opts:
+      headers:
+        Host: proxy-1cu.pages.dev
+      path: /
+  - name: 103.118.254.240
+    type: vless
+    server: 103.118.254.240
+    port: 443
+    uuid: ed0b0682-5734-4a50-8728-db68d44a1b94
+    udp: true
+    tls: true
+    servername: nvl-edge-dr-141026.pages.dev
+    network: ws
+    client-fingerprint: chrome
+    ws-opts:
+      headers:
+        Host: nvl-edge-dr-141026.pages.dev
+      path: /proxyip=ProxyIP.HK.CMLiussss.Net
+  - name: tls-ws_5962
+    type: vless
+    server: 103.118.41.121
+    port: 443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    udp: true
+    tls: true
+    servername: shuma.ccwu.cc
+    network: ws
+    client-fingerprint: chrome
+    ws-opts:
+      headers:
+        Host: shuma.ccwu.cc
+      path: /
+  - name: ProxyRift-1149
+    type: vless
+    server: 103.119.15.175
+    port: 443
+    udp: true
+    uuid: 89be587f-0e93-4c67-822e-98ad0a56c29e
+    flow: xtls-rprx-vision
+    encryption: none
+    tls: true
+    servername: www.amazon.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: vQgrNIQTmbTIqtauDixzp2ePvd-aK_zlTctIDRPk3wQ
+      short-id: ce90a4459f024897
+  - name: 103.119.18.253
+    type: vless
+    server: 103.119.18.253
+    port: 443
+    uuid: 21d0929a-ba27-4822-9b50-bda9ee54a494
+    udp: true
+    tls: true
+    servername: n37.himoy.space
+    network: tcp
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: _nU9BYxVl5MS4bDnRPnxIDqF341tJXKo0ZmUSktIrnE
+      short-id: cc8e0ee0b70492fa
+  - name: vless-51404
+    type: vless
+    server: 103.124.105.222
+    port: 443
+    uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+    udp: true
+    tls: true
+    servername: sni.111000.indevs.in
+    network: ws
+    ws-opts:
+      headers:
+        Host: sni.111000.indevs.in
+      path: "/?ed=2560&Telegram🇨🇳@WangCai2"
+  - name: 103.126.50.196
+    type: vless
+    server: 103.126.50.196
+    port: 8443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    udp: true
+    tls: true
+    servername: shuma.ccwu.cc
+    network: ws
+    client-fingerprint: chrome
+    ws-opts:
+      headers:
+        Host: shuma.ccwu.cc
+      path: /
+  - name: "@happ_tmn-9"
+    type: vless
+    server: 103.133.1.160
+    port: 80
+    uuid: eaf76557-2219-4799-8171-d7020adfefd0
+    udp: true
+    tls: true
+    servername: soft-shadow-1e33.xicav73335.workers.dev
+    network: ws
+    ws-opts:
+      headers:
+        Host: soft-shadow-1e33.xicav73335.workers.dev
+      path: /ws
+  - name: ">>@FreakConfig::US"
+    type: vless
+    server: 103.133.1.227
+    port: 443
+    uuid: 401374e6-df77-41fb-f638-dad8184f175b
+    udp: true
+    tls: true
+    servername: pqh24v3.hiddendom.shop
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
   - name: _1208440
     type: vmess
     server: 00000000000000000000000000000000000000000000000000000000000006a.rui77.com
@@ -3125,32 +3103,7 @@ proxies:
       headers:
         Host: de-2.0rd.net
       path: /jd8spy0o
-  - name: US-13.248.169.48-1657
-    type: vmess
-    server: 0218tw02.fans8.xyz
-    port: 80
-    uuid: 5c70da5d-e641-3bf8-b7dc-5babd843ff3c
-    cipher: auto
-    alterId: 2
-    udp: true
-    network: ws
-    ws-opts:
-      headers:
-        Host: 0218tw02.fans8.xyz
-      path: /v2ray
-  - name: NOWHERE-0.0.0.0-120
-    type: vmess
-    server: 0326kr.fans8.xyz
-    port: 443
-    uuid: 5c70da5d-e641-3bf8-b7dc-5babd843ff3c
-    cipher: auto
-    alterId: 2
-    udp: true
-    tls: true
-    network: ws
-    ws-opts:
-      path: /
-  - name: vmess-2075411959
+  - name: JP-@Raydikalx-E9F6A3
     type: vmess
     server: 08ry1f2-g05.jp06-jz-vm0.entry.fr0528.art
     port: 28787
@@ -3160,20 +3113,7 @@ proxies:
     udp: true
     tls: true
     network: tcp
-  - name: "--1-jp.importal.top"
-    type: vmess
-    server: 1-jp.importal.top
-    port: 443
-    uuid: d9eebbac-d4ce-33ca-8889-564a58a8620a
-    cipher: auto
-    alterId: 2
-    udp: true
-    network: ws
-    ws-opts:
-      headers:
-        Host: 1-jp.importal.top
-      path: /portals
-  - name: RELAY-1.1.1.1-0723
+  - name: RELAY-1.1.1.1-0805
     type: vmess
     server: 1.1.1.1
     port: 443
@@ -3188,35 +3128,7 @@ proxies:
       headers:
         Host: usbk.cfip.top
       path: /cctv13/hd.m3u8
-  - name: "[OpenRay]-Dynamic-14324"
-    type: vmess
-    server: 1.ae1.indevs.in
-    port: 80
-    uuid: 0c6b96bc-5e3a-4500-8497-6dead1965609
-    cipher: auto
-    alterId: 0
-    udp: true
-    network: ws
-    ws-opts:
-      headers:
-        Host: 1.aE1.InDevs.In
-      path: /KHtPvNZl371C8NsbbZ1wwDhJ3
-  - name: "Australia---Unknown-10.72img.xyz:443-3"
-    type: vmess
-    server: 10.72img.xyz
-    port: 443
-    uuid: 81d93f62-15a2-4994-adb9-0b5d906aac7e
-    cipher: auto
-    alterId: 0
-    udp: true
-    tls: true
-    servername: 10.72img.xyz
-    network: ws
-    ws-opts:
-      headers:
-        Host: 10.72img.xyz
-      path: /
-  - name: GB-@Raydikalx-B364F3
+  - name: RELAY-102.177.189.101-1169
     type: vmess
     server: 102.177.189.101
     port: 443
@@ -3244,7 +3156,7 @@ proxies:
       headers:
         Host: q2.19kAla.co
       path: /
-  - name: ProxyRift-709
+  - name: ProxyRift-309
     type: vmess
     server: 103.14.27.207
     port: 1270
@@ -3254,7 +3166,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: VN-103.166.183.226-0377
+  - name: VN-103.166.183.226-0431
     type: vmess
     server: 103.166.183.226
     port: 80
@@ -3276,7 +3188,7 @@ proxies:
     network: ws
     ws-opts:
       path: /fastssh/fartf76g/6350442c996e3/
-  - name: VN-103.56.160.184-0440
+  - name: VN-103.56.160.184-0494
     type: vmess
     server: 103.56.160.184
     port: 80
@@ -3320,18 +3232,7 @@ proxies:
     network: ws
     ws-opts:
       path: /tandung288.click
-  - name: By-EbraSha
-    type: vmess
-    server: 103.75.197.88
-    port: 80
-    uuid: a2ff6c44-0e57-4ef3-8a8a-404efab859fa
-    cipher: auto
-    alterId: 0
-    udp: true
-    network: ws
-    ws-opts:
-      path: /vmessws
-  - name: VN-103.82.25.106-8691
+  - name: VN-103.82.25.106-8736
     type: vmess
     server: 103.82.25.106
     port: 80
@@ -3342,17 +3243,16 @@ proxies:
     network: ws
     ws-opts:
       path: "/fuzzyng?ed=2048"
-  - name: BR_16_@Surfboardv2ray
+  - name: ProxyRift-098
     type: vmess
     server: 103.88.232.55
     port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    cipher: auto
-    alterId: 0
     udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
     tls: true
     servername: xmfhlpy.com
-    network: tcp
   - name: "[-XX]-VMess-ws-src:lalatinahub-mineral"
     type: vmess
     server: 104.16.0.0
@@ -3396,7 +3296,7 @@ proxies:
       headers:
         Host: 886207003891252025032010340550358.dblxc.chibaba.filegear-sg.me
       path: "/dubai.html?ed=2048"
-  - name: US17
+  - name: US-@Raydikalx-3B5FAF
     type: vmess
     server: 104.16.0.1
     port: 2083
@@ -3411,24 +3311,56 @@ proxies:
       headers:
         Host: or3.sfacg.uk
       path: /or3
-  - name: ProxyRift-1304
+  - name: ProxyRift-1037
     type: vmess
     server: 104.16.0.1
-    port: 8443
+    port: 443
     udp: true
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
     alterId: 0
     cipher: auto
     tls: true
-    servername: v2ray1.dozapp.xyz
+    servername: vmess.lbw666.dpdns.org
     client-fingerprint: chrome
     alpn:
     - http/1.1
     network: ws
     ws-opts:
-      path: "/lMnsZUN4/"
+      path: "/ws?ed=2048"
+      headers:
+        Host: vmess.lbw666.dpdns.org
+  - name: ProxyRift-924
+    type: vmess
+    server: 104.16.0.1
+    port: 80
+    udp: true
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    alterId: 0
+    cipher: auto
+    servername: vmess.lbw666.dpdns.org
+    client-fingerprint: chrome
+    alpn:
+    - http/1.1
+    network: ws
+    ws-opts:
+      path: "/ws?ed=2048"
+      headers:
+        Host: vmess.lbw666.dpdns.org
+  - name: "[178559]---United-States-@freenettir"
+    type: vmess
+    server: 104.16.0.1
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    network: ws
+    ws-opts:
       headers:
         Host: v2ray1.dozapp.xyz
+      path: /lMnsZUN4/
   - name: XX-VMESS-WS-TLS---CLOUDFLARENET-104.16.1
     type: vmess
     server: 104.16.1.208
@@ -3459,7 +3391,7 @@ proxies:
       headers:
         Host: za1.v2rayserv.com
       path: /sshocean
-  - name: RELAY-104.16.108.100-8690
+  - name: RELAY-104.16.108.100-8735
     type: vmess
     server: 104.16.108.100
     port: 8880
@@ -3565,7 +3497,7 @@ proxies:
       headers:
         Host: ip3.6929198.xyz
       path: github.com/Alvin9999
-  - name: RELAY-104.16.148.244-1269
+  - name: 104.16.148.244-2086
     type: vmess
     server: 104.16.148.244
     port: 2086
@@ -3706,7 +3638,7 @@ proxies:
       headers:
         Host: dosg.cdn.securevpn.cc
       path: /20
-  - name: RELAY-104.16.164.228-1270
+  - name: RELAY-104.16.164.228-1366
     type: vmess
     server: 104.16.164.228
     port: 80
@@ -3719,7 +3651,7 @@ proxies:
       headers:
         Host: sssub.v2.001.ssrsub.com
       path: /api/v3/download.getFile
-  - name: 104.16.169.115
+  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-8"
     type: vmess
     server: 104.16.169.115
     port: 8880
@@ -3758,7 +3690,7 @@ proxies:
       headers:
         Host: l.kakypa.filegear-sg.me
       path: /
-  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-8"
+  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-9"
     type: vmess
     server: 104.16.172.243
     port: 2052
@@ -3771,7 +3703,7 @@ proxies:
       headers:
         Host: wtywwcrzjp5.yofnhkfc.xyz
       path: /video/9TfVEyku
-  - name: RELAY-104.16.176.44-8689
+  - name: RELAY-104.16.176.44-7825
     type: vmess
     server: 104.16.176.44
     port: 443
@@ -3795,7 +3727,7 @@ proxies:
     network: ws
     ws-opts:
       path: /speedtest
-  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-9"
+  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-10"
     type: vmess
     server: 104.16.2.51
     port: 443
@@ -3973,7 +3905,7 @@ proxies:
       headers:
         Host: "dl2.升級.3скалация.mальчикицапля.男孩與蒼鷺.wonkacapitano.buzz."
       path: /vmess
-  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-10"
+  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-11"
     type: vmess
     server: 104.16.55.139
     port: 2052
@@ -4044,7 +3976,7 @@ proxies:
       headers:
         Host: guanwang.awsno.com
       path: /hls/cctv5phd.m3u8
-  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-11"
+  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-12"
     type: vmess
     server: 104.16.60.8
     port: 2052
@@ -4111,3 +4043,55 @@ proxies:
       headers:
         Host: icy-tooth-3d05.plzthsmdnss-7d8ly.workers.dev
       path: /obdii.cfd/linkws
+  - name: ">>@hope_net"
+    type: vmess
+    server: 104.16.60.8
+    port: 8080
+    uuid: f584de15-2034-4170-a723-f48c2bae5e0f
+    cipher: auto
+    alterId: 0
+    udp: true
+    network: ws
+    ws-opts:
+      headers:
+        Host: 6c47-butterfly-6c47.yexoji3749.workers.dev
+      path: /afrhms16v.bestxray.buzz/linkws
+  - name: ">>@hope_net-2"
+    type: vmess
+    server: 104.16.60.8
+    port: 80
+    uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
+    cipher: auto
+    alterId: 0
+    udp: true
+    network: ws
+    ws-opts:
+      headers:
+        Host: 4868-poetry-4868.napora7003.workers.dev
+      path: /obdii.cfd/linkws
+  - name: "[-US]-VMess-ws-src:lalatinahub-mineral-13"
+    type: vmess
+    server: 104.16.60.8
+    port: 8880
+    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+    cipher: auto
+    alterId: 0
+    udp: true
+    network: ws
+    ws-opts:
+      headers:
+        Host: square-snowflake-486a.beshir-beisel.workers.dev
+      path: /linde06.indiavideo.sbs/linkws
+  - name: "[-XX]-VMess-ws-src:lalatinahub-mineral-13"
+    type: vmess
+    server: 104.16.61.8
+    port: 2052
+    uuid: 5f726fe3-d82e-4da5-a711-8af0cbb2b682
+    cipher: auto
+    alterId: 0
+    udp: true
+    network: ws
+    ws-opts:
+      headers:
+        Host: square-snowflake-486a.beshir-beisel.workers.dev
+      path: /
