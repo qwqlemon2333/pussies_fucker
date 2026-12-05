@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T05:02:19.689Z",
+  "updated_at": "2026-12-05T14:54:49.494Z",
   "recency_days": 5,
-  "cutoff": "2026-11-30T05:02:19.668Z",
+  "cutoff": "2026-11-30T14:54:49.481Z",
   "sources": [
     {
       "repo": "0xRadikal/Free-v2ray-Configs",
       "default_branch": "main",
       "stars": 768,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:56:46Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:43:39Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -19,37 +19,37 @@
         "light/clash.yaml",
         "heavy/clash.yaml"
       ],
-      "nodes_kept": 20768
+      "nodes_kept": 20741
     },
     {
       "repo": "3inker/v2ray-subscription",
       "default_branch": "main",
       "stars": 5,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T13:23:54Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T06:43:16Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "subs/all_not_ru.txt",
         "subs/all_ru.txt"
       ],
-      "nodes_kept": 833
+      "nodes_kept": 746
     },
     {
       "repo": "Alirewa/V2ray-Configs",
       "default_branch": "main",
       "stars": 31,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T02:39:14Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T12:32:47Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
-        "sub1.txt",
         "sub3.txt",
+        "sub1.txt",
         "sub2.txt"
       ],
       "nodes_kept": 300
@@ -59,9 +59,9 @@
       "default_branch": "main",
       "stars": 4,
       "first_seen": "2026-11-11T03:36:01.680Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T20:06:48Z",
-      "runs_seen": 58,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T05:32:53Z",
+      "runs_seen": 59,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -76,15 +76,15 @@
       "default_branch": "main",
       "stars": 1190,
       "first_seen": "2026-11-30T17:43:45.098Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:08:54Z",
-      "runs_seen": 7,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:14:53Z",
+      "runs_seen": 8,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "output/protocol/vmess/clash-0001.yaml",
-        "output/protocol/vless/clash-0003.yaml",
-        "output/protocol/vless/clash-0002.yaml"
+        "output/protocol/vless/clash-0002.yaml",
+        "output/protocol/vless/clash-0001.yaml"
       ],
       "nodes_kept": 6000
     },
@@ -93,9 +93,9 @@
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-12-02T09:44:08.167Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
       "last_commit_date": "2026-12-05T02:59:09Z",
-      "runs_seen": 5,
+      "runs_seen": 6,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -105,13 +105,29 @@
       "nodes_kept": 234
     },
     {
+      "repo": "Billow001/free-nodes-sub",
+      "default_branch": "main",
+      "stars": 0,
+      "first_seen": "2026-12-05T14:54:49.481Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-03T16:51:10Z",
+      "runs_seen": 1,
+      "unverified_runs": 0,
+      "status": "active",
+      "files": [
+        "FreeNodes001.yaml",
+        "mobile_sub.txt"
+      ],
+      "nodes_kept": 78
+    },
+    {
       "repo": "F0rc3Run/F0rc3Run",
       "default_branch": "main",
       "stars": 320,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:51:47Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:48:54Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -119,16 +135,16 @@
         "Best-Results/clash-provider.yaml",
         "Best-Results/sub.txt"
       ],
-      "nodes_kept": 1137
+      "nodes_kept": 1100
     },
     {
       "repo": "LalatinaHub/LatinaSub",
       "default_branch": "main",
       "stars": 11,
       "first_seen": "2026-10-25T11:51:06.409Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T20:09:36Z",
-      "runs_seen": 113,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T05:16:01Z",
+      "runs_seen": 114,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -143,9 +159,9 @@
       "default_branch": "master",
       "stars": 89,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T22:20:10Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T06:13:50Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -160,9 +176,9 @@
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-11-20T23:32:08.541Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:54:43Z",
-      "runs_seen": 31,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T13:07:35Z",
+      "runs_seen": 32,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -170,16 +186,16 @@
         "sub/vmess.txt",
         "clients/clash.yaml"
       ],
-      "nodes_kept": 416
+      "nodes_kept": 377
     },
     {
       "repo": "LoneKingCode/free-proxy-db",
       "default_branch": "main",
       "stars": 44,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
       "last_commit_date": "2026-12-05T00:00:27Z",
-      "runs_seen": 109,
+      "runs_seen": 110,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -194,9 +210,9 @@
       "default_branch": "main",
       "stars": 118,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T02:22:08Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T13:03:56Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -211,9 +227,9 @@
       "default_branch": "main",
       "stars": 689,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T02:15:09Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T12:55:43Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -221,16 +237,16 @@
         "subscriptions/filtered/subs/vmess.txt",
         "subscriptions/v2ray/super-sub.txt"
       ],
-      "nodes_kept": 6928
+      "nodes_kept": 6936
     },
     {
       "repo": "MohammadBahemmat/V2ray-Collector",
       "default_branch": "main",
       "stars": 86,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:45:01Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:41:59Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -241,30 +257,13 @@
       "nodes_kept": 1138
     },
     {
-      "repo": "Mokafela/Config-Finder",
-      "default_branch": "master",
-      "stars": 15,
-      "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-01T08:05:54.726Z",
-      "last_commit_date": "2026-11-30T21:22:32Z",
-      "runs_seen": 104,
-      "unverified_runs": 5,
-      "status": "unverified",
-      "files": [
-        "subs/subs.json",
-        "split/sub-ALL.txt",
-        "split/sub-CA.txt"
-      ],
-      "nodes_kept": 142
-    },
-    {
       "repo": "MustafaBaqer/VestraNet-Nodes",
       "default_branch": "main",
       "stars": 89,
       "first_seen": "2026-10-25T11:51:06.409Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:58:16Z",
-      "runs_seen": 113,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:43:16Z",
+      "runs_seen": 114,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -272,16 +271,16 @@
         "subscriptions/mix-normal.txt",
         "protocols/vmess.txt"
       ],
-      "nodes_kept": 13322
+      "nodes_kept": 12045
     },
     {
       "repo": "NiREvil/vless",
       "default_branch": "main",
       "stars": 1391,
       "first_seen": "2026-11-29T04:23:35.243Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T23:24:05Z",
-      "runs_seen": 11,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:07:20Z",
+      "runs_seen": 12,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -296,25 +295,25 @@
       "default_branch": "main",
       "stars": 13,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T23:47:59Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T06:12:19Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "sub/sub.txt",
         "sub/sub_plain.txt"
       ],
-      "nodes_kept": 388
+      "nodes_kept": 550
     },
     {
       "repo": "Surfboardv2ray/Proxy-sorter",
       "default_branch": "main",
       "stars": 238,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T22:17:42Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T06:08:39Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -322,49 +321,49 @@
         "submerge/US.txt",
         "xray/configs/all_configs.txt"
       ],
-      "nodes_kept": 5201
+      "nodes_kept": 5284
     },
     {
       "repo": "Thordata/awesome-free-proxy-list",
       "default_branch": "main",
       "stars": 58,
       "first_seen": "2026-10-25T11:51:06.409Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T00:50:19Z",
-      "runs_seen": 113,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T12:32:31Z",
+      "runs_seen": 114,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "proxies/subscriptions.json",
         "proxies/clash/all.yaml",
-        "proxies/clash/high-anon.yaml"
+        "proxies/clash/socks5.yaml"
       ],
-      "nodes_kept": 909
+      "nodes_kept": 260
     },
     {
       "repo": "V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
       "default_branch": "main",
       "stars": 1,
       "first_seen": "2026-11-14T12:42:05.185Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:58:03Z",
-      "runs_seen": 48,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:03:18Z",
+      "runs_seen": 49,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "sub_base64.txt",
         "sub.txt"
       ],
-      "nodes_kept": 360
+      "nodes_kept": 356
     },
     {
       "repo": "V2RayRoot/V2RayConfig",
       "default_branch": "main",
       "stars": 174,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T00:40:07Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T08:48:10Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -379,9 +378,9 @@
       "default_branch": "main",
       "stars": 5662,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T23:04:46Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T07:08:43Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -389,22 +388,22 @@
         "combine/v2raysub.txt",
         "combine/clash.config.yaml"
       ],
-      "nodes_kept": 2862
+      "nodes_kept": 2666
     },
     {
       "repo": "Z-ikko/ZikkO-Vpn-configs",
       "default_branch": "main",
       "stars": 1,
       "first_seen": "2026-11-08T03:06:04.554Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T00:54:58Z",
-      "runs_seen": 66,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T10:38:59Z",
+      "runs_seen": 67,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "sub/all.txt",
-        "sub/2.txt",
-        "sub/5.txt"
+        "sub/5.txt",
+        "sub/2.txt"
       ],
       "nodes_kept": 2100
     },
@@ -413,24 +412,24 @@
       "default_branch": "main",
       "stars": 4,
       "first_seen": "2026-12-04T09:25:24.773Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T02:00:29Z",
-      "runs_seen": 3,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T10:31:26Z",
+      "runs_seen": 4,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "SS44-clash.yaml"
       ],
-      "nodes_kept": 138
+      "nodes_kept": 129
     },
     {
       "repo": "asgharkapk/Sub-Config-Extractor",
       "default_branch": "main",
       "stars": 61,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
       "last_commit_date": "2026-12-05T00:35:58Z",
-      "runs_seen": 110,
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -445,9 +444,9 @@
       "default_branch": "main",
       "stars": 2587,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:15:47Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T13:25:44Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -455,16 +454,16 @@
         "All_Configs_Sub.txt",
         "Base64/Sub16_base64.txt"
       ],
-      "nodes_kept": 18017
+      "nodes_kept": 18001
     },
     {
       "repo": "chenzhihan1751-cyber/node-sub-zixf",
       "default_branch": "main",
       "stars": 4,
       "first_seen": "2026-10-25T11:51:06.409Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T21:00:16Z",
-      "runs_seen": 113,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T08:03:50Z",
+      "runs_seen": 114,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -472,16 +471,16 @@
         "sub/base64.txt",
         "sub/stats.json"
       ],
-      "nodes_kept": 1376
+      "nodes_kept": 1476
     },
     {
       "repo": "elvisl8/sub-collector",
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-11-24T16:44:02.273Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
       "last_commit_date": "2026-12-05T04:38:51Z",
-      "runs_seen": 21,
+      "runs_seen": 22,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -496,9 +495,9 @@
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-11-11T13:12:01.724Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T00:33:58Z",
-      "runs_seen": 57,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T07:52:47Z",
+      "runs_seen": 58,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -506,32 +505,32 @@
         "fast/clash.yaml",
         "v2rayng.txt"
       ],
-      "nodes_kept": 1586
+      "nodes_kept": 1408
     },
     {
       "repo": "haiwanai/free-nodes",
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-11-19T14:54:36.297Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T16:06:50Z",
-      "runs_seen": 35,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T09:31:12Z",
+      "runs_seen": 36,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "sub.yaml",
         "sub.txt"
       ],
-      "nodes_kept": 244
+      "nodes_kept": 172
     },
     {
       "repo": "hamedcode/port-based-v2ray-configs",
       "default_branch": "main",
       "stars": 136,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T02:19:09Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T12:47:29Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -546,9 +545,9 @@
       "default_branch": "main",
       "stars": 1,
       "first_seen": "2026-12-04T09:25:24.773Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:57:59Z",
-      "runs_seen": 3,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:50:14Z",
+      "runs_seen": 4,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -562,26 +561,26 @@
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-11-04T23:02:32.865Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T02:55:29Z",
-      "runs_seen": 75,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T12:03:57Z",
+      "runs_seen": 76,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "sub/vless.txt",
-        "sub/vless/reality.txt",
-        "sub/vless/xhttp.txt"
+        "sub/vmess.txt",
+        "sub/vless/reality.txt"
       ],
-      "nodes_kept": 24887
+      "nodes_kept": 24647
     },
     {
       "repo": "iboxz/free-v2ray-collector",
       "default_branch": "main",
       "stars": 188,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:59:31Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:49:30Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -596,9 +595,9 @@
       "default_branch": "main",
       "stars": 43,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T00:18:34Z",
-      "runs_seen": 108,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T09:55:30Z",
+      "runs_seen": 109,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -613,9 +612,9 @@
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-11-24T16:44:02.273Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:00:04Z",
-      "runs_seen": 21,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:00:03Z",
+      "runs_seen": 22,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -629,9 +628,9 @@
       "default_branch": "main",
       "stars": 69,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T01:30:58Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T07:19:05Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -646,9 +645,9 @@
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-12-04T20:05:01.935Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
       "last_commit_date": "2026-12-04T17:13:02Z",
-      "runs_seen": 2,
+      "runs_seen": 3,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -661,9 +660,9 @@
       "default_branch": "master",
       "stars": 4024,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T14:10:19Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T08:12:38Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -671,16 +670,16 @@
         "sub/sub_merge_yaml.yml",
         "sub/splitted/trojan.txt"
       ],
-      "nodes_kept": 6920
+      "nodes_kept": 6965
     },
     {
       "repo": "mani-moh/pattn",
       "default_branch": "master",
       "stars": 1,
       "first_seen": "2026-11-10T13:57:45.328Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T20:36:07Z",
-      "runs_seen": 60,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T11:51:06Z",
+      "runs_seen": 61,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -688,16 +687,16 @@
         "subs/protocols/vmess.txt",
         "subs/protocols/trojan_base64.txt"
       ],
-      "nodes_kept": 23598
+      "nodes_kept": 23749
     },
     {
       "repo": "mfuu/FreeProxies",
       "default_branch": "master",
       "stars": 939,
       "first_seen": "2026-12-02T09:44:08.167Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T21:16:55Z",
-      "runs_seen": 5,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T13:55:41Z",
+      "runs_seen": 6,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -712,9 +711,9 @@
       "default_branch": "main",
       "stars": 190,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T01:52:52Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T10:49:10Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -729,9 +728,9 @@
       "default_branch": "main",
       "stars": 16,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T00:26:14Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T08:40:51Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -739,16 +738,16 @@
         "sub/vless.txt",
         "sub/trojan.txt"
       ],
-      "nodes_kept": 396
+      "nodes_kept": 380
     },
     {
       "repo": "morpheusadam/v2ray-config",
       "default_branch": "main",
       "stars": 37,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
       "last_commit_date": "2026-12-05T02:12:18Z",
-      "runs_seen": 110,
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -763,9 +762,9 @@
       "default_branch": "main",
       "stars": 33,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T20:45:23Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T07:25:19Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -780,26 +779,26 @@
       "default_branch": "main",
       "stars": 6,
       "first_seen": "2026-12-03T14:05:54.785Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T23:23:22Z",
-      "runs_seen": 4,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T08:01:26Z",
+      "runs_seen": 5,
       "unverified_runs": 0,
       "status": "active",
       "files": [
-        "nodes/freeclashnode.yaml",
         "nodes/nodev2ray.yaml",
+        "nodes/freeclashnode.yaml",
         "nodes/au1rxx-clash.yaml"
       ],
-      "nodes_kept": 164
+      "nodes_kept": 230
     },
     {
       "repo": "onlyactions/proxy-scanner",
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-11-06T13:26:54.204Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T05:07:32Z",
-      "runs_seen": 71,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T12:50:09Z",
+      "runs_seen": 72,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -807,16 +806,16 @@
         "subs/by-proto/vmess.base64.txt",
         "subs/by-proto/vmess.txt"
       ],
-      "nodes_kept": 785
+      "nodes_kept": 800
     },
     {
       "repo": "owenlee3/my-nodes",
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-10-25T11:51:06.409Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T20:11:46Z",
-      "runs_seen": 113,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T05:33:36Z",
+      "runs_seen": 114,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -829,25 +828,25 @@
       "default_branch": "main",
       "stars": 1,
       "first_seen": "2026-11-10T01:01:34.024Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T01:37:02Z",
-      "runs_seen": 61,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T09:26:34Z",
+      "runs_seen": 62,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "nodes_curated_Base64.txt",
         "nodes_curated.txt"
       ],
-      "nodes_kept": 1086
+      "nodes_kept": 1082
     },
     {
       "repo": "rekt0ro/ProxyRift",
       "default_branch": "main",
       "stars": 5,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T03:57:08Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:05:30Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -855,16 +854,16 @@
         "subscriptions/light-clash.yaml",
         "subscriptions/all-singbox.json"
       ],
-      "nodes_kept": 2003
+      "nodes_kept": 1755
     },
     {
       "repo": "roosterkid/openproxylist",
       "default_branch": "main",
       "stars": 938,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T04:00:33Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T14:00:25Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -879,25 +878,25 @@
       "default_branch": "master",
       "stars": 0,
       "first_seen": "2026-11-04T23:02:32.865Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T20:40:58Z",
-      "runs_seen": 76,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T07:24:57Z",
+      "runs_seen": 77,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "free_subs.txt",
         "free_subs_small.txt"
       ],
-      "nodes_kept": 3196
+      "nodes_kept": 3534
     },
     {
       "repo": "shabane/kamaji",
       "default_branch": "master",
       "stars": 173,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
       "last_commit_date": "2026-12-04T12:12:45Z",
-      "runs_seen": 110,
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -908,28 +907,13 @@
       "nodes_kept": 19856
     },
     {
-      "repo": "share-daily/node",
-      "default_branch": "main",
-      "stars": 15,
-      "first_seen": "2026-10-29T22:12:41.570Z",
-      "last_seen": "2026-12-01T08:05:54.726Z",
-      "last_commit_date": "2026-12-01T07:37:15Z",
-      "runs_seen": 89,
-      "unverified_runs": 5,
-      "status": "unverified",
-      "files": [
-        "clash.yaml"
-      ],
-      "nodes_kept": 228
-    },
-    {
       "repo": "shifeiquan520/shifeiquan3",
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-11-24T03:37:51.068Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-05T02:52:01Z",
-      "runs_seen": 22,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T11:44:58Z",
+      "runs_seen": 23,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -943,9 +927,9 @@
       "default_branch": "main",
       "stars": 0,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
       "last_commit_date": "2026-12-05T02:30:15Z",
-      "runs_seen": 110,
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -960,9 +944,9 @@
       "default_branch": "master",
       "stars": 31,
       "first_seen": "2026-10-26T11:20:23.213Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T11:21:35Z",
-      "runs_seen": 110,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T08:28:16Z",
+      "runs_seen": 111,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -977,9 +961,9 @@
       "default_branch": "main",
       "stars": 21,
       "first_seen": "2026-11-05T23:02:12.652Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T20:28:01Z",
-      "runs_seen": 71,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T12:57:23Z",
+      "runs_seen": 72,
       "unverified_runs": 0,
       "status": "active",
       "files": [
@@ -994,93 +978,33 @@
       "default_branch": "main",
       "stars": 1,
       "first_seen": "2026-12-04T09:25:24.773Z",
-      "last_seen": "2026-12-05T05:02:19.668Z",
-      "last_commit_date": "2026-12-04T02:24:20Z",
-      "runs_seen": 3,
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T09:35:31Z",
+      "runs_seen": 4,
       "unverified_runs": 0,
       "status": "active",
       "files": [
         "clash.yaml"
       ],
       "nodes_kept": 100
+    },
+    {
+      "repo": "yugezhang27-bit/my-free-nodes",
+      "default_branch": "main",
+      "stars": 0,
+      "first_seen": "2026-12-05T14:54:49.481Z",
+      "last_seen": "2026-12-05T14:54:49.481Z",
+      "last_commit_date": "2026-12-05T07:21:16Z",
+      "runs_seen": 1,
+      "unverified_runs": 0,
+      "status": "active",
+      "files": [
+        "clash.yaml"
+      ],
+      "nodes_kept": 125
     }
   ],
   "removed": [
-    {
-      "repo": "Aethersailor/Custom_OpenClash_Rules",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "free-nodes/clashfree",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "longyang1233/free-nodes-sub",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "hbc1997/nodefusion",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "zhuhaiuk/free-nodes",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "NiREvil/vless",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "sicenl67-create/clash-nodes",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "vincent20240707/free-v2ray-nodes",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "sunmiao4458/free-proxy-airport",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T14:43:48.178Z"
-    },
-    {
-      "repo": "romanpodg/SubShare-Go",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T23:07:11.998Z"
-    },
-    {
-      "repo": "sakha1370/OpenRay",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T23:07:11.998Z"
-    },
-    {
-      "repo": "zueston/proxy-hub",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T23:07:11.998Z"
-    },
-    {
-      "repo": "yafeisun/v2raynode",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T23:07:11.998Z"
-    },
-    {
-      "repo": "SnapdragonLee/SystemProxy",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T23:07:11.998Z"
-    },
-    {
-      "repo": "Aethersailor/Custom_OpenClash_Rules",
-      "reason": "evicted_max_sources",
-      "at": "2026-11-28T23:07:11.998Z"
-    },
     {
       "repo": "free-nodes/clashfree",
       "reason": "evicted_max_sources",
@@ -2005,6 +1929,81 @@
       "repo": "Billow001/free-nodes-sub",
       "reason": "evicted_max_sources",
       "at": "2026-12-05T05:02:19.668Z"
+    },
+    {
+      "repo": "Mokafela/Config-Finder",
+      "reason": "forgotten_unverified",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "share-daily/node",
+      "reason": "forgotten_unverified",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "sakha1370/OpenRay",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "zueston/proxy-hub",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "yafeisun/v2raynode",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "SnapdragonLee/SystemProxy",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "Aethersailor/Custom_OpenClash_Rules",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "free-nodes/clashfree",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "lvkuiyong/four-in-one-proxy-template",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "dfhhvc/freenodes",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "sunmiao4458/free-proxy-airport",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "zhuhaiuk/free-nodes",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "vincent20240707/free-v2ray-nodes",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "hbc1997/nodefusion",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
+    },
+    {
+      "repo": "yuluo688/clash-hot-countries",
+      "reason": "evicted_max_sources",
+      "at": "2026-12-05T14:54:49.481Z"
     }
   ]
 }
