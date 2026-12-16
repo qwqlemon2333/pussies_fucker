@@ -1,10 +1,18 @@
 proxies:
-  - name: JP-U0001F1EFU0001F1F5-@Raydikalx-ED2C7E
-    server: 161.33.40.150
-    port: 8443
+  - name: "GB---zhuhai.uk-02-[b8916a5ddd32ce8f]"
+    type: anytls
+    server: h1.woyaosongwaimai.top
+    port: 55010
+    password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+    udp: true
+    sni: atluk.jueduibupao.top
+  - name: The-Netherlands---146.103.102.187---By-q
     type: hysteria2
-    password: 4em6pSwp8V1an8JsuUmK
-    sni: jp2v4.derekhuang.dpdns.org
+    server: 146.103.102.187
+    port: 443
+    password: 9acefc01-f649-42f8-a09e-9d62414f140b
+    udp: true
+    sni: docs.blog-forme.ru
   - name: Germany---178.17.58.55---By-q31r
     type: hysteria2
     server: 178.17.58.55
@@ -12,7 +20,7 @@ proxies:
     password: M2NbFywBXjS9Ova8SgqRrQkp
     udp: true
     sni: de-tg.fastlanehosting.ru
-  - name: ProxyRift-120
+  - name: ProxyRift-251
     type: 'hysteria2'
     server: 'dc1.evilnet.lat'
     port: 443
@@ -26,91 +34,83 @@ proxies:
     port: 443
     password: M2NbFywBXjS9Ova8SgqRrQkp
     udp: true
-  - name: ProxyRift-1556
-    type: 'ss'
-    server: '102.133.165.160'
+  - name: 102.133.165.160
+    type: ss
+    server: 102.133.165.160
     port: 16233
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'Xsy8Ox4yOV3xLlpxtjzs3X'
+    password: Xsy8Ox4yOV3xLlpxtjzs3X
+    cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ProxyRift-1836
+  - name: ProxyRift-1763
     type: 'ss'
     server: '102.37.156.224'
     port: 443
     cipher: 'chacha20-ietf-poly1305'
     password: 'aduB9HGxQHjA2SBMRjkHX6'
     udp: true
-  - name: ProxyRift-169
-    type: 'ss'
-    server: '108.129.118.103'
-    port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    password: '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
-    udp: true
-  - name: ProxyRift-168
+  - name: ProxyRift-1431
     type: 'ss'
     server: '108.129.240.236'
     port: 443
     cipher: '2022-blake3-chacha20-poly1305'
     password: '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
     udp: true
-  - name: ProxyRift-217
+  - name: ProxyRift-1945
     type: 'ss'
     server: '108.181.121.170'
     port: 443
     cipher: 'chacha20-ietf-poly1305'
     password: 'qItG8SueYQcP'
     udp: true
-  - name: ProxyRift-1371
-    type: 'ss'
-    server: '108.181.121.178'
+  - name: "SS44-414-XX-ss-?"
+    type: ss
+    server: "108.181.121.178"
     port: 443
-    cipher: 'chacha20-ietf-poly1305'
-    password: 'WSyL4XTwNsdv'
-    udp: true
-  - name: ProxyRift-089
+    cipher: "chacha20-ietf-poly1305"
+    password: "WSyL4XTwNsdv"
+  - name: ProxyRift-103
     type: 'ss'
     server: '108.181.122.170'
     port: 443
     cipher: 'chacha20-ietf-poly1305'
     password: 'CJmTCCx7Ltud'
     udp: true
-  - name: 108.181.124.226
-    type: ss
-    server: 108.181.124.226
+  - name: ProxyRift-023
+    type: 'ss'
+    server: '108.181.124.226'
     port: 443
-    password: 6daLqV3AjUb3
-    cipher: chacha20-ietf-poly1305
+    cipher: 'chacha20-ietf-poly1305'
+    password: '6daLqV3AjUb3'
     udp: true
-  - name: ProxyRift-018
+  - name: ProxyRift-010
     type: 'ss'
     server: '108.181.133.138'
     port: 443
     cipher: 'chacha20-ietf-poly1305'
     password: 'H12pAAJYL'
     udp: true
-  - name: ProxyRift-1648
+  - name: ProxyRift-126
     type: 'ss'
     server: '108.181.88.2'
     port: 443
     cipher: 'chacha20-ietf-poly1305'
     password: '6yzcGxLalx0T'
     udp: true
-  - name: ProxyRift-078
+  - name: ProxyRift-079
     type: 'ss'
     server: '108.181.9.202'
     port: 443
     cipher: 'chacha20-ietf-poly1305'
     password: 'G5p6ww4o67HB'
     udp: true
-  - name: ProxyRift-1244
-    type: 'ss'
-    server: '109.104.152.88'
+  - name: 109.104.152.88
+    type: ss
+    server: 109.104.152.88
     port: 19999
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-  - name: ProxyRift-1359
+  - name: ProxyRift-1746
     type: 'ss'
     server: '123.31.38.177'
     port: 19999
@@ -124,248 +124,257 @@ proxies:
     password: "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
     cipher: 2022-blake3-aes-256-gcm
     udp: true
-  - name: ProxyRift-1892
+  - name: ProxyRift-1440
     type: 'ss'
-    server: '13.38.46.30'
+    server: '13.38.30.148'
     port: 443
     cipher: '2022-blake3-chacha20-poly1305'
     password: '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
     udp: true
-  - name: ProxyRift-179
-    type: 'ss'
-    server: '13.38.54.58'
+  - name: "@MDvpnSEC"
+    type: ss
+    server: 13.38.46.30
     port: 443
-    cipher: '2022-blake3-chacha20-poly1305'
-    password: '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
+    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+    cipher: 2022-blake3-chacha20-poly1305
     udp: true
-  - name: ProxyRift-141
+  - name: shadowsocks-2165991473
+    type: ss
+    server: 13.38.54.58
+    port: 443
+    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+  - name: ProxyRift-310
     type: 'ss'
     server: '13.38.76.129'
     port: 443
     cipher: '2022-blake3-chacha20-poly1305'
     password: '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
     udp: true
-  - name: ProxyRift-1671
+  - name: ProxyRift-1527
     type: 'ss'
     server: '13.39.158.181'
     port: 443
     cipher: '2022-blake3-chacha20-poly1305'
     password: '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
     udp: true
-  - name: GB-U0001F1ECU0001F1E7-@Raydikalx-539294
-    server: 13.40.154.145
-    port: 443
+  - name: GB-@VPNine1
     type: ss
-    cipher: 2022-blake3-chacha20-poly1305
+    server: 13.40.45.212
+    port: 443
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    cipher: 2022-blake3-chacha20-poly1305
     udp: true
-  - name: ProxyRift-158
+  - name: ProxyRift-118
     type: 'ss'
     server: '134.195.198.163'
     port: 443
     cipher: 'chacha20-ietf-poly1305'
     password: 'PmCqK98WqhSC'
     udp: true
-  - name: ProxyRift-075
+  - name: ProxyRift-068
     type: 'ss'
     server: '135.148.42.13'
     port: 8388
     cipher: 'aes-256-gcm'
     password: 'itzvpn@321'
     udp: true
-  - name: ProxyRift-1234
-    type: 'ss'
-    server: '136.148.77.250'
+  - name: canfingV2rayNG-88
+    type: ss
+    server: 136.148.77.250
     port: 8388
-    cipher: 'aes-256-gcm'
-    password: 'itzvpn@321'
+    password: itzvpn@321
+    cipher: aes-256-gcm
     udp: true
-  - name: ProxyRift-1337
+  - name: ProxyRift-1666
     type: 'ss'
     server: '136.176.200.9'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1210
+  - name: ProxyRift-1566
     type: 'ss'
     server: '137.184.89.151'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-098
+  - name: ProxyRift-012
     type: 'ss'
     server: '138.197.89.234'
     port: 28960
     cipher: 'chacha20-ietf-poly1305'
     password: 'DZRy4Q3QH0jUGfKFl2jDCZ'
     udp: true
-  - name: ProxyRift-219
+  - name: ProxyRift-1706
     type: 'ss'
     server: '138.199.55.243'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1335
+  - name: ProxyRift-1660
     type: 'ss'
     server: '141.164.34.105'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1847
+  - name: ProxyRift-1423
     type: 'ss'
     server: '141.98.101.178'
     port: 443
     cipher: 'aes-128-gcm'
     password: 'shadowsocks'
     udp: true
-  - name: ProxyRift-167
+  - name: ProxyRift-1424
     type: 'ss'
     server: '141.98.101.179'
     port: 443
     cipher: 'aes-128-gcm'
     password: 'shadowsocks'
     udp: true
-  - name: ProxyRift-1854
-    type: 'ss'
-    server: '141.98.101.181'
+  - name: "@V2rayNGVPN"
+    type: ss
+    server: 141.98.101.181
     port: 443
-    cipher: 'aes-128-gcm'
-    password: 'shadowsocks'
+    password: shadowsocks
+    cipher: aes-128-gcm
     udp: true
-  - name: ProxyRift-1793
-    type: 'ss'
-    server: '141.98.101.182'
+  - name: 141.98.101.182
+    type: ss
+    server: 141.98.101.182
     port: 443
-    cipher: 'aes-128-gcm'
-    password: 'shadowsocks'
+    password: shadowsocks
+    cipher: aes-128-gcm
     udp: true
-  - name: ProxyRift-198
+  - name: ProxyRift-1665
     type: 'ss'
     server: '142.202.51.22'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1218
+  - name: ProxyRift-1576
     type: 'ss'
     server: '142.214.215.218'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1309
-    type: 'ss'
-    server: '145.79.177.201'
-    port: 8388
-    cipher: 'aes-256-gcm'
-    password: 'itzvpn@321'
-    udp: true
-  - name: ProxyRift-1347
+  - name: ProxyRift-1720
     type: 'ss'
     server: '149.22.83.129'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1340
+  - name: ProxyRift-1461
     type: 'ss'
-    server: '149.22.91.238'
+    server: '149.22.94.213'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1251
+  - name: ProxyRift-1626
     type: 'ss'
     server: '149.40.57.133'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1243
+  - name: ProxyRift-1613
     type: 'ss'
     server: '149.40.57.134'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1245
+  - name: ProxyRift-1675
     type: 'ss'
     server: '149.40.57.135'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1247
+  - name: ProxyRift-1600
     type: 'ss'
     server: '149.40.57.138'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1590
-    type: 'ss'
-    server: '149.88.106.73'
+  - name: AetrisVPN
+    type: ss
+    server: 149.88.106.73
     port: 19999
-    cipher: 'aes-256-gcm'
-    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-  - name: ProxyRift-1348
+  - name: ProxyRift-1721
     type: 'ss'
     server: '149.88.106.74'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1343
+  - name: ProxyRift-1718
     type: 'ss'
     server: '149.88.107.47'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-1342
+  - name: ProxyRift-1717
     type: 'ss'
     server: '149.88.107.74'
     port: 19999
     cipher: 'aes-256-gcm'
     password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: ProxyRift-177
+  - name: ProxyRift-1425
     type: 'ss'
     server: '15.188.147.219'
     port: 443
     cipher: '2022-blake3-chacha20-poly1305'
     password: '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
     udp: true
-  - name: ProxyRift-2000
-    type: 'vless'
-    server: '103.106.229.177'
+  - name: "@ConfigV2RayNG-2"
+    type: ss
+    server: 15.204.246.108
+    port: 8881
+    password: kDWvXYZoTBcGkC4
+    cipher: aes-256-gcm
+    udp: true
+  - name: SG-@v2ray_xray_configs-4177b
+    type: vless
+    server: 103.106.229.177
     port: 21001
+    uuid: 67952583-8572-42e1-943d-0602794f885b
     udp: true
-    uuid: '67952583-8572-42e1-943d-0602794f885b'
     tls: true
-    servername: 'www.cloudflare.com'
-    client-fingerprint: 'firefox'
+    servername: www.cloudflare.com
+    network: tcp
+    client-fingerprint: firefox
     reality-opts:
-      public-key: 'IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA'
-      short-id: 'a51c3ccb2320024a'
-  - name: ProxyRift-060
-    type: 'vless'
-    server: '103.106.229.177'
+      public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+      short-id: a51c3ccb2320024a
+  - name: SG-@v2ray_xray_configs-a6dc5
+    type: vless
+    server: 103.106.229.177
     port: 21002
+    uuid: 67952583-8572-42e1-943d-0602794f885b
     udp: true
-    uuid: '67952583-8572-42e1-943d-0602794f885b'
     tls: true
-    servername: 'www.cloudflare.com'
-    client-fingerprint: 'random'
+    servername: www.cloudflare.com
+    network: tcp
+    client-fingerprint: random
     reality-opts:
-      public-key: 'IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA'
-      short-id: 'd9a6b52e98121db2'
-  - name: ProxyRift-1958
+      public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+      short-id: d9a6b52e98121db2
+  - name: ProxyRift-1948
     type: 'vless'
     server: '103.106.229.177'
     port: 21003
@@ -377,35 +386,47 @@ proxies:
     reality-opts:
       public-key: 'IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA'
       short-id: 'f3602a3a1cf928b7'
-  - name: SG-@v2ray_xray_configs-50093
-    type: vless
-    server: 103.106.229.177
+  - name: ProxyRift-1563
+    type: 'vless'
+    server: '103.106.229.177'
     port: 21004
-    uuid: 67952583-8572-42e1-943d-0602794f885b
     udp: true
+    uuid: '67952583-8572-42e1-943d-0602794f885b'
     tls: true
-    servername: www.cloudflare.com
-    network: tcp
-    client-fingerprint: chrome
+    servername: 'www.cloudflare.com'
+    client-fingerprint: 'chrome'
     reality-opts:
-      public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-      short-id: 4e0418d648f86141
-  - name: VLESS-Reality-gRPC-0005
-    type: vless
-    server: 103.112.70.144
+      public-key: 'IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA'
+      short-id: '4e0418d648f86141'
+  - name: ProxyRift-1406
+    type: 'vless'
+    server: '103.112.70.144'
     port: 40812
-    uuid: e12d6313-f094-484d-9bb7-7d232cc2eea3
     udp: true
+    uuid: 'e12d6313-f094-484d-9bb7-7d232cc2eea3'
     tls: true
-    servername: de.jetstoreapp.ru
-    network: grpc
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: 359506367b77
+    servername: 'de.jetstoreapp.ru'
+    client-fingerprint: 'firefox'
     reality-opts:
-      public-key: vJz_VJOY2yUq045ZAp4zd1xiD1_Z95lfr60c3-iulFA
-      short-id: 74d2306dfa48ad69
-  - name: ProxyRift-683
+      public-key: 'vJz_VJOY2yUq045ZAp4zd1xiD1_Z95lfr60c3-iulFA'
+      short-id: '74d2306dfa48ad69'
+    network: 'grpc'
+    grpc-opts:
+      grpc-service-name: '359506367b77'
+  - name: ProxyRift-256
+    type: 'vless'
+    server: '103.137.215.121'
+    port: 443
+    udp: true
+    uuid: '7d68db13-75fc-4b2f-a2c6-e4923dc3d308'
+    flow: 'xtls-rprx-vision'
+    tls: true
+    servername: 'www.apple.com'
+    client-fingerprint: 'firefox'
+    reality-opts:
+      public-key: 'Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA'
+      short-id: '9de0781494911ff3'
+  - name: ProxyRift-474
     type: 'vmess'
     server: '103.14.27.207'
     port: 1270
@@ -415,14 +436,43 @@ proxies:
     cipher: 'auto'
     tls: true
     servername: 'xmfhlpy.com'
-  - name: BR-@Raydikalx-0248DF
-    type: vmess
-    server: 103.88.232.55
+  - name: ProxyRift-1505
+    type: 'vmess'
+    server: '103.88.232.55'
     port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    udp: true
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    servername: 'xmfhlpy.com'
+  - name: US-@Raydikalx-125CAC
+    type: vmess
+    server: 104.16.0.1
+    port: 443
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
     cipher: auto
     alterId: 0
     udp: true
     tls: true
-    servername: xmfhlpy.com
-    network: tcp
+    servername: vmess.lbw666.dpdns.org
+    network: ws
+    ws-opts:
+      headers:
+        Host: vmess.lbw666.dpdns.org
+      path: /ws
+  - name: US-@Raydikalx-C17500
+    type: vmess
+    server: 104.16.0.1
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    network: ws
+    ws-opts:
+      headers:
+        Host: v2ray1.dozapp.xyz
+      path: /lMnsZUN4/
