@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18T21:26:56.132Z",
+  "generated_at": "2026-12-19T02:58:41.312Z",
   "mode": "ci",
-  "duration_s": 192.8,
+  "duration_s": 137.2,
   "recency": {
     "days": 5,
-    "cutoff": "2026-12-13T21:23:43Z",
-    "cutoff_date": "2026-12-13"
+    "cutoff": "2026-12-14T02:56:24Z",
+    "cutoff_date": "2026-12-14"
   },
   "discovery": {
     "counts": {
-      "discovered": 765,
-      "eligible_stage1": 764,
+      "discovered": 752,
+      "eligible_stage1": 751,
       "commit_verified": 140,
-      "recent": 132,
-      "stale_dropped": 8,
-      "unverified_cap": 624,
+      "recent": 139,
+      "stale_dropped": 1,
+      "unverified_cap": 611,
       "selected": 60,
-      "files": 156
+      "files": 155
     },
     "queries": [
       {
         "query": "topic:v2ray",
         "pages": 3,
         "items": 300,
-        "total_count": 684,
+        "total_count": 656,
         "error": null
       },
       {
@@ -37,14 +37,14 @@
         "query": "topic:clash",
         "pages": 3,
         "items": 300,
-        "total_count": 867,
+        "total_count": 796,
         "error": null
       },
       {
         "query": "topic:clash-config",
         "pages": 1,
-        "items": 12,
-        "total_count": 12,
+        "items": 11,
+        "total_count": 11,
         "error": null
       },
       {
@@ -58,58 +58,58 @@
         "query": "topic:shadowsocks",
         "pages": 3,
         "items": 300,
-        "total_count": 364,
+        "total_count": 343,
         "error": null
       },
       {
         "query": "topic:hysteria",
         "pages": 1,
-        "items": 38,
-        "total_count": 38,
+        "items": 37,
+        "total_count": 37,
         "error": null
       },
       {
         "query": "topic:vmess",
         "pages": 3,
-        "items": 255,
-        "total_count": 255,
+        "items": 247,
+        "total_count": 247,
         "error": null
       },
       {
         "query": "vmess subscription",
-        "pages": 2,
-        "items": 100,
-        "total_count": 100,
+        "pages": 1,
+        "items": 97,
+        "total_count": 97,
         "error": null
       },
       {
         "query": "free v2ray nodes",
         "pages": 1,
-        "items": 35,
-        "total_count": 35,
+        "items": 34,
+        "total_count": 34,
         "error": null
       },
       {
         "query": "clash subscription free",
         "pages": 1,
-        "items": 52,
-        "total_count": 52,
+        "items": 50,
+        "total_count": 50,
         "error": null
       },
       {
         "query": "free proxies nodes",
         "pages": 1,
-        "items": 25,
-        "total_count": 25,
+        "items": 24,
+        "total_count": 24,
         "error": null
       }
     ],
     "api": {
       "authenticated": true,
-      "core_requests": 259,
+      "core_requests": 8,
       "core_budget": null,
-      "search_requests": 21,
-      "cache_hits": 1,
+      "search_requests": 20,
+      "cache_hits": 119,
       "offline": false,
       "stopped": null,
       "stopped_search": null,
@@ -120,15 +120,14 @@
   "transports": [
     "raw-direct",
     "gh-proxy.com",
-    "jsdelivr-direct",
-    "ghproxy.net"
+    "jsdelivr-direct"
   ],
   "transport_detail": {
     "raw-direct": {
       "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/vmess.txt.yaml",
       "status": 200,
-      "bytes": 776222,
-      "seconds": 0.1,
+      "bytes": 770277,
+      "seconds": 0.23,
       "ok": true,
       "error": null
     },
@@ -136,7 +135,7 @@
       "url": "https://cdn.jsdelivr.net/gh/asgharkapk/Sub-Config-Extractor@main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/vmess.txt.yaml",
       "status": 200,
       "bytes": 776222,
-      "seconds": 0.5,
+      "seconds": 0.67,
       "ok": true,
       "error": null
     },
@@ -151,17 +150,17 @@
     "gh-proxy.com": {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/vmess.txt.yaml",
       "status": 200,
-      "bytes": 776222,
-      "seconds": 0.19,
+      "bytes": 770277,
+      "seconds": 0.25,
       "ok": true,
       "error": null
     },
     "ghproxy.net": {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/vmess.txt.yaml",
-      "status": 200,
-      "bytes": 776222,
-      "seconds": 3.63,
-      "ok": true,
+      "status": 0,
+      "bytes": 0,
+      "seconds": 8,
+      "ok": false,
       "error": null
     },
     "raw-proxied": {
@@ -175,7 +174,7 @@
   },
   "registry": {
     "total": 60,
-    "refreshed": 59,
+    "refreshed": 60,
     "added": [
       "vincent20240707/free-v2ray-nodes",
       "sakha1370/OpenRay",
@@ -184,6 +183,7 @@
       "zueston/proxy-hub",
       "yafeisun/v2raynode",
       "hamzawih0/zorVPN",
+      "danhiil/sub",
       "sunmiao4458/free-proxy-airport",
       "Aethersailor/Custom_OpenClash_Rules",
       "zhuhaiuk/free-nodes",
@@ -196,72 +196,77 @@
       {
         "repo": "sakha1370/OpenRay",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "zueston/proxy-hub",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "yafeisun/v2raynode",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "SnapdragonLee/SystemProxy",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "Aethersailor/Custom_OpenClash_Rules",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "free-nodes/clashfree",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "dfhhvc/freenodes",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "zhuhaiuk/free-nodes",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "vincent20240707/free-v2ray-nodes",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "longyang1233/free-nodes-sub",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "yuluo688/clash-hot-countries",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "sunmiao4458/free-proxy-airport",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
-      },
-      {
-        "repo": "Leechuihui/FreeHarbor",
-        "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
       },
       {
         "repo": "hamzawih0/zorVPN",
         "reason": "evicted_max_sources",
-        "at": "2026-12-18T21:26:56.021Z"
+        "at": "2026-12-19T02:58:41.219Z"
+      },
+      {
+        "repo": "nostalume/FreeNodes",
+        "reason": "evicted_max_sources",
+        "at": "2026-12-19T02:58:41.219Z"
+      },
+      {
+        "repo": "zhangdunlong/free-v2ray-nodes",
+        "reason": "evicted_max_sources",
+        "at": "2026-12-19T02:58:41.219Z"
       }
     ],
     "evicted": [
@@ -277,12 +282,11 @@
       "longyang1233/free-nodes-sub",
       "yuluo688/clash-hot-countries",
       "sunmiao4458/free-proxy-airport",
-      "Leechuihui/FreeHarbor",
-      "hamzawih0/zorVPN"
+      "hamzawih0/zorVPN",
+      "nostalume/FreeNodes",
+      "zhangdunlong/free-v2ray-nodes"
     ],
-    "unverified": [
-      "wzmwayne/proxy-node"
-    ],
+    "unverified": [],
     "note": "removed = 本轮被请出花名册的源（stale/404/archived/连续未验证/超上限）"
   },
   "sources": [
@@ -294,8 +298,8 @@
       "commit": "2026-12-18T12:19:44Z",
       "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/vmess.txt.yaml",
       "status": 200,
-      "bytes": 776222,
-      "parsed": 2809,
+      "bytes": 770277,
+      "parsed": 2774,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -308,8 +312,8 @@
       "commit": "2026-12-18T12:19:44Z",
       "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/vless.txt.yaml",
       "status": 200,
-      "bytes": 35424,
-      "parsed": 108,
+      "bytes": 39515,
+      "parsed": 118,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -322,8 +326,8 @@
       "commit": "2026-12-18T12:19:44Z",
       "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/v2ray/itsyebekhe/PSG/subscriptions/clash/vmess.yaml",
       "status": 200,
-      "bytes": 6705,
-      "parsed": 21,
+      "bytes": 7014,
+      "parsed": 22,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -336,8 +340,8 @@
       "commit": "2026-12-18T20:02:17Z",
       "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-clash.yaml",
       "status": 200,
-      "bytes": 475771,
-      "parsed": 1999,
+      "bytes": 480786,
+      "parsed": 2000,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -350,8 +354,8 @@
       "commit": "2026-12-18T20:02:17Z",
       "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-clash.yaml",
       "status": 200,
-      "bytes": 40087,
-      "parsed": 140,
+      "bytes": 48066,
+      "parsed": 152,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -364,7 +368,7 @@
       "commit": "2026-12-18T20:02:17Z",
       "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-singbox.json",
       "status": 200,
-      "bytes": 641594,
+      "bytes": 678977,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -379,8 +383,8 @@
       "commit": "2026-12-18T17:22:52Z",
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt",
       "status": 200,
-      "bytes": 1241836,
-      "parsed": 3952,
+      "bytes": 1249725,
+      "parsed": 3936,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -393,8 +397,8 @@
       "commit": "2026-12-18T17:22:52Z",
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/vmess.txt",
       "status": 200,
-      "bytes": 1475424,
-      "parsed": 2869,
+      "bytes": 1472128,
+      "parsed": 2861,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -407,7 +411,7 @@
       "commit": "2026-12-18T17:22:52Z",
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt",
       "status": 200,
-      "bytes": 86156,
+      "bytes": 85192,
       "parsed": 195,
       "transport": "raw-direct",
       "shape": "base64-list",
@@ -463,8 +467,8 @@
       "commit": "2026-12-18T12:21:56Z",
       "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/protocols/vmess_base64.txt",
       "status": 200,
-      "bytes": 6586404,
-      "parsed": 11817,
+      "bytes": 6737296,
+      "parsed": 12127,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -477,8 +481,8 @@
       "commit": "2026-12-18T12:21:56Z",
       "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/protocols/vmess.txt",
       "status": 200,
-      "bytes": 4939961,
-      "parsed": 11817,
+      "bytes": 5053130,
+      "parsed": 12127,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -491,8 +495,8 @@
       "commit": "2026-12-18T12:21:56Z",
       "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/protocols/trojan_base64.txt",
       "status": 200,
-      "bytes": 984568,
-      "parsed": 4107,
+      "bytes": 976924,
+      "parsed": 4083,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -547,12 +551,11 @@
       "commit": "2026-12-18T21:13:40Z",
       "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
       "status": 200,
-      "bytes": 3793188,
-      "parsed": 0,
+      "bytes": 3757272,
+      "parsed": 6976,
       "transport": "raw-direct",
-      "shape": "unknown",
-      "attempts_tried": 1,
-      "error": "fetched but parsed 0 nodes"
+      "shape": "base64-list",
+      "attempts_tried": 1
     },
     {
       "repo": "MustafaBaqer/VestraNet-Nodes",
@@ -562,8 +565,8 @@
       "commit": "2026-12-18T21:13:40Z",
       "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
       "status": 200,
-      "bytes": 2844890,
-      "parsed": 6729,
+      "bytes": 2817952,
+      "parsed": 6976,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -576,8 +579,8 @@
       "commit": "2026-12-18T21:13:40Z",
       "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt",
       "status": 200,
-      "bytes": 1778679,
-      "parsed": 5040,
+      "bytes": 1726567,
+      "parsed": 4895,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -618,8 +621,8 @@
       "commit": "2026-12-18T12:28:15Z",
       "url": "https://raw.githubusercontent.com/samur005/free-subs/master/free_subs.txt",
       "status": 200,
-      "bytes": 671987,
-      "parsed": 2172,
+      "bytes": 679665,
+      "parsed": 2135,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -632,7 +635,7 @@
       "commit": "2026-12-18T12:28:15Z",
       "url": "https://raw.githubusercontent.com/samur005/free-subs/master/free_subs_small.txt",
       "status": 200,
-      "bytes": 124834,
+      "bytes": 147766,
       "parsed": 400,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -690,8 +693,8 @@
       "commit": "2026-12-18T18:47:50Z",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_base64_Sub.txt",
       "status": 200,
-      "bytes": 2845208,
-      "parsed": 8623,
+      "bytes": 2881376,
+      "parsed": 8683,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -704,8 +707,8 @@
       "commit": "2026-12-18T18:47:50Z",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt",
       "status": 200,
-      "bytes": 2133904,
-      "parsed": 8623,
+      "bytes": 2161032,
+      "parsed": 8683,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -718,8 +721,8 @@
       "commit": "2026-12-18T18:47:50Z",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Base64/Sub16_base64.txt",
       "status": 200,
-      "bytes": 253720,
-      "parsed": 497,
+      "bytes": 251216,
+      "parsed": 496,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -774,8 +777,8 @@
       "commit": "2026-12-18T21:00:47Z",
       "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/All/All_Configs_Sub.txt",
       "status": 200,
-      "bytes": 2123089,
-      "parsed": 8565,
+      "bytes": 2152757,
+      "parsed": 8644,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -788,8 +791,8 @@
       "commit": "2026-12-18T21:00:47Z",
       "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/All/Base64/All_Configs_base64_Sub.txt",
       "status": 200,
-      "bytes": 2830788,
-      "parsed": 8565,
+      "bytes": 2870344,
+      "parsed": 8644,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -802,7 +805,7 @@
       "commit": "2026-12-18T21:00:47Z",
       "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Sub2.txt",
       "status": 200,
-      "bytes": 127751,
+      "bytes": 130841,
       "parsed": 494,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -816,7 +819,7 @@
       "commit": "2026-12-18T21:04:42Z",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/protocol/vmess/clash-0003.yaml",
       "status": 200,
-      "bytes": 680870,
+      "bytes": 681263,
       "parsed": 2000,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -830,7 +833,7 @@
       "commit": "2026-12-18T21:04:42Z",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/protocol/vmess/clash-0002.yaml",
       "status": 200,
-      "bytes": 667442,
+      "bytes": 666858,
       "parsed": 2000,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -844,7 +847,7 @@
       "commit": "2026-12-18T21:04:42Z",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/protocol/vmess/clash-0001.yaml",
       "status": 200,
-      "bytes": 604677,
+      "bytes": 604101,
       "parsed": 2000,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -858,7 +861,7 @@
       "commit": "2026-12-18T18:32:05Z",
       "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/subscriptions.json",
       "status": 200,
-      "bytes": 5789,
+      "bytes": 5793,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -873,8 +876,8 @@
       "commit": "2026-12-18T18:32:05Z",
       "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/all.yaml",
       "status": 200,
-      "bytes": 53253,
-      "parsed": 172,
+      "bytes": 108524,
+      "parsed": 500,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -887,8 +890,8 @@
       "commit": "2026-12-18T18:32:05Z",
       "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/socks5.yaml",
       "status": 200,
-      "bytes": 43477,
-      "parsed": 137,
+      "bytes": 84824,
+      "parsed": 313,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -901,8 +904,8 @@
       "commit": "2026-12-18T13:01:41Z",
       "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt",
       "status": 200,
-      "bytes": 300591,
-      "parsed": 1498,
+      "bytes": 281693,
+      "parsed": 1378,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -915,8 +918,8 @@
       "commit": "2026-12-18T13:01:41Z",
       "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt",
       "status": 200,
-      "bytes": 400789,
-      "parsed": 1498,
+      "bytes": 375593,
+      "parsed": 1378,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -929,7 +932,7 @@
       "commit": "2026-12-18T13:01:41Z",
       "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/stats.json",
       "status": 200,
-      "bytes": 3113,
+      "bytes": 3111,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -1029,7 +1032,7 @@
       "commit": "2026-12-18T01:24:02Z",
       "url": "https://raw.githubusercontent.com/vincent20240707/free-v2ray-nodes/main/subscriptions.txt",
       "status": 200,
-      "bytes": 2234,
+      "bytes": 1729,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -1147,7 +1150,7 @@
       "commit": "2026-12-18T21:00:51Z",
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub17.txt",
       "status": 200,
-      "bytes": 15424,
+      "bytes": 14059,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -1161,7 +1164,7 @@
       "commit": "2026-12-18T21:00:51Z",
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub4.txt",
       "status": 200,
-      "bytes": 15410,
+      "bytes": 14224,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -1175,7 +1178,7 @@
       "commit": "2026-12-18T21:00:51Z",
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt",
       "status": 200,
-      "bytes": 15114,
+      "bytes": 11182,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -1189,8 +1192,8 @@
       "commit": "2026-12-18T19:24:36Z",
       "url": "https://raw.githubusercontent.com/mohammadaz2/v2rayConfigsForYou/main/sub/vmess.txt",
       "status": 200,
-      "bytes": 49204,
-      "parsed": 125,
+      "bytes": 50135,
+      "parsed": 128,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -1203,8 +1206,8 @@
       "commit": "2026-12-18T19:24:36Z",
       "url": "https://raw.githubusercontent.com/mohammadaz2/v2rayConfigsForYou/main/sub/vless.txt",
       "status": 200,
-      "bytes": 88043,
-      "parsed": 275,
+      "bytes": 80416,
+      "parsed": 253,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -1217,8 +1220,8 @@
       "commit": "2026-12-18T19:24:36Z",
       "url": "https://raw.githubusercontent.com/mohammadaz2/v2rayConfigsForYou/main/sub/trojan.txt",
       "status": 200,
-      "bytes": 1905,
-      "parsed": 7,
+      "bytes": 2298,
+      "parsed": 8,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -1231,8 +1234,8 @@
       "commit": "2026-12-18T09:42:23Z",
       "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless.txt",
       "status": 200,
-      "bytes": 5469515,
-      "parsed": 22139,
+      "bytes": 5581050,
+      "parsed": 22543,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -1245,8 +1248,8 @@
       "commit": "2026-12-18T09:42:23Z",
       "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vmess.txt",
       "status": 200,
-      "bytes": 38650,
-      "parsed": 96,
+      "bytes": 56825,
+      "parsed": 148,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -1259,8 +1262,8 @@
       "commit": "2026-12-18T09:42:23Z",
       "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless/reality.txt",
       "status": 200,
-      "bytes": 515243,
-      "parsed": 1983,
+      "bytes": 580197,
+      "parsed": 2239,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -1273,8 +1276,8 @@
       "commit": "2026-12-18T21:20:30Z",
       "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt",
       "status": 200,
-      "bytes": 11039,
-      "parsed": 26,
+      "bytes": 167318,
+      "parsed": 393,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -1287,8 +1290,8 @@
       "commit": "2026-12-18T21:20:30Z",
       "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt",
       "status": 200,
-      "bytes": 2173,
-      "parsed": 10,
+      "bytes": 96553,
+      "parsed": 384,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -1301,8 +1304,8 @@
       "commit": "2026-12-18T21:20:30Z",
       "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml",
       "status": 200,
-      "bytes": 12499,
-      "parsed": 37,
+      "bytes": 283626,
+      "parsed": 798,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1427,8 +1430,8 @@
       "commit": "2026-12-18T17:56:36Z",
       "url": "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
       "status": 200,
-      "bytes": 39456,
-      "parsed": 191,
+      "bytes": 60618,
+      "parsed": 310,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1441,8 +1444,8 @@
       "commit": "2026-12-18T17:56:36Z",
       "url": "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub",
       "status": 200,
-      "bytes": 65724,
-      "parsed": 191,
+      "bytes": 96572,
+      "parsed": 310,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -1540,8 +1543,8 @@
       "commit": "2026-12-18T20:27:22Z",
       "url": "https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/clash.yaml",
       "status": 200,
-      "bytes": 445101,
-      "parsed": 1858,
+      "bytes": 473193,
+      "parsed": 1988,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1554,8 +1557,8 @@
       "commit": "2026-12-18T20:27:22Z",
       "url": "https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/fast/clash.yaml",
       "status": 200,
-      "bytes": 134533,
-      "parsed": 577,
+      "bytes": 134090,
+      "parsed": 549,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1568,8 +1571,8 @@
       "commit": "2026-12-18T20:27:22Z",
       "url": "https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/v2rayng.txt",
       "status": 200,
-      "bytes": 486400,
-      "parsed": 1710,
+      "bytes": 513292,
+      "parsed": 1822,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -1596,8 +1599,8 @@
       "commit": "2026-12-18T21:17:55Z",
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
       "status": 200,
-      "bytes": 4632821,
-      "parsed": 11777,
+      "bytes": 4685341,
+      "parsed": 11921,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1610,8 +1613,8 @@
       "commit": "2026-12-18T21:17:55Z",
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/clash.yaml",
       "status": 200,
-      "bytes": 3176191,
-      "parsed": 8374,
+      "bytes": 3208280,
+      "parsed": 8462,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1624,8 +1627,8 @@
       "commit": "2026-12-18T21:17:55Z",
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/heavy/clash.yaml",
       "status": 200,
-      "bytes": 1967148,
-      "parsed": 4795,
+      "bytes": 1976049,
+      "parsed": 4813,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1638,8 +1641,8 @@
       "commit": "2026-12-18T21:23:13Z",
       "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash.yaml",
       "status": 200,
-      "bytes": 329358,
-      "parsed": 660,
+      "bytes": 359762,
+      "parsed": 725,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1652,8 +1655,8 @@
       "commit": "2026-12-18T21:23:13Z",
       "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash-provider.yaml",
       "status": 200,
-      "bytes": 154670,
-      "parsed": 660,
+      "bytes": 168324,
+      "parsed": 725,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1666,8 +1669,8 @@
       "commit": "2026-12-18T21:23:13Z",
       "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/sub.txt",
       "status": 200,
-      "bytes": 228800,
-      "parsed": 664,
+      "bytes": 236832,
+      "parsed": 727,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -1722,7 +1725,7 @@
       "commit": "2026-12-18T17:08:54Z",
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/clash.yaml",
       "status": 200,
-      "bytes": 233972,
+      "bytes": 231228,
       "parsed": 500,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -1736,7 +1739,7 @@
       "commit": "2026-12-18T17:08:54Z",
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/nodes",
       "status": 200,
-      "bytes": 98400,
+      "bytes": 93161,
       "parsed": 500,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -1750,7 +1753,7 @@
       "commit": "2026-12-18T17:08:54Z",
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/sub",
       "status": 200,
-      "bytes": 131200,
+      "bytes": 124216,
       "parsed": 500,
       "transport": "raw-direct",
       "shape": "base64-list",
@@ -1764,7 +1767,7 @@
       "commit": "2026-12-18T13:01:16Z",
       "url": "https://raw.githubusercontent.com/zueston/proxy-hub/main/out/clash.yaml",
       "status": 200,
-      "bytes": 378653,
+      "bytes": 377843,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -1779,7 +1782,7 @@
       "commit": "2026-12-18T13:01:16Z",
       "url": "https://raw.githubusercontent.com/zueston/proxy-hub/main/out/nodes.json",
       "status": 200,
-      "bytes": 185687,
+      "bytes": 183293,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -1823,7 +1826,7 @@
       "commit": "2026-12-18T17:38:41Z",
       "url": "https://raw.githubusercontent.com/shifeiquan520/shifeiquan3/main/output/nodes.json",
       "status": 200,
-      "bytes": 57066,
+      "bytes": 57049,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -1940,7 +1943,7 @@
       "commit": "2026-12-18T21:23:30Z",
       "url": "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/clash.yaml",
       "status": 200,
-      "bytes": 33680,
+      "bytes": 33389,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -1954,7 +1957,7 @@
       "commit": "2026-12-18T21:23:30Z",
       "url": "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-nodes.txt",
       "status": 200,
-      "bytes": 12909,
+      "bytes": 13004,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -1975,6 +1978,34 @@
       "attempts_tried": 1
     },
     {
+      "repo": "danhiil/sub",
+      "canonical": "danhiil/sub",
+      "branch": "main",
+      "path": "clash.yaml",
+      "commit": "2026-12-19T02:48:37Z",
+      "url": "https://raw.githubusercontent.com/danhiil/sub/main/clash.yaml",
+      "status": 200,
+      "bytes": 65702,
+      "parsed": 146,
+      "transport": "raw-direct",
+      "shape": "clash-yaml",
+      "attempts_tried": 1
+    },
+    {
+      "repo": "danhiil/sub",
+      "canonical": "danhiil/sub",
+      "branch": "main",
+      "path": "sub.txt",
+      "commit": "2026-12-19T02:48:37Z",
+      "url": "https://raw.githubusercontent.com/danhiil/sub/main/sub.txt",
+      "status": 200,
+      "bytes": 59989,
+      "parsed": 96,
+      "transport": "raw-direct",
+      "shape": "base64-list",
+      "attempts_tried": 1
+    },
+    {
       "repo": "sunmiao4458/free-proxy-airport",
       "canonical": "sunmiao4458/free-proxy-airport",
       "branch": "main",
@@ -1982,8 +2013,8 @@
       "commit": "2026-12-18T21:17:07Z",
       "url": "https://raw.githubusercontent.com/sunmiao4458/free-proxy-airport/main/output/clash.yaml",
       "status": 200,
-      "bytes": 21885,
-      "parsed": 72,
+      "bytes": 24499,
+      "parsed": 75,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -1996,7 +2027,7 @@
       "commit": "2026-12-18T02:37:21Z",
       "url": "https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-clash.yaml",
       "status": 200,
-      "bytes": 89810,
+      "bytes": 86757,
       "parsed": 200,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -2010,8 +2041,8 @@
       "commit": "2026-12-18T02:37:21Z",
       "url": "https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-v2ray.txt",
       "status": 200,
-      "bytes": 77889,
-      "parsed": 200,
+      "bytes": 79841,
+      "parsed": 196,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -2024,8 +2055,8 @@
       "commit": "2026-12-18T02:37:21Z",
       "url": "https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-v2ray-plain.txt",
       "status": 200,
-      "bytes": 58414,
-      "parsed": 200,
+      "bytes": 59880,
+      "parsed": 196,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -2038,8 +2069,8 @@
       "commit": "2026-12-18T12:42:10Z",
       "url": "https://raw.githubusercontent.com/hbc1997/nodefusion/main/out/clash.yaml",
       "status": 200,
-      "bytes": 33513,
-      "parsed": 98,
+      "bytes": 32569,
+      "parsed": 94,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -2052,7 +2083,7 @@
       "commit": "2026-12-18T12:42:10Z",
       "url": "https://raw.githubusercontent.com/hbc1997/nodefusion/main/out/nodes.json",
       "status": 200,
-      "bytes": 17835,
+      "bytes": 17477,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -2067,8 +2098,8 @@
       "commit": "2026-12-18T12:42:10Z",
       "url": "https://raw.githubusercontent.com/hbc1997/nodefusion/main/out/sub_base64.txt",
       "status": 200,
-      "bytes": 30995,
-      "parsed": 98,
+      "bytes": 29127,
+      "parsed": 94,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -2109,7 +2140,7 @@
       "commit": "2026-12-18T17:13:17Z",
       "url": "https://raw.githubusercontent.com/owenlee3/my-nodes/main/output/clash.yaml",
       "status": 200,
-      "bytes": 42675,
+      "bytes": 42624,
       "parsed": 150,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -2167,7 +2198,7 @@
       "commit": "2026-12-18T21:05:09Z",
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
       "status": 200,
-      "bytes": 6277,
+      "bytes": 6325,
       "parsed": 32,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -2181,8 +2212,8 @@
       "commit": "2026-12-18T21:05:09Z",
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
       "status": 200,
-      "bytes": 4136,
-      "parsed": 8,
+      "bytes": 5020,
+      "parsed": 12,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -2209,8 +2240,8 @@
       "commit": "2026-12-18T20:55:37Z",
       "url": "https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/submerge/converted.txt",
       "status": 200,
-      "bytes": 1560157,
-      "parsed": 3867,
+      "bytes": 1568409,
+      "parsed": 3874,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -2223,8 +2254,8 @@
       "commit": "2026-12-18T20:55:37Z",
       "url": "https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/submerge/US.txt",
       "status": 200,
-      "bytes": 334413,
-      "parsed": 776,
+      "bytes": 345053,
+      "parsed": 797,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -2237,8 +2268,8 @@
       "commit": "2026-12-18T20:55:37Z",
       "url": "https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/submerge/IR.txt",
       "status": 200,
-      "bytes": 100589,
-      "parsed": 251,
+      "bytes": 101925,
+      "parsed": 247,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -2308,8 +2339,8 @@
       "commit": "2026-12-18T19:56:45Z",
       "url": "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt",
       "status": 200,
-      "bytes": 221996,
-      "parsed": 710,
+      "bytes": 257716,
+      "parsed": 814,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -2322,8 +2353,8 @@
       "commit": "2026-12-18T19:56:45Z",
       "url": "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt",
       "status": 200,
-      "bytes": 166495,
-      "parsed": 710,
+      "bytes": 193287,
+      "parsed": 814,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -2336,7 +2367,7 @@
       "commit": "2026-12-18T12:00:21Z",
       "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
       "status": 200,
-      "bytes": 16488,
+      "bytes": 16920,
       "parsed": 47,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -2350,8 +2381,8 @@
       "commit": "2026-12-18T12:00:21Z",
       "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt",
       "status": 200,
-      "bytes": 13001,
-      "parsed": 49,
+      "bytes": 13015,
+      "parsed": 48,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -2364,8 +2395,8 @@
       "commit": "2026-12-18T12:00:21Z",
       "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt",
       "status": 200,
-      "bytes": 17337,
-      "parsed": 49,
+      "bytes": 17357,
+      "parsed": 48,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -2420,8 +2451,8 @@
       "commit": "2026-12-18T07:29:16Z",
       "url": "https://raw.githubusercontent.com/yuluo688/clash-hot-countries/master/clash-hot-countries-zh.yaml",
       "status": 200,
-      "bytes": 2442,
-      "parsed": 18,
+      "bytes": 2942,
+      "parsed": 23,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -2434,8 +2465,8 @@
       "commit": "2026-12-18T07:29:16Z",
       "url": "https://raw.githubusercontent.com/yuluo688/clash-hot-countries/master/clash-hot-countries.yaml",
       "status": 200,
-      "bytes": 2442,
-      "parsed": 18,
+      "bytes": 2942,
+      "parsed": 23,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -2448,64 +2479,22 @@
       "commit": "2026-12-18T07:29:16Z",
       "url": "https://raw.githubusercontent.com/yuluo688/clash-hot-countries/master/clash-hot-countries-en.yaml",
       "status": 200,
-      "bytes": 2347,
-      "parsed": 18,
+      "bytes": 2821,
+      "parsed": 23,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
-    },
-    {
-      "repo": "Alirewa/V2ray-Configs",
-      "canonical": "Alirewa/V2ray-Configs",
-      "branch": "main",
-      "path": "sub3.txt",
-      "commit": "2026-12-18T20:47:00Z",
-      "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub3.txt",
-      "status": 200,
-      "bytes": 34460,
-      "parsed": 100,
-      "transport": "raw-direct",
-      "shape": "base64-list",
-      "attempts_tried": 1
-    },
-    {
-      "repo": "Alirewa/V2ray-Configs",
-      "canonical": "Alirewa/V2ray-Configs",
-      "branch": "main",
-      "path": "sub1.txt",
-      "commit": "2026-12-18T20:47:00Z",
-      "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt",
-      "status": 200,
-      "bytes": 30708,
-      "parsed": 100,
-      "transport": "raw-direct",
-      "shape": "base64-list",
-      "attempts_tried": 1
-    },
-    {
-      "repo": "Alirewa/V2ray-Configs",
-      "canonical": "Alirewa/V2ray-Configs",
-      "branch": "main",
-      "path": "sub2.txt",
-      "commit": "2026-12-18T20:47:00Z",
-      "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub2.txt",
-      "status": 200,
-      "bytes": 28188,
-      "parsed": 100,
-      "transport": "raw-direct",
-      "shape": "base64-list",
-      "attempts_tried": 1
     }
   ],
-  "tcp_alive": 2595,
-  "proxy_verified": 74,
-  "probe_seconds": 23.2,
+  "tcp_alive": 2470,
+  "proxy_verified": 84,
+  "probe_seconds": 23.3,
   "probe": {
     "ran": true,
     "cached": false,
-    "verified": 74,
+    "verified": 84,
     "tested": 400,
-    "seconds": 23.2,
+    "seconds": 23.3,
     "api_port": 9090,
     "attempts": 2,
     "partial": false,
@@ -2516,28 +2505,28 @@
     "ran": true,
     "ok": true,
     "dropped": [],
-    "nodes": 74,
+    "nodes": 84,
     "message": ""
   },
   "totals": {
-    "raw_files": 156,
-    "raw_bytes": 126901407,
-    "raw": 341018,
-    "unique": 59928,
-    "insecure_dropped": 47940,
-    "private_dropped": 111,
-    "dead_dropped": 1405,
-    "kept": 74,
-    "alive_tcp": 2595,
-    "proxy_verified": 74,
+    "raw_files": 155,
+    "raw_bytes": 128365425,
+    "raw": 352430,
+    "unique": 60387,
+    "insecure_dropped": 48700,
+    "private_dropped": 122,
+    "dead_dropped": 1530,
+    "kept": 84,
+    "alive_tcp": 2470,
+    "proxy_verified": 84,
     "unnameable_dropped": 0,
-    "duplicates_dropped": 224750,
-    "content_duplicates_dropped": 212202,
-    "endpoint_duplicates_dropped": 12548,
+    "duplicates_dropped": 234463,
+    "content_duplicates_dropped": 221984,
+    "endpoint_duplicates_dropped": 12479,
     "invalid_dropped": 8,
     "live_candidates": 4000,
     "live_candidates_capped": true,
-    "uri_skipped": 0,
+    "uri_skipped": 1,
     "repos": 60,
     "files": 130
   },
@@ -2551,99 +2540,102 @@
     "binary": "/home/runner/work/pussies_fucker/pussies_fucker/bin/mihomo",
     "geoip_rules": false,
     "ok": true,
-    "message": "time=\"2026-12-18T21:26:56.066748860Z\" level=info msg=\"Geosite Matcher implementation: succinct\" | time=\"2026-12-18T21:26:56.066914360Z\" level=info msg=\"Initial configuration complete, total time: 0ms\" | configuration file /home/runner/work/pussies_fucker/pussies_fucker/.verify/config-test/config.yaml test is successful"
+    "message": "time=\"2026-12-19T02:58:41.254715736Z\" level=info msg=\"Geosite Matcher implementation: succinct\" | time=\"2026-12-19T02:58:41.254842474Z\" level=info msg=\"Initial configuration complete, total time: 0ms\" | configuration file /home/runner/work/pussies_fucker/pussies_fucker/.verify/config-test/config.yaml test is successful"
   },
   "drop_reasons": {
-    "insecure": 14782,
-    "sni_ip_literal": 3714,
-    "weak_ss_cipher": 1407,
-    "trojan_no_tls": 536,
-    "vmess_weak_cipher": 615,
-    "tls_disabled": 33158,
-    "plaintext_proxy": 1391,
-    "private": 111,
-    "reality_no_pubkey": 367,
+    "insecure": 14841,
+    "sni_ip_literal": 3897,
+    "weak_ss_cipher": 1381,
+    "trojan_no_tls": 539,
+    "vmess_weak_cipher": 646,
+    "tls_disabled": 33859,
+    "plaintext_proxy": 1654,
+    "private": 122,
+    "reality_no_pubkey": 370,
     "bad_port": 8,
     "weak_ssr_cipher": 87,
     "adapter_reality_shortid": 4,
-    "adapter_reality_pubkey": 16,
-    "adapter_ss_method": 100,
+    "adapter_reality_pubkey": 17,
+    "adapter_ss_method": 82,
+    "adapter_unknown_type": 29,
     "adapter_ss2022_key": 44
   },
   "parse_errors": {
-    "vmess_b64": 371,
-    "exception": 90,
+    "vmess_b64": 485,
+    "exception": 95,
     "vless_shape": 70,
-    "vmess_json": 19,
-    "trojan_shape": 25,
+    "trojan_shape": 24,
     "trojan_addr": 1,
-    "hy2_addr": 2,
     "no_type": 14,
-    "ss_userinfo": 32441,
-    "ss_addr": 48,
+    "ss_addr": 52,
+    "vmess_json": 60,
+    "ss_userinfo": 32437,
     "vmess_missing": 1
   },
   "by_type": {
-    "hysteria2": 5,
-    "ss": 60,
-    "vless": 6,
-    "vmess": 3
+    "hysteria2": 7,
+    "ss": 58,
+    "trojan": 1,
+    "vless": 13,
+    "vmess": 4,
+    "wireguard": 1
   },
   "raw_by_type": {
-    "vmess": 118818,
-    "vless": 170351,
-    "ss": 30288,
-    "trojan": 18566,
-    "hysteria2": 1413,
-    "tuic": 49,
-    "http": 885,
-    "socks5": 302,
-    "socks4": 204,
+    "vmess": 125242,
+    "vless": 173473,
+    "ss": 30978,
+    "trojan": 18570,
+    "tuic": 98,
+    "hysteria2": 2188,
+    "http": 1043,
+    "socks5": 508,
+    "hysteria": 22,
+    "socks4": 103,
     "ssr": 87,
     "anytls": 30,
-    "hysteria": 16,
-    "wireguard": 9
+    "wireguard": 59,
+    "shadowsocks": 29
   },
   "fastest": [
     {
-      "name": "ProxyRift-002",
-      "type": "ss",
-      "server": "108.181.133.138",
-      "port": 443,
-      "rtt_ms": 2.2,
-      "probe_delay_ms": 22
+      "name": "ProxyRift-1194",
+      "type": "vmess",
+      "server": "104.16.0.1",
+      "port": 8443,
+      "rtt_ms": 6.4,
+      "probe_delay_ms": 4147
     },
     {
-      "name": "ProxyRift-004",
-      "type": "ss",
-      "server": "135.148.42.13",
-      "port": 8388,
-      "rtt_ms": 2.9,
-      "probe_delay_ms": 27
+      "name": "FR_82293KB/sM003-260806-[e0209c44f9b3]",
+      "type": "vless",
+      "server": "103.116.7.10",
+      "port": 2053,
+      "rtt_ms": 6.8,
+      "probe_delay_ms": 1581
     },
     {
-      "name": "AetrisVPN-3",
-      "type": "ss",
-      "server": "142.202.48.122",
-      "port": 19999,
-      "rtt_ms": 7,
-      "probe_delay_ms": 292
+      "name": "103.116.7.67",
+      "type": "vless",
+      "server": "103.116.7.67",
+      "port": 2083,
+      "rtt_ms": 6.9,
+      "probe_delay_ms": 69
     },
     {
-      "name": "ProxyRift-021",
-      "type": "ss",
-      "server": "138.197.89.234",
-      "port": 28960,
-      "rtt_ms": 7.6,
-      "probe_delay_ms": 35
+      "name": "@happ_tmn-15",
+      "type": "vless",
+      "server": "103.116.7.220",
+      "port": 2096,
+      "rtt_ms": 8.7,
+      "probe_delay_ms": 106
     },
     {
-      "name": "[]",
-      "type": "ss",
-      "server": "142.202.48.28",
-      "port": 19999,
-      "rtt_ms": 7.8,
-      "probe_delay_ms": 48
+      "name": "103.116.7.100",
+      "type": "vless",
+      "server": "103.116.7.100",
+      "port": 2087,
+      "rtt_ms": 22.3,
+      "probe_delay_ms": 122
     }
   ],
   "config": {
