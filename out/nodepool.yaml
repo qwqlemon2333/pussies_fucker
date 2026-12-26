@@ -40,40 +40,47 @@ proxies:
     password: aduB9HGxQHjA2SBMRjkHX6
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: AetrisVPN
+  - name: ZikkOVpnBot
     type: ss
     server: 103.14.27.185
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot
+  - name: ZikkOVpnBot-2
     type: ss
     server: 103.14.27.239
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-2
+  - name: ZikkOVpnBot-3
     type: ss
     server: 103.14.27.77
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: 104.224.80.123
+  - name: ZikkOVpnBot-4
     type: ss
     server: 104.224.80.123
     port: 48048
     password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: shadowsocks-2174437879
-    type: ss
+  - name: "11"
     server: 107.149.35.18
     port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    type: ss
     cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "1"
+    server: 107.149.35.9
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
   - name: shadowsocks-2214739239
     type: ss
@@ -82,18 +89,32 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: "@vasl_bashim"
+  - name: 14110@proxy_online_net
     type: ss
     server: 108.129.117.112
     port: 443
     password: 5uxEPIPoUGUfPq6/9+4ONasWk2al6MM44/yRm/Ud3hk=
     cipher: 2022-blake3-chacha20-poly1305
     udp: true
-  - name: "@V2rayNPVTConfig"
+  - name: "@V2rayNGVPN"
+    type: ss
+    server: 108.129.135.31
+    port: 443
+    password: AzpSZW2CKEWCoUoPmT1G1mc3YhmANTJoeSk9TYjiHxg=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+  - name: "@filembad"
     type: ss
     server: 108.129.235.95
     port: 443
     password: C1x3Ctb6zh3a8Q4XdzzysSfljLpV53eIEn4MKj71CoQ=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+  - name: IE-@VPNine1
+    type: ss
+    server: 108.130.104.205
+    port: 443
+    password: ufONg4qs89aj76HMnmuSy80e6dtvpQl0SRpSAClRbig=
     cipher: 2022-blake3-chacha20-poly1305
     udp: true
   - name: 14116@proxy_online_net
@@ -103,18 +124,11 @@ proxies:
     password: v0Ulk9E2exgqPlvC83JQsahRsTMKDpZvpaKBGHq8yGs=
     cipher: 2022-blake3-chacha20-poly1305
     udp: true
-  - name: DE_93.4MB/s
+  - name: "@vpnsal"
     type: ss
     server: 108.130.109.144
     port: 443
     password: x1WCLDGbNF+B51OKTuk3f3QXMUrMp3egH/0RIhX95Po=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-  - name: "[]t.me/ConfigsHub"
-    type: ss
-    server: 108.130.99.113
-    port: 443
-    password: I93wFuJExzHqGU4ITlMnP2hBDGdPKfbySEzIc8bW2qY=
     cipher: 2022-blake3-chacha20-poly1305
     udp: true
   - name: 108.181.121.170
@@ -124,33 +138,33 @@ proxies:
     password: qItG8SueYQcP
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ZikkOVpnBot-3
+  - name: ZikkOVpnBot-5
     type: ss
     server: 108.181.121.178
     port: 443
     password: WSyL4XTwNsdv
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: "251269"
+  - name: NL-108.181.124.226-0232
     type: ss
     server: 108.181.124.226
     port: 443
     password: 6daLqV3AjUb3
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: shadowsocks-2072360305
+  - name: "743"
     type: ss
     server: 108.181.133.138
     port: 443
     password: H12pAAJYL
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: shadowsocks-2066778717
-    type: ss
+  - name: US-U0001F1FAU0001F1F8-@Raydikalx-1B1316
     server: 108.181.88.2
     port: 443
-    password: 6yzcGxLalx0T
+    type: ss
     cipher: chacha20-ietf-poly1305
+    password: 6yzcGxLalx0T
     udp: true
   - name: shadowsocks-2074020386
     type: ss
@@ -159,36 +173,35 @@ proxies:
     password: G5p6ww4o67HB
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: ZikkOVpnBot-4
+  - name: ZikkOVpnBot-6
     type: ss
     server: 109.104.152.123
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: US-SS-clashmeta-005EE3BF
+  - name: ZikkOVpnBot-7
     type: ss
     server: 109.104.152.164
     port: 19999
-    cipher: aes-256-gcm
-    sub_tag: A004-260618
-    udp: true
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: ZikkOVpnBot-5
+    cipher: aes-256-gcm
+    udp: true
+  - name: shadowsocks-2205943015
     type: ss
     server: 109.104.152.217
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-6
+  - name: ZZ-SS-au1rxx-clash-342912D9
     type: ss
     server: 109.104.152.242
     port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-7
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: shadowsocks-2205942966
     type: ss
     server: 109.104.152.243
     port: 19999
@@ -209,40 +222,33 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: "@prrofile_purple-()"
-    type: ss
-    server: 109.104.152.86
+  - name: ProxyRift-031
+    type: 'ss'
+    server: '109.104.152.86'
     port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
     udp: true
-  - name: 109.104.152.88
+  - name: ZikkOVpnBot-10
     type: ss
     server: 109.104.152.88
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-10
+  - name: ZikkOVpnBot-11
     type: ss
     server: 109.104.152.96
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-11
+  - name: ZikkOVpnBot-12
     type: ss
     server: 109.104.152.98
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
-    udp: true
-  - name: 115.161.136.145
-    type: ss
-    server: 115.161.136.145
-    port: 10099
-    password: "12242"
-    cipher: chacha20-ietf-poly1305
     udp: true
   - name: 123.31.38.177
     type: ss
@@ -251,14 +257,14 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: shadowsocks-1827145330
+  - name: ZikkOVpnBot-13
     type: ss
     server: 129.150.59.74
     port: 14384
     password: "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
     cipher: 2022-blake3-aes-256-gcm
     udp: true
-  - name: FR-@VPNine1
+  - name: "@filembad-2"
     type: ss
     server: 13.38.103.224
     port: 443
@@ -272,19 +278,19 @@ proxies:
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     cipher: 2022-blake3-chacha20-poly1305
     udp: true
-  - name: "[]t.me/ConfigsHub-2"
+  - name: "@prrofile_purple-()"
     type: ss
     server: 13.38.12.96
     port: 443
     password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     cipher: 2022-blake3-chacha20-poly1305
     udp: true
-  - name: "@appsooner"
-    type: ss
-    server: 13.38.59.163
+  - name: ProxyRift-063
+    type: 'ss'
+    server: '13.38.59.163'
     port: 443
-    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-    cipher: 2022-blake3-chacha20-poly1305
+    cipher: '2022-blake3-chacha20-poly1305'
+    password: '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
     udp: true
   - name: shadowsocks-2024424092
     type: ss
@@ -307,18 +313,32 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: AetrisVPN-2
+  - name: "@ICV2RAY"
     type: ss
     server: 134.195.199.25
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-12
+  - name: "39"
+    type: ss
+    server: 134.195.199.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+  - name: ZikkOVpnBot-14
     type: ss
     server: 135.148.42.13
     port: 8388
     password: itzvpn@321
+    cipher: aes-256-gcm
+    udp: true
+  - name: 136.176.124.9
+    type: ss
+    server: 136.176.124.9
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
   - name: TW-136.176.200.18-6125
@@ -328,7 +348,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: TW-136.176.200.9-6124
+  - name: 136.176.200.9
     type: ss
     server: 136.176.200.9
     port: 19999
@@ -342,7 +362,14 @@ proxies:
     password: 20d0c39f4d08c6c36d7cfb6a5eb67b15
     cipher: chacha20-ietf-poly1305
     udp: true
-  - name: AetrisVPN-3
+  - name: "[www.v2nodes.com]-ss-US-1612"
+    type: ss
+    server: 138.197.89.234
+    port: 28960
+    password: DZRy4Q3QH0jUGfKFl2jDCZ
+    cipher: chacha20-ietf-poly1305
+    udp: true
+  - name: AetrisVPN
     type: ss
     server: 138.199.55.226
     port: 19999
@@ -356,92 +383,98 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-13
+  - name: ZikkOVpnBot-15
     type: ss
     server: 139.64.164.103
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: shadowsocks-2181825003
+  - name: ZikkOVpnBot-16
     type: ss
     server: 139.64.164.118
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-14
+  - name: ZikkOVpnBot-17
     type: ss
     server: 139.64.164.123
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-15
+  - name: shadowsocks-2179486743
     type: ss
     server: 139.64.164.73
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: AetrisVPN-4
+  - name: ZikkOVpnBot-18
     type: ss
     server: 139.64.164.78
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: US-SS-clashmeta-00498B6F
+  - name: shadowsocks-2174909764
     type: ss
     server: 139.64.164.90
     port: 19999
-    cipher: aes-256-gcm
-    sub_tag: A004-260618
-    udp: true
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: ZikkOVpnBot-16
+    cipher: aes-256-gcm
+    udp: true
+  - name: ZikkOVpnBot-19
     type: ss
     server: 139.64.165.116
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: shadowsocks-2178649170
+  - name: ZikkOVpnBot-20
     type: ss
     server: 139.64.165.125
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-17
+  - name: shadowsocks-2174909844
     type: ss
     server: 139.64.165.174
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-18
+  - name: ZikkOVpnBot-21
     type: ss
     server: 139.64.165.217
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: US-U0001F1FAU0001F1F8-@Raydikalx-BAC8D2
+  - name: shadowsocks-2174909865
+    type: ss
     server: 139.64.165.22
     port: 19999
-    type: ss
-    cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-19
+  - name: "603"
+    type: ss
+    server: 139.64.165.238
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+  - name: shadowsocks-2178649283
     type: ss
     server: 139.64.165.32
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-20
+  - name: AetrisVPN-2
     type: ss
     server: 139.64.165.6
     port: 19999
@@ -455,13 +488,13 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: "46"
+  - name: ZZ-SS-au1rxx-clash-0B5C3F88
+    type: ss
     server: 140.150.199.18
     port: 19999
-    type: ss
     cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   - name: 140.150.199.26
     type: ss
     server: 140.150.199.26
@@ -469,21 +502,21 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: "1339"
+  - name: 140.150.199.34
     type: ss
     server: 140.150.199.34
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: "@BaleNet_robot"
+  - name: US-@VPNine1
     type: ss
     server: 140.150.199.42
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: "187"
+  - name: "896"
     server: 140.150.199.50
     port: 19999
     type: ss
@@ -504,13 +537,20 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZZ-SS-au1rxx-clash-041F7F6F
+  - name: ZikkOVpnBot-22
     type: ss
     server: 141.164.54.56
     port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
+  - name: "10"
+    server: 141.94.154.95
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
   - name: 141.98.101.178
     type: ss
     server: 141.98.101.178
@@ -518,14 +558,14 @@ proxies:
     password: shadowsocks
     cipher: aes-128-gcm
     udp: true
-  - name: 141.98.101.179
+  - name: GB-141.98.101.179-6002
     type: ss
     server: 141.98.101.179
     port: 443
     password: shadowsocks
     cipher: aes-128-gcm
     udp: true
-  - name: GB-141.98.101.181-5853
+  - name: 141.98.101.181
     type: ss
     server: 141.98.101.181
     port: 443
@@ -539,78 +579,26 @@ proxies:
     password: shadowsocks
     cipher: aes-128-gcm
     udp: true
-  - name: AetrisVPN-5
+  - name: "@hex_proxy"
     type: ss
     server: 142.202.48.118
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     udp: true
-  - name: ZikkOVpnBot-21
-    type: ss
-    server: 142.202.48.119
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-  - name: "251118"
-    type: ss
-    server: 142.202.48.120
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-  - name: ZikkOVpnBot-22
-    type: ss
-    server: 142.202.48.122
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-  - name: ZikkOVpnBot-23
-    type: ss
-    server: 142.202.48.12
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-  - name: AetrisVPN-6
-    type: ss
-    server: 142.202.48.23
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-  - name: AetrisVPN-7
-    type: ss
-    server: 142.202.48.28
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-  - name: ZikkOVpnBot-24
-    type: ss
-    server: 142.202.48.39
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-  - name: ProxyRift-058
-    type: 'vless'
-    server: '100.55.118.73'
+  - name: 100.55.118.73
+    type: vless
+    server: 100.55.118.73
     port: 443
+    uuid: 2785c8cb-a8c9-4233-a59f-ce43cf9b3a91
     udp: true
-    uuid: '2785c8cb-a8c9-4233-a59f-ce43cf9b3a91'
-    encryption: 'none'
     tls: true
-    servername: 'aws17-c3e7.ir-learn.com'
-    client-fingerprint: 'chrome'
-    alpn:
-      - 'http/1.1'
-    network: 'ws'
+    servername: aws17-c3e7.ir-learn.com
+    network: ws
+    client-fingerprint: chrome
     ws-opts:
-      path: '/Cpanel/Api/Logs/key=t2pbubf3irftgbja1x7eh2o9i52nh6mi8z19uoz5p4jo5423x8550yywrdf3yove'
-  - name: ProxyRift-1482
+      path: /Cpanel/Api/Logs/key=t2pbubf3irftgbja1x7eh2o9i52nh6mi8z19uoz5p4jo5423x8550yywrdf3yove
+  - name: ProxyRift-1173
     type: 'vless'
     server: '100.62.176.71'
     port: 443
@@ -625,21 +613,21 @@ proxies:
     network: 'ws'
     ws-opts:
       path: '/Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g'
-  - name: "CYBERPORTAL-White-Keys-#528-t.me/rjsxrd"
-    type: vless
-    server: 102.209.116.7
+  - name: ProxyRift-1924
+    type: 'vless'
+    server: '102.209.116.7'
     port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    flow: 'xtls-rprx-vision'
+    encryption: 'none'
     tls: true
-    servername: cloudflare.com
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: random
+    servername: 'cloudflare.com'
+    client-fingerprint: 'random'
     reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "@CAA_V2ray-TS"
+      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
+      short-id: 'd4b7e8c1a9f2b3e5'
+  - name: "@canfingV2rayNG"
     type: vless
     server: 103.106.229.177
     port: 21001
@@ -652,7 +640,7 @@ proxies:
     reality-opts:
       public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
       short-id: a51c3ccb2320024a
-  - name: vless-1951180710
+  - name: 103.106.229.177
     type: vless
     server: 103.106.229.177
     port: 21002
@@ -665,20 +653,20 @@ proxies:
     reality-opts:
       public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
       short-id: d9a6b52e98121db2
-  - name: ProxyRift-1448
-    type: 'vless'
-    server: '103.106.229.177'
+  - name: SG-U0001F1F8U0001F1EC-@Raydikalx-28A246
+    server: 103.106.229.177
     port: 21003
+    type: vless
+    uuid: 67952583-8572-42e1-943d-0602794f885b
     udp: true
-    uuid: '67952583-8572-42e1-943d-0602794f885b'
-    encryption: 'none'
     tls: true
-    servername: 'www.cloudflare.com'
-    client-fingerprint: 'chrome'
+    servername: www.cloudflare.com
     reality-opts:
-      public-key: 'IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA'
-      short-id: 'f3602a3a1cf928b7'
-  - name: "https://t.me/ConfigsDuke-VLESS-SG"
+      public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+      short-id: f3602a3a1cf928b7
+    client-fingerprint: chrome
+    network: tcp
+  - name: "205696"
     type: vless
     server: 103.106.229.177
     port: 21004
@@ -691,49 +679,35 @@ proxies:
     reality-opts:
       public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
       short-id: 4e0418d648f86141
-  - name: NL-U0001F1F3U0001F1F1-@Raydikalx-84EF5B
-    server: 103.112.70.144
-    port: 32812
-    type: vless
-    uuid: 1e8ba274-ed2a-4374-bab9-e0f4372af9a7
-    udp: true
-    tls: true
-    servername: pl2.jetstoreapp.ru
-    reality-opts:
-      public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
-      short-id: d43a51d6b0196f97
-    client-fingerprint: firefox
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 9d0812dacc59
-  - name: 103.112.70.144
-    type: vless
+  - name: NL-U0001F1F3U0001F1F1-@Raydikalx-AAC0DB
     server: 103.112.70.144
     port: 35812
+    type: vless
     uuid: 1e8ba274-ed2a-4374-bab9-e0f4372af9a7
     udp: true
     tls: true
     servername: jp.jetstoreapp.ru
-    network: grpc
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: 5eb5c18502f0
     reality-opts:
       public-key: cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk
       short-id: 9323df4cb9e0842a
-  - name: ProxyRift-094
-    type: 'vless'
-    server: '103.137.215.121'
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 5eb5c18502f0
+  - name: "[185272]"
+    type: vless
+    server: 103.137.215.121
     port: 443
+    uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
     udp: true
-    uuid: '7d68db13-75fc-4b2f-a2c6-e4923dc3d308'
-    flow: 'xtls-rprx-vision'
     tls: true
-    servername: 'www.apple.com'
-    client-fingerprint: 'chrome'
+    servername: www.apple.com
+    network: tcp
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
     reality-opts:
-      public-key: 'Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA'
-      short-id: '9de0781494911ff3'
+      public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+      short-id: 9de0781494911ff3
   - name: VN-U0001F1FBU0001F1F3-@Raydikalx-CC41E0
     server: 103.162.14.250
     port: 25272
@@ -751,30 +725,53 @@ proxies:
       method: GET
       path:
       - /
-  - name: 103.163.24.22
-    type: vless
+  - name: VN-U0001F1FBU0001F1F3-@Raydikalx-11024B
     server: 103.163.24.22
     port: 56026
+    type: vless
     uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
     udp: true
     tls: true
     servername: www.cloudflare.com
-    network: tcp
-    client-fingerprint: chrome
     reality-opts:
       public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
-      short-id: "99676967e6867063"
-  - name: ProxyRift-281
-    type: 'vmess'
-    server: '103.14.27.207'
+      short-id: '99676967e6867063'
+    client-fingerprint: chrome
+    network: tcp
+  - name: "#11(@hiddifycode)"
+    type: vmess
+    server: 103.14.27.111
     port: 1270
-    udp: true
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
     alterId: 0
-    cipher: 'auto'
+    udp: true
     tls: true
-    servername: 'xmfhlpy.com'
-  - name: ProxyRift-277
+    servername: xmfhlpy.com
+    network: tcp
+  - name: BR-@Raydikalx-AC00FD
+    type: vmess
+    server: 103.14.27.207
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "#12(@hiddifycode)"
+    type: vmess
+    server: 103.88.232.253
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: ProxyRift-876
     type: 'vmess'
     server: '103.88.232.55'
     port: 1270
@@ -784,6 +781,32 @@ proxies:
     cipher: 'auto'
     tls: true
     servername: 'xmfhlpy.com'
+  - name: "#13(@hiddifycode)"
+    type: vmess
+    server: 103.88.233.156
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: US-@Raydikalx-125CAC
+    type: vmess
+    server: 104.16.0.1
+    port: 443
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: vmess.lbw666.dpdns.org
+    network: ws
+    ws-opts:
+      headers:
+        Host: vmess.lbw666.dpdns.org
+      path: /ws
   - name: RELAY-104.16.0.1-1158
     type: vmess
     server: 104.16.0.1
@@ -800,34 +823,6 @@ proxies:
   - name: US-@Raydikalx-4DAF77
     type: vmess
     server: 104.16.0.1
-    port: 8443
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-    cipher: auto
-    alterId: 0
-    udp: true
-    tls: true
-    servername: v2ray1.dozapp.xyz
-    network: ws
-    ws-opts:
-      headers:
-        Host: v2ray1.dozapp.xyz
-      path: /lMnsZUN4/
-  - name: US-@Raydikalx-8B8136
-    type: vmess
-    server: 104.17.0.1
-    port: 80
-    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-    cipher: auto
-    alterId: 0
-    udp: true
-    network: ws
-    ws-opts:
-      headers:
-        Host: vmess.lbw666.dpdns.org
-      path: "/ws?ed=2048"
-  - name: VMess-TLS-0138
-    type: vmess
-    server: 104.17.0.1
     port: 8443
     uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
     cipher: auto
