@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T23:04:58.494Z",
+  "generated_at": "2026-12-31T04:08:47.338Z",
   "ci": true,
   "recency_days": 5,
-  "cutoff": "2026-12-25T23:02:59Z",
-  "cutoff_date": "2026-12-25",
+  "cutoff": "2026-12-26T04:08:08Z",
+  "cutoff_date": "2026-12-26",
   "authenticated": true,
   "queries": [
     {
       "query": "topic:v2ray",
       "pages": 3,
       "items": 300,
-      "total_count": 561,
+      "total_count": 468,
       "error": null
     },
     {
@@ -24,14 +24,14 @@
       "query": "topic:clash",
       "pages": 3,
       "items": 300,
-      "total_count": 751,
+      "total_count": 641,
       "error": null
     },
     {
       "query": "topic:clash-config",
       "pages": 1,
-      "items": 13,
-      "total_count": 13,
+      "items": 14,
+      "total_count": 14,
       "error": null
     },
     {
@@ -45,77 +45,77 @@
       "query": "topic:shadowsocks",
       "pages": 3,
       "items": 300,
-      "total_count": 367,
+      "total_count": 347,
       "error": null
     },
     {
       "query": "topic:hysteria",
-      "pages": 1,
-      "items": 38,
-      "total_count": 38,
-      "error": null
-    },
-    {
-      "query": "topic:vmess",
-      "pages": 3,
-      "items": 269,
-      "total_count": 269,
-      "error": null
-    },
-    {
-      "query": "vmess subscription",
-      "pages": 1,
-      "items": 96,
-      "total_count": 96,
-      "error": null
-    },
-    {
-      "query": "free v2ray nodes",
       "pages": 1,
       "items": 36,
       "total_count": 36,
       "error": null
     },
     {
+      "query": "topic:vmess",
+      "pages": 3,
+      "items": 255,
+      "total_count": 255,
+      "error": null
+    },
+    {
+      "query": "vmess subscription",
+      "pages": 1,
+      "items": 89,
+      "total_count": 89,
+      "error": null
+    },
+    {
+      "query": "free v2ray nodes",
+      "pages": 1,
+      "items": 33,
+      "total_count": 33,
+      "error": null
+    },
+    {
       "query": "clash subscription free",
       "pages": 1,
-      "items": 51,
-      "total_count": 51,
+      "items": 47,
+      "total_count": 47,
       "error": null
     },
     {
       "query": "free proxies nodes",
       "pages": 1,
-      "items": 28,
-      "total_count": 28,
+      "items": 27,
+      "total_count": 27,
       "error": null
     }
   ],
   "api": {
     "authenticated": true,
-    "core_requests": 260,
+    "core_requests": 10,
     "core_budget": null,
     "search_requests": 20,
-    "cache_hits": 0,
+    "cache_hits": 120,
     "offline": false,
     "stopped": null,
     "stopped_search": null,
     "stopped_core": null
   },
   "counts": {
-    "discovered": 792,
-    "eligible_stage1": 791,
-    "commit_verified": 138,
-    "recent": 128,
-    "stale_dropped": 10,
-    "unverified_cap": 651,
+    "discovered": 775,
+    "eligible_stage1": 774,
+    "commit_verified": 139,
+    "recent": 137,
+    "stale_dropped": 2,
+    "unverified_cap": 634,
     "selected": 60,
     "files": 155
   },
   "recent_repos": [
     {
       "full_name": "Pawdroid/Free-servers",
-      "stars": 20765,
+      "stars": 20769,
       "commit_date": "2026-12-30T22:04:35Z",
       "best_score": 14,
       "files": [],
@@ -135,7 +135,7 @@
     },
     {
       "full_name": "junjun266/FreeProxyGo",
-      "stars": 167,
+      "stars": 168,
       "commit_date": "2026-12-30T16:00:00Z",
       "best_score": null,
       "files": [],
@@ -190,6 +190,18 @@
       "drop_reason": null
     },
     {
+      "full_name": "elvisl8/sub-collector",
+      "stars": 1,
+      "commit_date": "2026-12-30T03:39:09Z",
+      "best_score": 22,
+      "files": [
+        "out/merged-clash.yaml",
+        "out/merged-v2ray.txt",
+        "out/merged-v2ray-plain.txt"
+      ],
+      "drop_reason": null
+    },
+    {
       "full_name": "ma-1003/pony-nodes",
       "stars": 1,
       "commit_date": "2026-12-30T19:37:18Z",
@@ -206,29 +218,6 @@
       "drop_reason": "no_subscription_file"
     },
     {
-      "full_name": "elvisl8/sub-collector",
-      "stars": 1,
-      "commit_date": "2026-12-30T03:39:09Z",
-      "best_score": 22,
-      "files": [
-        "out/merged-clash.yaml",
-        "out/merged-v2ray.txt",
-        "out/merged-v2ray-plain.txt"
-      ],
-      "drop_reason": null
-    },
-    {
-      "full_name": "shifeiquan520/shifeiquan3",
-      "stars": 0,
-      "commit_date": "2026-12-30T21:13:07Z",
-      "best_score": 24,
-      "files": [
-        "output/nodes.json",
-        "output/clash.yaml"
-      ],
-      "drop_reason": null
-    },
-    {
       "full_name": "xzm1219311/node-pipeline",
       "stars": 0,
       "commit_date": "2026-12-30T21:04:38Z",
@@ -237,20 +226,21 @@
       "drop_reason": "no_subscription_file"
     },
     {
-      "full_name": "yugezhang27-bit/my-free-nodes",
+      "full_name": "vincent20240707/free-v2ray-nodes",
       "stars": 0,
-      "commit_date": "2026-12-30T18:56:59Z",
-      "best_score": 23,
+      "commit_date": "2026-12-30T09:31:56Z",
+      "best_score": 30,
       "files": [
-        "clash.yaml"
+        "subscriptions.txt",
+        "nodes.txt"
       ],
       "drop_reason": null
     },
     {
-      "full_name": "longyang1233/free-nodes-sub",
+      "full_name": "yugezhang27-bit/my-free-nodes",
       "stars": 0,
-      "commit_date": "2026-12-30T17:12:48Z",
-      "best_score": 21,
+      "commit_date": "2026-12-30T18:56:59Z",
+      "best_score": 23,
       "files": [
         "clash.yaml"
       ],
@@ -267,13 +257,23 @@
       "drop_reason": null
     },
     {
-      "full_name": "vincent20240707/free-v2ray-nodes",
+      "full_name": "shifeiquan520/shifeiquan3",
       "stars": 0,
-      "commit_date": "2026-12-30T09:31:56Z",
-      "best_score": 30,
+      "commit_date": "2026-12-30T21:13:07Z",
+      "best_score": 24,
       "files": [
-        "subscriptions.txt",
-        "nodes.txt"
+        "output/nodes.json",
+        "output/clash.yaml"
+      ],
+      "drop_reason": null
+    },
+    {
+      "full_name": "longyang1233/free-nodes-sub",
+      "stars": 0,
+      "commit_date": "2026-12-30T17:12:48Z",
+      "best_score": 21,
+      "files": [
+        "clash.yaml"
       ],
       "drop_reason": null
     },
@@ -313,7 +313,7 @@
     },
     {
       "full_name": "Jonnyhlkw/free-home-line",
-      "stars": 1169,
+      "stars": 1170,
       "commit_date": "2026-12-30T10:24:50Z",
       "best_score": null,
       "files": [],
@@ -331,7 +331,7 @@
     },
     {
       "full_name": "mehdirzfx/v2ray-sub",
-      "stars": 222,
+      "stars": 223,
       "commit_date": "2026-12-30T10:43:57Z",
       "best_score": null,
       "files": [],
@@ -547,6 +547,17 @@
       "drop_reason": null
     },
     {
+      "full_name": "samur005/free-subs",
+      "stars": 0,
+      "commit_date": "2026-12-30T14:03:20Z",
+      "best_score": 39,
+      "files": [
+        "free_subs.txt",
+        "free_subs_small.txt"
+      ],
+      "drop_reason": null
+    },
+    {
       "full_name": "yuluo688/clash-hot-countries",
       "stars": 0,
       "commit_date": "2026-12-30T21:31:54Z",
@@ -559,19 +570,8 @@
       "drop_reason": null
     },
     {
-      "full_name": "samur005/free-subs",
-      "stars": 0,
-      "commit_date": "2026-12-30T14:03:20Z",
-      "best_score": 39,
-      "files": [
-        "free_subs.txt",
-        "free_subs_small.txt"
-      ],
-      "drop_reason": null
-    },
-    {
       "full_name": "free-nodes/clashfree",
-      "stars": 17992,
+      "stars": 17995,
       "commit_date": "2026-12-30T22:29:09Z",
       "best_score": 25,
       "files": [
@@ -583,7 +583,7 @@
     },
     {
       "full_name": "free-nodes/v2rayfree",
-      "stars": 16300,
+      "stars": 16304,
       "commit_date": "2026-12-30T21:54:16Z",
       "best_score": 14,
       "files": [],
@@ -591,7 +591,7 @@
     },
     {
       "full_name": "sub-store-org/Sub-Store",
-      "stars": 11175,
+      "stars": 11174,
       "commit_date": "2026-12-29T12:04:18Z",
       "best_score": null,
       "files": [],
@@ -599,7 +599,7 @@
     },
     {
       "full_name": "Aethersailor/Custom_OpenClash_Rules",
-      "stars": 6964,
+      "stars": 6965,
       "commit_date": "2026-12-30T19:40:49Z",
       "best_score": 21,
       "files": [
@@ -623,7 +623,7 @@
     },
     {
       "full_name": "SubBoost/subboost",
-      "stars": 1270,
+      "stars": 1287,
       "commit_date": "2026-12-30T19:35:44Z",
       "best_score": null,
       "files": [],
@@ -631,7 +631,7 @@
     },
     {
       "full_name": "zhuhaiuk/free-nodes",
-      "stars": 663,
+      "stars": 664,
       "commit_date": "2026-12-30T22:26:20Z",
       "best_score": 21,
       "files": [
@@ -861,19 +861,8 @@
       "drop_reason": null
     },
     {
-      "full_name": "3inker/v2ray-subscription",
-      "stars": 7,
-      "commit_date": "2026-12-30T19:18:22Z",
-      "best_score": 37,
-      "files": [
-        "subs/all_not_ru.txt",
-        "subs/all_ru.txt"
-      ],
-      "drop_reason": null
-    },
-    {
       "full_name": "happ-tmn/happ-tmn-subscriptions",
-      "stars": 7,
+      "stars": 8,
       "commit_date": "2026-12-30T17:03:26Z",
       "best_score": 29,
       "files": [
@@ -890,6 +879,17 @@
       "best_score": 14,
       "files": [],
       "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "3inker/v2ray-subscription",
+      "stars": 7,
+      "commit_date": "2026-12-30T19:18:22Z",
+      "best_score": 37,
+      "files": [
+        "subs/all_not_ru.txt",
+        "subs/all_ru.txt"
+      ],
+      "drop_reason": null
     },
     {
       "full_name": "driftray/easyxray",
@@ -920,16 +920,8 @@
       "drop_reason": null
     },
     {
-      "full_name": "Kurdeus/V2ray-Workflow",
-      "stars": 3,
-      "commit_date": "2026-12-30T22:37:13Z",
-      "best_score": 12,
-      "files": [],
-      "drop_reason": "max_repos_reached"
-    },
-    {
       "full_name": "badhope/nodepulse",
-      "stars": 2,
+      "stars": 3,
       "commit_date": "2026-12-30T22:47:56Z",
       "best_score": 22,
       "files": [
@@ -940,33 +932,17 @@
       "drop_reason": null
     },
     {
-      "full_name": "Agumuzi/crhopper",
-      "stars": 2,
-      "commit_date": "2026-12-30T21:07:03Z",
-      "best_score": null,
-      "files": [],
-      "drop_reason": "no_subscription_file"
-    },
-    {
-      "full_name": "nodesradar/nodesradar-my",
-      "stars": 1,
-      "commit_date": "2026-12-30T22:50:31Z",
-      "best_score": null,
-      "files": [],
-      "drop_reason": "no_subscription_file"
-    },
-    {
-      "full_name": "Surfboardv2ray/phoenix",
-      "stars": 1,
-      "commit_date": "2026-12-30T22:28:18Z",
-      "best_score": 18,
+      "full_name": "Kurdeus/V2ray-Workflow",
+      "stars": 3,
+      "commit_date": "2026-12-30T22:37:13Z",
+      "best_score": 12,
       "files": [],
       "drop_reason": "max_repos_reached"
     },
     {
-      "full_name": "jLAM-ERR/corvex",
-      "stars": 1,
-      "commit_date": "2026-12-30T21:21:21Z",
+      "full_name": "Agumuzi/crhopper",
+      "stars": 2,
+      "commit_date": "2026-12-30T21:07:03Z",
       "best_score": null,
       "files": [],
       "drop_reason": "no_subscription_file"
@@ -978,6 +954,30 @@
       "best_score": 12,
       "files": [],
       "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "Surfboardv2ray/phoenix",
+      "stars": 1,
+      "commit_date": "2026-12-30T22:28:18Z",
+      "best_score": 18,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "nodesradar/nodesradar-my",
+      "stars": 1,
+      "commit_date": "2026-12-30T22:50:31Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "no_subscription_file"
+    },
+    {
+      "full_name": "jLAM-ERR/corvex",
+      "stars": 1,
+      "commit_date": "2026-12-30T21:21:21Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "no_subscription_file"
     },
     {
       "full_name": "schrodinger01/t3-mcp-events-wake",
@@ -996,12 +996,39 @@
       "drop_reason": "no_subscription_file"
     },
     {
+      "full_name": "romeo5460/unified-proxy-rules",
+      "stars": 0,
+      "commit_date": "2026-12-30T02:52:52Z",
+      "best_score": 17,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "Berlinye555/vpn-node-crawler",
+      "stars": 0,
+      "commit_date": "2026-12-30T02:05:11Z",
+      "best_score": 26,
+      "files": [
+        "output/nodes.json",
+        "output/clash.yaml"
+      ],
+      "drop_reason": null
+    },
+    {
       "full_name": "akpig/foxdetector",
       "stars": 0,
       "commit_date": "2026-12-30T20:12:40Z",
       "best_score": null,
       "files": [],
       "drop_reason": "no_subscription_file"
+    },
+    {
+      "full_name": "skxxxkx666/freeport-manifest",
+      "stars": 0,
+      "commit_date": "2026-12-30T16:15:10Z",
+      "best_score": 20,
+      "files": [],
+      "drop_reason": "max_repos_reached"
     },
     {
       "full_name": "hbc1997/nodefusion",
@@ -1020,14 +1047,6 @@
       "stars": 0,
       "commit_date": "2026-12-30T17:14:56Z",
       "best_score": 14,
-      "files": [],
-      "drop_reason": "max_repos_reached"
-    },
-    {
-      "full_name": "skxxxkx666/freeport-manifest",
-      "stars": 0,
-      "commit_date": "2026-12-30T16:15:10Z",
-      "best_score": 20,
       "files": [],
       "drop_reason": "max_repos_reached"
     },
@@ -1054,25 +1073,6 @@
       "best_score": null,
       "files": [],
       "drop_reason": "no_subscription_file"
-    },
-    {
-      "full_name": "romeo5460/unified-proxy-rules",
-      "stars": 0,
-      "commit_date": "2026-12-30T02:52:52Z",
-      "best_score": 17,
-      "files": [],
-      "drop_reason": "max_repos_reached"
-    },
-    {
-      "full_name": "Berlinye555/vpn-node-crawler",
-      "stars": 0,
-      "commit_date": "2026-12-30T02:05:11Z",
-      "best_score": 26,
-      "files": [
-        "output/nodes.json",
-        "output/clash.yaml"
-      ],
-      "drop_reason": null
     },
     {
       "full_name": "hproxy-com/n8n-nodes-hproxy",
@@ -1122,7 +1122,7 @@
     },
     {
       "full_name": "mahdibland/V2RayAggregator",
-      "stars": 4071,
+      "stars": 4072,
       "commit_date": "2026-12-30T19:53:19Z",
       "best_score": 30,
       "files": [
@@ -1154,7 +1154,7 @@
     },
     {
       "full_name": "0xRadikal/Free-v2ray-Configs",
-      "stars": 1067,
+      "stars": 1068,
       "commit_date": "2026-12-30T23:03:13Z",
       "best_score": 24,
       "files": [
@@ -1166,7 +1166,7 @@
     },
     {
       "full_name": "bq2015/FreeProxies",
-      "stars": 1031,
+      "stars": 1032,
       "commit_date": "2026-12-30T18:06:40Z",
       "best_score": null,
       "files": [],
@@ -1242,7 +1242,7 @@
     },
     {
       "full_name": "shenaba/2s-ui",
-      "stars": 344,
+      "stars": 345,
       "commit_date": "2026-12-30T16:22:09Z",
       "best_score": 17,
       "files": [],
@@ -1351,6 +1351,78 @@
       "best_score": null,
       "files": [],
       "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "flaafix/AetrisVPN",
+      "stars": 36,
+      "commit_date": "2026-12-31T01:27:55Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "Kwisma/Sub-Store-node",
+      "stars": 35,
+      "commit_date": "2026-12-29T22:01:15Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "share-daily/node",
+      "stars": 32,
+      "commit_date": "2026-12-31T00:55:38Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "wzmwayne/proxy-node",
+      "stars": 28,
+      "commit_date": "2026-12-30T22:02:09Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "666OS/m-ui",
+      "stars": 19,
+      "commit_date": "2026-12-30T17:06:28Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "Mokafela/Config-Finder",
+      "stars": 17,
+      "commit_date": "2026-12-31T01:48:04Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "Andrejewild/hiddify-singbox-configs-ru",
+      "stars": 14,
+      "commit_date": "2026-12-31T03:24:10Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "indelingDanil/MyAppVPN-subs",
+      "stars": 12,
+      "commit_date": "2026-12-28T13:41:50Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
+    },
+    {
+      "full_name": "vluma/free-vpn2clash",
+      "stars": 11,
+      "commit_date": "2026-12-30T05:44:53Z",
+      "best_score": null,
+      "files": [],
+      "drop_reason": "max_repos_reached"
     }
   ],
   "repos": [
@@ -1358,7 +1430,7 @@
       "full_name": "asgharkapk/Sub-Config-Extractor",
       "stars": 64,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T13:45:02Z",
+      "pushed_at": "2026-12-30T23:32:20Z",
       "listish": 4,
       "commit": {
         "sha": "ace150f4286fb8e2840b953283e08436c7b61836",
@@ -1380,7 +1452,7 @@
       "full_name": "rekt0ro/ProxyRift",
       "stars": 10,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:14:34Z",
+      "pushed_at": "2026-12-31T04:06:30Z",
       "listish": 4,
       "commit": {
         "sha": "5bae3a6398eb8c0527bc5f5f94042a008ac63be4",
@@ -1404,7 +1476,7 @@
       "full_name": "MatinGhanbari/v2ray-configs",
       "stars": 735,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T20:32:42Z",
+      "pushed_at": "2026-12-31T02:08:28Z",
       "listish": 3,
       "commit": {
         "sha": "f439b49e65e3fc73fe72e52933fefd74a0f25903",
@@ -1425,7 +1497,7 @@
       "full_name": "morpheusadam/v2ray-config",
       "stars": 95,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T20:47:11Z",
+      "pushed_at": "2026-12-30T23:43:17Z",
       "listish": 5,
       "commit": {
         "sha": "c2548fd8c50c2e1fa8de7a68a7afaff802da04bc",
@@ -1493,7 +1565,7 @@
       "full_name": "samur005/free-subs",
       "stars": 0,
       "default_branch": "master",
-      "pushed_at": "2026-12-30T14:03:21Z",
+      "pushed_at": "2026-12-30T23:29:18Z",
       "listish": 5,
       "commit": {
         "sha": "cd9235807ba3ea0aaa474968ede5486b0ab54aca",
@@ -1556,7 +1628,7 @@
       "full_name": "NiREvil/vless",
       "stars": 1413,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:19:48Z",
+      "pushed_at": "2026-12-30T23:51:55Z",
       "listish": 4,
       "commit": {
         "sha": "04ebcf5f9ec539ce20b3c3b38124b20879211b13",
@@ -1577,7 +1649,7 @@
       "full_name": "barry-far/V2ray-Config",
       "stars": 2957,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:23:37Z",
+      "pushed_at": "2026-12-31T02:59:09Z",
       "listish": 3,
       "commit": {
         "sha": "b3eeb43062974cea8055a1eeba74e4ee2405b594",
@@ -1615,7 +1687,7 @@
       "full_name": "AriyanMLZM/github-v2ray-configs",
       "stars": 1,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:30:42Z",
+      "pushed_at": "2026-12-31T03:30:41Z",
       "listish": 5,
       "commit": {
         "sha": "3d37039335ee99ee2d99d9694277dd34b885e72b",
@@ -1659,7 +1731,7 @@
       "full_name": "Thordata/awesome-free-proxy-list",
       "stars": 83,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T18:32:11Z",
+      "pushed_at": "2026-12-31T00:43:09Z",
       "listish": 5,
       "commit": {
         "sha": "18648c814f620350f92145e26b4a0511f2adfa6b",
@@ -1680,7 +1752,7 @@
       "full_name": "chenzhihan1751-cyber/node-sub-zixf",
       "stars": 13,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T06:51:06Z",
+      "pushed_at": "2026-12-30T23:42:30Z",
       "listish": 6,
       "commit": {
         "sha": "e85a022a70b86a3657c28419b56e5cc5f7cee983",
@@ -1703,7 +1775,7 @@
     },
     {
       "full_name": "mahdibland/V2RayAggregator",
-      "stars": 4071,
+      "stars": 4072,
       "default_branch": "master",
       "pushed_at": "2026-12-30T19:53:20Z",
       "listish": 3,
@@ -1728,7 +1800,7 @@
       "full_name": "vincent20240707/free-v2ray-nodes",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T09:31:56Z",
+      "pushed_at": "2026-12-31T01:22:11Z",
       "listish": 6,
       "commit": {
         "sha": "7fdaddf7588bdd213115abddbcc5f025b87b3666",
@@ -1770,7 +1842,7 @@
       "full_name": "sakha1370/OpenRay",
       "stars": 261,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T20:32:33Z",
+      "pushed_at": "2026-12-31T00:28:53Z",
       "listish": 3,
       "commit": {
         "sha": "51c867f6ddbfbd5aa120c301c0fbf36250b01c9b",
@@ -1791,7 +1863,7 @@
       "full_name": "SoliSpirit/SolVPN",
       "stars": 64,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:30:42Z",
+      "pushed_at": "2026-12-31T04:00:56Z",
       "listish": 5,
       "commit": {
         "sha": "30751e68e964e1232c3c12b25fbe5be274f9c4fe",
@@ -1811,9 +1883,9 @@
     },
     {
       "full_name": "happ-tmn/happ-tmn-subscriptions",
-      "stars": 7,
+      "stars": 8,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T17:03:30Z",
+      "pushed_at": "2026-12-30T23:40:16Z",
       "listish": 4,
       "commit": {
         "sha": "06a2263bd81c4e149c2f020c8ffaa6dd069e14da",
@@ -1833,7 +1905,7 @@
       "full_name": "Leechuihui/FreeHarbor",
       "stars": 25,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:23:40Z",
+      "pushed_at": "2026-12-31T03:58:28Z",
       "listish": 4,
       "commit": {
         "sha": "9d1eb0558b6ff9bad99f48c18b158fa456cf6ac0",
@@ -1857,7 +1929,7 @@
       "full_name": "mohammadaz2/v2rayConfigsForYou",
       "stars": 16,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:37:37Z",
+      "pushed_at": "2026-12-31T03:17:59Z",
       "listish": 4,
       "commit": {
         "sha": "9704c322a226b6ab665907ea090430db485bd13e",
@@ -1901,7 +1973,7 @@
       "full_name": "Berlinye555/vpn-node-crawler",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T02:05:12Z",
+      "pushed_at": "2026-12-31T01:55:32Z",
       "listish": 4,
       "commit": {
         "sha": "96c3fd85e8fa5ed8e3b02aa642bd7a94e807b5e1",
@@ -1918,7 +1990,7 @@
     },
     {
       "full_name": "free-nodes/clashfree",
-      "stars": 17992,
+      "stars": 17995,
       "default_branch": "main",
       "pushed_at": "2026-12-30T22:29:10Z",
       "listish": 4,
@@ -1940,7 +2012,7 @@
       "full_name": "mfuu/FreeProxies",
       "stars": 942,
       "default_branch": "master",
-      "pushed_at": "2026-12-30T19:59:28Z",
+      "pushed_at": "2026-12-31T01:26:57Z",
       "listish": 3,
       "commit": {
         "sha": "d576877deac135e25438626cb9f79bd88d96c442",
@@ -1981,7 +2053,7 @@
       "full_name": "guhaoxin123/dsh-vpn",
       "stars": 1,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T18:31:42Z",
+      "pushed_at": "2026-12-31T00:45:45Z",
       "listish": 5,
       "commit": {
         "sha": "963577afca2b32d2909afd8917aa965bcf1c1559",
@@ -1998,9 +2070,9 @@
     },
     {
       "full_name": "0xRadikal/Free-v2ray-Configs",
-      "stars": 1067,
+      "stars": 1068,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T23:03:18Z",
+      "pushed_at": "2026-12-31T04:01:55Z",
       "listish": 3,
       "commit": {
         "sha": "877fa8d8ad9a645cb4688c233ee0280e54986832",
@@ -2023,7 +2095,7 @@
       "full_name": "F0rc3Run/F0rc3Run",
       "stars": 350,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T19:14:16Z",
+      "pushed_at": "2026-12-30T23:47:19Z",
       "listish": 3,
       "commit": {
         "sha": "66c20476446f536b5920b05a195856b1758ef23d",
@@ -2066,7 +2138,7 @@
       "full_name": "LalatinaHub/LatinaSub",
       "stars": 12,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T13:27:20Z",
+      "pushed_at": "2026-12-30T23:34:51Z",
       "listish": 6,
       "commit": {
         "sha": "7f57fe1f12996205a33bec5a962508afd2dc8c1f",
@@ -2089,7 +2161,7 @@
       "full_name": "zueston/proxy-hub",
       "stars": 4,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T06:36:06Z",
+      "pushed_at": "2026-12-30T23:46:50Z",
       "listish": 5,
       "commit": {
         "sha": "c939c9f711b55d394e0d157a601db2723bdf7925",
@@ -2145,7 +2217,7 @@
       "full_name": "AmazingCoderA/PypsCFG",
       "stars": 14,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T18:57:32Z",
+      "pushed_at": "2026-12-31T00:46:20Z",
       "listish": 4,
       "commit": {
         "sha": "cf939cff6cf08ff40bf4a94331ec32ecd3316791",
@@ -2166,7 +2238,7 @@
       "full_name": "hamzawih0/zorVPN",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T23:02:11Z",
+      "pushed_at": "2026-12-31T04:05:58Z",
       "listish": 5,
       "commit": {
         "sha": "a6098de691fd1c5abbb14562baee262db7bad27d",
@@ -2184,7 +2256,7 @@
       "full_name": "q31r/Qode-free-v2ray-proxy",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:57:44Z",
+      "pushed_at": "2026-12-30T23:56:17Z",
       "listish": 5,
       "commit": {
         "sha": "9ded583e1c49b8130139e1daf295363a6eef6802",
@@ -2219,7 +2291,7 @@
       "full_name": "yugezhang27-bit/my-free-nodes",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T18:56:59Z",
+      "pushed_at": "2026-12-31T01:02:07Z",
       "listish": 6,
       "commit": {
         "sha": "cea9732c3a5a47b24e5f7db20b353f3d2b73e485",
@@ -2236,7 +2308,7 @@
       "full_name": "sunmiao4458/free-proxy-airport",
       "stars": 766,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T19:01:08Z",
+      "pushed_at": "2026-12-31T00:25:27Z",
       "listish": 5,
       "commit": {
         "sha": "407751a5b8e518abed653653a7618e3d078d88a2",
@@ -2253,7 +2325,7 @@
       "full_name": "wenxig/free-nodes-sub",
       "stars": 105,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:53:37Z",
+      "pushed_at": "2026-12-31T03:30:16Z",
       "listish": 4,
       "commit": {
         "sha": "c3a4c14731512f7cdbd3501a08ef614bb567f169",
@@ -2273,9 +2345,9 @@
     },
     {
       "full_name": "badhope/nodepulse",
-      "stars": 2,
+      "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:47:58Z",
+      "pushed_at": "2026-12-31T04:04:43Z",
       "listish": 4,
       "commit": {
         "sha": "036aa6bc225645dd28a568138e9216b570eeaf77",
@@ -2298,7 +2370,7 @@
       "full_name": "elvisl8/sub-collector",
       "stars": 1,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T03:39:11Z",
+      "pushed_at": "2026-12-31T03:47:49Z",
       "listish": 6,
       "commit": {
         "sha": "54c557acab7297b373b6bb47fd46f4c124267b2d",
@@ -2354,7 +2426,7 @@
       "full_name": "kzeng/free-proxy-airport",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:00:06Z",
+      "pushed_at": "2026-12-31T03:00:06Z",
       "listish": 5,
       "commit": {
         "sha": "293bc090a4a5769ab5c61a6f443f5f56e4fc9d25",
@@ -2372,7 +2444,7 @@
       "full_name": "owenlee3/my-nodes",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T13:29:59Z",
+      "pushed_at": "2026-12-30T23:10:16Z",
       "listish": 6,
       "commit": {
         "sha": "1762c325569f1f9bfb36144966fc1e229ca183ab",
@@ -2387,7 +2459,7 @@
     },
     {
       "full_name": "Aethersailor/Custom_OpenClash_Rules",
-      "stars": 6964,
+      "stars": 6965,
       "default_branch": "main",
       "pushed_at": "2026-12-30T19:40:50Z",
       "listish": 4,
@@ -2406,9 +2478,9 @@
     },
     {
       "full_name": "zhuhaiuk/free-nodes",
-      "stars": 663,
+      "stars": 664,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T22:26:21Z",
+      "pushed_at": "2026-12-31T03:01:13Z",
       "listish": 4,
       "commit": {
         "sha": "e9cde7a58a9bea23bd4e3b4ac4ce681cce45fbea",
@@ -2433,7 +2505,7 @@
       "full_name": "Surfboardv2ray/Proxy-sorter",
       "stars": 241,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T21:47:07Z",
+      "pushed_at": "2026-12-31T02:07:20Z",
       "listish": 3,
       "commit": {
         "sha": "ad4a27af9892fea9cb8ffc0d8749294f816b5c51",
@@ -2491,7 +2563,7 @@
       "full_name": "ProblemTheCode/SylphNet-public",
       "stars": 15,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T21:34:58Z",
+      "pushed_at": "2026-12-31T01:57:44Z",
       "listish": 5,
       "commit": {
         "sha": "d822e43b295d02ab2274a68293fe0451d5836982",
@@ -2512,7 +2584,7 @@
       "full_name": "v2raydog-node/free-nodes",
       "stars": 5,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T12:00:16Z",
+      "pushed_at": "2026-12-31T00:00:17Z",
       "listish": 4,
       "commit": {
         "sha": "8f7e0d372f39a50eb347304d3ebc92002ce19733",
@@ -2568,7 +2640,7 @@
       "full_name": "Alirewa/V2ray-Configs",
       "stars": 50,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T19:22:05Z",
+      "pushed_at": "2026-12-31T00:59:41Z",
       "listish": 5,
       "commit": {
         "sha": "c96b959093117f48d87ec6af5d715cfcc9148c7f",
@@ -2601,95 +2673,9 @@
       ]
     },
     {
-      "full_name": "kasesm/Free-Config",
-      "stars": 43,
-      "reason": "Repository access blocked",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": []
-    },
-    {
-      "full_name": "freevpnssr/freevpnssr.github.io",
-      "stars": 12,
-      "pushed_at": "2026-12-25T03:24:25Z",
-      "reason": "stale_default_branch",
-      "commit": {
-        "sha": "353cc604544f85123f1a95e3ca277d4557d972e0",
-        "date": "2026-12-25T03:24:18Z"
-      },
-      "commit_date": "2026-12-25T03:24:18Z",
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash",
-        "free v2ray nodes",
-        "clash subscription free"
-      ]
-    },
-    {
-      "full_name": "topv2raynode/topv2raynode.github.io",
-      "stars": 5,
-      "pushed_at": "2026-12-25T07:14:13Z",
-      "reason": "stale_default_branch",
-      "commit": {
-        "sha": "e5b624119bfe58bd550e686fef9ab76cbf77827d",
-        "date": "2026-12-25T07:13:54Z"
-      },
-      "commit_date": "2026-12-25T07:13:54Z",
-      "matched_queries": [
-        "free v2ray nodes",
-        "clash subscription free"
-      ]
-    },
-    {
-      "full_name": "Billow001/free-nodes-sub",
-      "stars": 0,
-      "pushed_at": "2026-12-25T12:35:45Z",
-      "reason": "stale_default_branch",
-      "commit": {
-        "sha": "24d9ff249906ee1a596825a6936b2f56818dd8c2",
-        "date": "2026-12-25T12:35:42Z"
-      },
-      "commit_date": "2026-12-25T12:35:42Z",
-      "matched_queries": [
-        "free v2ray nodes",
-        "clash subscription free"
-      ]
-    },
-    {
-      "full_name": "dongyubin/Free-AppleId-Serve",
-      "stars": 3834,
-      "pushed_at": "2026-12-25T08:27:44Z",
-      "reason": "stale_default_branch",
-      "commit": {
-        "sha": "e0d421ac477fde4d7e005b6d105f7f1894d1a7e2",
-        "date": "2026-12-25T08:27:40Z"
-      },
-      "commit_date": "2026-12-25T08:27:40Z",
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash",
-        "topic:shadowsocks",
-        "clash subscription free"
-      ]
-    },
-    {
-      "full_name": "Alaxay8/routeflux",
-      "stars": 55,
-      "pushed_at": "2026-12-25T16:32:02Z",
-      "reason": "stale_default_branch",
-      "commit": {
-        "sha": "308b914aae7c3d1cd7d998f055270ffe69841025",
-        "date": "2026-12-25T16:30:06Z"
-      },
-      "commit_date": "2026-12-25T16:30:06Z",
-      "matched_queries": [
-        "topic:v2ray"
-      ]
-    },
-    {
       "full_name": "learnLi/free-nodes",
       "stars": 12,
-      "pushed_at": "2026-12-30T22:32:18Z",
+      "pushed_at": "2026-12-30T23:38:27Z",
       "reason": "stale_default_branch",
       "commit": {
         "sha": "8aba9e1cde9f1f78531f88951e774106719a85f6",
@@ -2715,48 +2701,6 @@
       ]
     },
     {
-      "full_name": "hell-developer/v2ray-sub-tester",
-      "stars": 0,
-      "pushed_at": "2026-12-25T20:22:29Z",
-      "reason": "stale_default_branch",
-      "commit": {
-        "sha": "2bff86771590d069c8ebb9d5cf1d29f6036d8e6e",
-        "date": "2026-12-24T02:05:03Z"
-      },
-      "commit_date": "2026-12-24T02:05:03Z",
-      "matched_queries": [
-        "vmess subscription"
-      ]
-    },
-    {
-      "full_name": "freeproxynode/freeproxynode.github.io",
-      "stars": 0,
-      "pushed_at": "2026-12-25T06:29:08Z",
-      "reason": "stale_default_branch",
-      "commit": {
-        "sha": "6d00ee872ca73554751e30fa131d59a53590e952",
-        "date": "2026-12-25T06:28:59Z"
-      },
-      "commit_date": "2026-12-25T06:28:59Z",
-      "matched_queries": [
-        "free proxies nodes"
-      ]
-    },
-    {
-      "full_name": "maile666/sub2clash",
-      "stars": 0,
-      "pushed_at": "2026-12-25T06:26:33Z",
-      "reason": "stale_default_branch",
-      "commit": {
-        "sha": "4d7530c8a8d3896e55c2949ff0621b88ef6ed595",
-        "date": "2026-12-25T06:26:33Z"
-      },
-      "commit_date": "2026-12-25T06:26:33Z",
-      "matched_queries": [
-        "vmess subscription"
-      ]
-    },
-    {
       "full_name": "slinxlink/node",
       "stars": 110,
       "pushed_at": "2026-12-29T09:22:26Z",
@@ -2774,114 +2718,9 @@
       ]
     },
     {
-      "full_name": "flaafix/AetrisVPN",
-      "stars": 36,
-      "pushed_at": "2026-12-30T20:57:22Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks"
-      ]
-    },
-    {
-      "full_name": "Kwisma/Sub-Store-node",
-      "stars": 35,
-      "pushed_at": "2026-12-29T22:01:34Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash",
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "share-daily/node",
-      "stars": 32,
-      "pushed_at": "2026-12-30T21:30:46Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash",
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "wzmwayne/proxy-node",
-      "stars": 28,
-      "pushed_at": "2026-12-30T22:02:11Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash",
-        "topic:shadowsocks"
-      ]
-    },
-    {
-      "full_name": "666OS/m-ui",
-      "stars": 19,
-      "pushed_at": "2026-12-30T17:38:49Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "Mokafela/Config-Finder",
-      "stars": 17,
-      "pushed_at": "2026-12-30T15:13:38Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray"
-      ]
-    },
-    {
-      "full_name": "Andrejewild/hiddify-singbox-configs-ru",
-      "stars": 14,
-      "pushed_at": "2026-12-30T21:49:31Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray"
-      ]
-    },
-    {
-      "full_name": "indelingDanil/MyAppVPN-subs",
-      "stars": 12,
-      "pushed_at": "2026-12-30T20:05:42Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray"
-      ]
-    },
-    {
-      "full_name": "vluma/free-vpn2clash",
-      "stars": 11,
-      "pushed_at": "2026-12-30T05:44:54Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "grisha-seleznev/free-vless-keys-russia",
       "stars": 10,
-      "pushed_at": "2026-12-30T21:41:26Z",
+      "pushed_at": "2026-12-31T00:59:29Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -2893,7 +2732,7 @@
     {
       "full_name": "nichecer/v2ray-node-share",
       "stars": 9,
-      "pushed_at": "2026-12-30T12:38:41Z",
+      "pushed_at": "2026-12-31T00:33:11Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -2916,7 +2755,7 @@
     {
       "full_name": "Andrejewild/happ-v2rayng-configs",
       "stars": 6,
-      "pushed_at": "2026-12-30T21:49:10Z",
+      "pushed_at": "2026-12-31T03:23:47Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -2927,7 +2766,7 @@
     {
       "full_name": "VPNLK-online/VPNLK.online",
       "stars": 6,
-      "pushed_at": "2026-12-30T21:38:55Z",
+      "pushed_at": "2026-12-31T01:58:58Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -2939,18 +2778,6 @@
       ]
     },
     {
-      "full_name": "clash-meta-node/clash-meta-node.github.io",
-      "stars": 6,
-      "pushed_at": "2026-12-25T05:30:23Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "Amirjam000/Gcore-tunnel",
       "stars": 5,
       "pushed_at": "2026-12-30T19:53:54Z",
@@ -2958,13 +2785,14 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
         "topic:vmess"
       ]
     },
     {
       "full_name": "faragate/sub",
       "stars": 4,
-      "pushed_at": "2026-12-30T23:00:10Z",
+      "pushed_at": "2026-12-31T02:00:08Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -2986,21 +2814,9 @@
       ]
     },
     {
-      "full_name": "techclin/vps-autoscript",
-      "stars": 3,
-      "pushed_at": "2026-12-25T13:38:01Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
       "full_name": "cfifBOOM/vpn-sub",
       "stars": 2,
-      "pushed_at": "2026-12-30T20:57:54Z",
+      "pushed_at": "2026-12-30T23:47:30Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3024,7 +2840,7 @@
     {
       "full_name": "nimazolfaghari66-sketch/iran-vpn-radar",
       "stars": 1,
-      "pushed_at": "2026-12-30T19:10:00Z",
+      "pushed_at": "2026-12-31T01:01:52Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3087,7 +2903,7 @@
     {
       "full_name": "lorenzazy7kenyon/free-vpn-subscriptions",
       "stars": 0,
-      "pushed_at": "2026-12-30T17:55:40Z",
+      "pushed_at": "2026-12-30T23:56:14Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3131,30 +2947,8 @@
       ]
     },
     {
-      "full_name": "techclin/unified-vps-panel-multi-language",
-      "stars": 0,
-      "pushed_at": "2026-12-25T13:38:58Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "techclin/unified-vps-panel",
-      "stars": 0,
-      "pushed_at": "2026-12-25T13:38:33Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:vmess"
-      ]
-    },
-    {
       "full_name": "MHSanaei/3x-ui",
-      "stars": 52436,
+      "stars": 52445,
       "pushed_at": "2026-12-30T19:32:52Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3166,7 +2960,7 @@
     },
     {
       "full_name": "Z-Siqi/Clash-for-Windows_Chinese",
-      "stars": 28710,
+      "stars": 28709,
       "pushed_at": "2026-12-29T09:02:03Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3178,25 +2972,13 @@
     },
     {
       "full_name": "HyNetworks/hysteria",
-      "stars": 23480,
+      "stars": 23481,
       "pushed_at": "2026-12-30T01:04:15Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:hysteria"
-      ]
-    },
-    {
-      "full_name": "mack-a/v2ray-agent",
-      "stars": 22745,
-      "pushed_at": "2026-12-25T17:17:55Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:vmess"
       ]
     },
     {
@@ -3215,7 +2997,7 @@
     {
       "full_name": "libnyanpasu/clash-nyanpasu",
       "stars": 13424,
-      "pushed_at": "2026-12-30T23:02:09Z",
+      "pushed_at": "2026-12-31T03:11:40Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3237,7 +3019,7 @@
     {
       "full_name": "shadowsocks/shadowsocks-rust",
       "stars": 11083,
-      "pushed_at": "2026-12-29T19:38:31Z",
+      "pushed_at": "2026-12-31T01:07:34Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3248,7 +3030,7 @@
     {
       "full_name": "v2fly/domain-list-community",
       "stars": 10253,
-      "pushed_at": "2026-12-30T13:55:39Z",
+      "pushed_at": "2026-12-31T02:05:07Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3259,7 +3041,7 @@
     {
       "full_name": "ermaozi/get_subscribe",
       "stars": 9874,
-      "pushed_at": "2026-12-30T12:12:13Z",
+      "pushed_at": "2026-12-31T00:22:52Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3270,7 +3052,7 @@
     },
     {
       "full_name": "TG-Twilight/AWAvenue-Ads-Rule",
-      "stars": 7709,
+      "stars": 7715,
       "pushed_at": "2026-12-30T14:03:43Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3281,7 +3063,7 @@
     },
     {
       "full_name": "awesome-vpn/awesome-vpn",
-      "stars": 7332,
+      "stars": 7335,
       "pushed_at": "2026-12-30T04:20:22Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3297,7 +3079,7 @@
     },
     {
       "full_name": "ACL4SSR/ACL4SSR",
-      "stars": 7132,
+      "stars": 7135,
       "pushed_at": "2026-12-27T03:50:42Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3308,8 +3090,8 @@
     },
     {
       "full_name": "OpenRunner/clash-freenode",
-      "stars": 6607,
-      "pushed_at": "2026-12-30T01:13:18Z",
+      "stars": 6608,
+      "pushed_at": "2026-12-31T00:54:04Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3320,7 +3102,7 @@
     },
     {
       "full_name": "fscarmen/sing-box",
-      "stars": 6264,
+      "stars": 6265,
       "pushed_at": "2026-12-30T10:58:51Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3332,7 +3114,7 @@
     {
       "full_name": "GMOogway/shadowrocket-rules",
       "stars": 6044,
-      "pushed_at": "2026-12-30T02:56:59Z",
+      "pushed_at": "2026-12-31T02:56:37Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3342,8 +3124,8 @@
     },
     {
       "full_name": "nikkinikki-org/OpenWrt-nikki",
-      "stars": 5658,
-      "pushed_at": "2026-12-30T00:19:48Z",
+      "stars": 5659,
+      "pushed_at": "2026-12-31T00:19:43Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3390,7 +3172,7 @@
     },
     {
       "full_name": "enfein/mieru",
-      "stars": 2911,
+      "stars": 2912,
       "pushed_at": "2026-12-30T22:42:38Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3440,19 +3222,8 @@
     },
     {
       "full_name": "oxi-proxy/clash-rs",
-      "stars": 1781,
-      "pushed_at": "2026-12-30T21:57:09Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "Sitoi/ClashBar",
-      "stars": 1767,
-      "pushed_at": "2026-12-25T15:15:04Z",
+      "stars": 1782,
+      "pushed_at": "2026-12-31T03:04:09Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3462,7 +3233,7 @@
     },
     {
       "full_name": "AIsouler/MyClash",
-      "stars": 1613,
+      "stars": 1614,
       "pushed_at": "2026-12-30T08:07:47Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3518,7 +3289,7 @@
     },
     {
       "full_name": "limbopro/JichangTuijian",
-      "stars": 1070,
+      "stars": 1073,
       "pushed_at": "2026-12-27T03:17:07Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3553,8 +3324,8 @@
     },
     {
       "full_name": "VPSDance/ai-proxy-rules",
-      "stars": 953,
-      "pushed_at": "2026-12-30T13:14:06Z",
+      "stars": 956,
+      "pushed_at": "2026-12-31T03:16:09Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3576,7 +3347,7 @@
     {
       "full_name": "Chocolate4U/Iran-v2ray-rules",
       "stars": 810,
-      "pushed_at": "2026-12-30T12:14:39Z",
+      "pushed_at": "2026-12-31T03:50:29Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3597,7 +3368,7 @@
     },
     {
       "full_name": "gangz1o/clash4docker",
-      "stars": 751,
+      "stars": 758,
       "pushed_at": "2026-12-30T15:41:43Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3608,8 +3379,8 @@
     },
     {
       "full_name": "jichangtuijian-cheap/cheap-airports",
-      "stars": 730,
-      "pushed_at": "2026-12-30T13:01:44Z",
+      "stars": 731,
+      "pushed_at": "2026-12-31T03:14:05Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3622,7 +3393,7 @@
     {
       "full_name": "gslege/CloudflareIP",
       "stars": 721,
-      "pushed_at": "2026-12-30T22:35:36Z",
+      "pushed_at": "2026-12-31T03:16:32Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3634,7 +3405,7 @@
     {
       "full_name": "OpenNetCN/clash",
       "stars": 704,
-      "pushed_at": "2026-12-30T15:03:47Z",
+      "pushed_at": "2026-12-31T03:02:25Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3671,7 +3442,7 @@
     {
       "full_name": "mmpx12/proxy-list",
       "stars": 438,
-      "pushed_at": "2026-12-30T22:30:33Z",
+      "pushed_at": "2026-12-31T03:30:24Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3682,7 +3453,7 @@
     {
       "full_name": "ALIILAPRO/v2rayNG-Config",
       "stars": 380,
-      "pushed_at": "2026-12-30T22:32:46Z",
+      "pushed_at": "2026-12-31T03:38:36Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3693,7 +3464,7 @@
     {
       "full_name": "wenxig/alvin9999-sub",
       "stars": 377,
-      "pushed_at": "2026-12-30T21:51:55Z",
+      "pushed_at": "2026-12-31T02:15:03Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3716,8 +3487,8 @@
     },
     {
       "full_name": "abshare3/abshare3.github.io",
-      "stars": 367,
-      "pushed_at": "2026-12-30T19:39:52Z",
+      "stars": 368,
+      "pushed_at": "2026-12-31T02:41:51Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3740,7 +3511,7 @@
     {
       "full_name": "clashv2ray-hub/clashv2ray-hub.github.io",
       "stars": 343,
-      "pushed_at": "2026-12-29T23:55:52Z",
+      "pushed_at": "2026-12-31T01:20:22Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3752,7 +3523,7 @@
     {
       "full_name": "clashv2ray-hub/clashfree",
       "stars": 337,
-      "pushed_at": "2026-12-29T23:56:48Z",
+      "pushed_at": "2026-12-31T01:21:24Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3763,7 +3534,7 @@
     },
     {
       "full_name": "Clash-FX/ClashFX",
-      "stars": 334,
+      "stars": 335,
       "pushed_at": "2026-12-27T08:48:08Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -3775,7 +3546,7 @@
     {
       "full_name": "Mahdi0024/ProxyCollector",
       "stars": 333,
-      "pushed_at": "2026-12-29T19:43:18Z",
+      "pushed_at": "2026-12-30T23:37:14Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3789,7 +3560,7 @@
     {
       "full_name": "clashv2ray-hub/v2rayfree",
       "stars": 324,
-      "pushed_at": "2026-12-29T23:57:57Z",
+      "pushed_at": "2026-12-31T01:22:05Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3801,7 +3572,7 @@
     {
       "full_name": "WLget/V2Ray_configs_64",
       "stars": 323,
-      "pushed_at": "2026-12-30T21:06:06Z",
+      "pushed_at": "2026-12-31T02:21:22Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3849,7 +3620,7 @@
     {
       "full_name": "123jjck/cdn-ip-ranges",
       "stars": 301,
-      "pushed_at": "2026-12-30T18:49:13Z",
+      "pushed_at": "2026-12-31T04:00:03Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3860,7 +3631,7 @@
     {
       "full_name": "Surfboardv2ray/TGParse",
       "stars": 298,
-      "pushed_at": "2026-12-30T21:58:43Z",
+      "pushed_at": "2026-12-31T02:29:11Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3884,7 +3655,7 @@
     {
       "full_name": "Argh94/Proxy-List",
       "stars": 251,
-      "pushed_at": "2026-12-30T22:00:24Z",
+      "pushed_at": "2026-12-31T04:00:25Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3910,7 +3681,7 @@
     {
       "full_name": "miladtahanian/V2RayCFGDumper",
       "stars": 242,
-      "pushed_at": "2026-12-30T22:38:54Z",
+      "pushed_at": "2026-12-31T03:21:45Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3932,7 +3703,7 @@
     {
       "full_name": "MhdiTaheri/V2rayCollector_Py",
       "stars": 229,
-      "pushed_at": "2026-12-30T21:52:55Z",
+      "pushed_at": "2026-12-31T02:13:49Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -3944,7 +3715,7 @@
     {
       "full_name": "tglaoshiji/nodeshare",
       "stars": 218,
-      "pushed_at": "2026-12-30T00:10:55Z",
+      "pushed_at": "2026-12-31T01:28:00Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4056,17 +3827,6 @@
       ]
     },
     {
-      "full_name": "clashnova-dev/ClashNova",
-      "stars": 175,
-      "pushed_at": "2026-12-25T16:50:26Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "RKPchannel/RKP_bypass_configs",
       "stars": 174,
       "pushed_at": "2026-12-26T14:54:12Z",
@@ -4080,7 +3840,7 @@
     {
       "full_name": "clashnodev2ray/clashnodev2ray.github.io",
       "stars": 173,
-      "pushed_at": "2026-12-30T00:07:05Z",
+      "pushed_at": "2026-12-31T01:30:23Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4092,7 +3852,7 @@
     {
       "full_name": "Firmfox/Proxify",
       "stars": 150,
-      "pushed_at": "2026-12-30T18:17:31Z",
+      "pushed_at": "2026-12-31T00:21:36Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4119,7 +3879,7 @@
     {
       "full_name": "tiagorrg/vless-checker",
       "stars": 127,
-      "pushed_at": "2026-12-30T22:42:22Z",
+      "pushed_at": "2026-12-31T03:31:55Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4141,7 +3901,7 @@
     {
       "full_name": "nodesfree/v2raynode",
       "stars": 120,
-      "pushed_at": "2026-12-30T19:15:22Z",
+      "pushed_at": "2026-12-31T01:08:56Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4153,7 +3913,7 @@
     {
       "full_name": "Karamba07/vpn-configs-bundle",
       "stars": 119,
-      "pushed_at": "2026-12-30T21:51:00Z",
+      "pushed_at": "2026-12-31T02:13:17Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4167,7 +3927,7 @@
     {
       "full_name": "rtwo2/FastNodes",
       "stars": 116,
-      "pushed_at": "2026-12-30T22:38:31Z",
+      "pushed_at": "2026-12-31T03:39:38Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4180,7 +3940,7 @@
     {
       "full_name": "Romaxa55/MegaV_Public",
       "stars": 115,
-      "pushed_at": "2026-12-30T22:20:44Z",
+      "pushed_at": "2026-12-31T04:03:58Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4194,7 +3954,7 @@
     {
       "full_name": "histeenn/VLESS-PO-GRIBI",
       "stars": 109,
-      "pushed_at": "2026-12-30T13:44:02Z",
+      "pushed_at": "2026-12-30T23:22:41Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4215,7 +3975,7 @@
     },
     {
       "full_name": "2716190547/Rclash",
-      "stars": 105,
+      "stars": 106,
       "pushed_at": "2026-12-29T07:46:40Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -4227,7 +3987,7 @@
     {
       "full_name": "mohamadfg-dev/telegram-v2ray-configs-collector",
       "stars": 101,
-      "pushed_at": "2026-12-30T20:02:52Z",
+      "pushed_at": "2026-12-31T02:02:53Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4264,7 +4024,7 @@
     {
       "full_name": "aimalygin/xray-rust",
       "stars": 90,
-      "pushed_at": "2026-12-30T17:22:09Z",
+      "pushed_at": "2026-12-31T02:12:25Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4277,7 +4037,7 @@
     {
       "full_name": "lanzm/MetaFetch",
       "stars": 89,
-      "pushed_at": "2026-12-30T23:00:32Z",
+      "pushed_at": "2026-12-31T04:00:30Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4289,7 +4049,7 @@
     {
       "full_name": "TG-NAV/nodeshare",
       "stars": 89,
-      "pushed_at": "2026-12-30T00:24:09Z",
+      "pushed_at": "2026-12-31T01:37:48Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4300,7 +4060,7 @@
     },
     {
       "full_name": "wenjinliuu/Lane",
-      "stars": 83,
+      "stars": 84,
       "pushed_at": "2026-12-30T12:00:03Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -4312,7 +4072,7 @@
     {
       "full_name": "nodesfree/clashnode",
       "stars": 82,
-      "pushed_at": "2026-12-30T18:55:23Z",
+      "pushed_at": "2026-12-31T01:10:08Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4348,7 +4108,7 @@
     {
       "full_name": "luxxuria/harvester",
       "stars": 77,
-      "pushed_at": "2026-12-30T22:20:27Z",
+      "pushed_at": "2026-12-31T03:12:50Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4357,25 +4117,25 @@
       ]
     },
     {
+      "full_name": "CatEacc/vps-singbox-runbook",
+      "stars": 76,
+      "pushed_at": "2026-12-31T03:05:51Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
       "full_name": "v2raynnodes/v2rayfree",
       "stars": 76,
-      "pushed_at": "2026-12-30T01:01:31Z",
+      "pushed_at": "2026-12-31T02:05:31Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:v2ray",
-        "topic:shadowsocks"
-      ]
-    },
-    {
-      "full_name": "CatEacc/vps-singbox-runbook",
-      "stars": 76,
-      "pushed_at": "2026-12-28T23:29:34Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
         "topic:shadowsocks"
       ]
     },
@@ -4468,7 +4228,7 @@
     {
       "full_name": "Tiam9173/fluxora",
       "stars": 56,
-      "pushed_at": "2026-12-30T13:35:54Z",
+      "pushed_at": "2026-12-31T04:02:40Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4479,7 +4239,7 @@
     {
       "full_name": "miladtahanian/V2RayScrapeByCountry",
       "stars": 55,
-      "pushed_at": "2026-12-30T22:55:00Z",
+      "pushed_at": "2026-12-31T03:28:20Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4490,7 +4250,7 @@
     {
       "full_name": "miladtahanian/Config-Collector",
       "stars": 54,
-      "pushed_at": "2026-12-30T21:34:00Z",
+      "pushed_at": "2026-12-31T01:53:13Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4526,7 +4286,7 @@
     {
       "full_name": "VOID-Anonymity/V.O.I.D-VPN_Bypass",
       "stars": 50,
-      "pushed_at": "2026-12-30T20:14:59Z",
+      "pushed_at": "2026-12-31T01:02:54Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4548,7 +4308,7 @@
     {
       "full_name": "TG-NAV/clashnode",
       "stars": 46,
-      "pushed_at": "2026-12-30T04:15:43Z",
+      "pushed_at": "2026-12-31T01:34:52Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4558,21 +4318,9 @@
       ]
     },
     {
-      "full_name": "Maoyangui/m-ui",
-      "stars": 45,
-      "pushed_at": "2026-12-30T22:59:25Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:hysteria"
-      ]
-    },
-    {
       "full_name": "RzMY/IOS-AntiRevoke-DNS-Rules",
       "stars": 42,
-      "pushed_at": "2026-12-30T03:58:29Z",
+      "pushed_at": "2026-12-31T04:08:00Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4581,8 +4329,19 @@
       ]
     },
     {
+      "full_name": "ns2250225/ClashFlow",
+      "stars": 42,
+      "pushed_at": "2026-12-31T03:07:25Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
       "full_name": "nodesradar/nodesradar-zh",
-      "stars": 41,
+      "stars": 42,
       "pushed_at": "2026-12-30T22:50:05Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -4642,7 +4401,7 @@
     {
       "full_name": "Diversan313/apex-parser",
       "stars": 37,
-      "pushed_at": "2026-12-30T22:12:30Z",
+      "pushed_at": "2026-12-31T03:12:24Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4653,7 +4412,7 @@
     {
       "full_name": "clash-s/clash-s.github.io",
       "stars": 36,
-      "pushed_at": "2026-12-30T04:32:28Z",
+      "pushed_at": "2026-12-31T01:53:58Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4665,7 +4424,7 @@
     {
       "full_name": "qq5460168/AD886",
       "stars": 35,
-      "pushed_at": "2026-12-30T03:16:13Z",
+      "pushed_at": "2026-12-31T03:27:03Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4709,6 +4468,17 @@
       ]
     },
     {
+      "full_name": "caseyjie-create/anchorip-studio",
+      "stars": 34,
+      "pushed_at": "2026-12-30T00:37:06Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
       "full_name": "jichangyyds/jichang-tuijian",
       "stars": 34,
       "pushed_at": "2026-12-29T00:33:42Z",
@@ -4746,7 +4516,7 @@
     {
       "full_name": "ibooplay/Over-Panel",
       "stars": 32,
-      "pushed_at": "2026-12-30T22:53:29Z",
+      "pushed_at": "2026-12-30T23:46:21Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4768,20 +4538,9 @@
       ]
     },
     {
-      "full_name": "you-oops-dev/ipranges-shadowsocks",
-      "stars": 31,
-      "pushed_at": "2026-12-30T21:13:47Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks"
-      ]
-    },
-    {
       "full_name": "freenodess/freenodess",
       "stars": 31,
-      "pushed_at": "2026-12-30T00:53:55Z",
+      "pushed_at": "2026-12-31T01:58:40Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4793,21 +4552,20 @@
       ]
     },
     {
-      "full_name": "freekaring/freekaring.github.io",
+      "full_name": "you-oops-dev/ipranges-shadowsocks",
       "stars": 31,
-      "pushed_at": "2026-12-25T06:25:42Z",
+      "pushed_at": "2026-12-30T21:13:47Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
+        "topic:shadowsocks"
       ]
     },
     {
       "full_name": "Arianlavi/RebeldevConfig",
       "stars": 30,
-      "pushed_at": "2026-12-30T21:50:58Z",
+      "pushed_at": "2026-12-31T02:12:35Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4816,13 +4574,14 @@
       ]
     },
     {
-      "full_name": "caseyjie-create/anchorip-studio",
-      "stars": 30,
-      "pushed_at": "2026-12-30T00:37:06Z",
+      "full_name": "clashv2rayu/clashv2rayu.github.io",
+      "stars": 29,
+      "pushed_at": "2026-12-31T01:49:31Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
         "topic:clash"
       ]
     },
@@ -4838,21 +4597,9 @@
       ]
     },
     {
-      "full_name": "clashv2rayu/clashv2rayu.github.io",
-      "stars": 29,
-      "pushed_at": "2026-12-30T04:06:00Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "10Dream/sub-mod",
       "stars": 28,
-      "pushed_at": "2026-12-30T22:03:26Z",
+      "pushed_at": "2026-12-31T02:11:56Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4876,12 +4623,23 @@
     {
       "full_name": "database64128/shadowsocks-uri-generator",
       "stars": 25,
-      "pushed_at": "2026-12-30T17:58:47Z",
+      "pushed_at": "2026-12-31T02:47:09Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "skullvek/Mihomo-RouteKit",
+      "stars": 23,
+      "pushed_at": "2026-12-31T04:08:05Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
       ]
     },
     {
@@ -4896,20 +4654,9 @@
       ]
     },
     {
-      "full_name": "skullvek/Mihomo-RouteKit",
-      "stars": 23,
-      "pushed_at": "2026-12-27T08:56:14Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "hm4reggggg/jichang",
       "stars": 22,
-      "pushed_at": "2026-12-30T15:49:24Z",
+      "pushed_at": "2026-12-31T03:58:49Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4920,7 +4667,7 @@
     {
       "full_name": "such757/freeip",
       "stars": 21,
-      "pushed_at": "2026-12-30T14:08:36Z",
+      "pushed_at": "2026-12-30T23:38:00Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4933,7 +4680,7 @@
     {
       "full_name": "ycultnaig/latest_jichang",
       "stars": 20,
-      "pushed_at": "2026-12-30T15:56:45Z",
+      "pushed_at": "2026-12-31T04:05:17Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4954,21 +4701,9 @@
       ]
     },
     {
-      "full_name": "karingnode/karingnode.github.io",
-      "stars": 20,
-      "pushed_at": "2026-12-25T07:16:28Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "peryixing-lab/LexiClash",
-      "stars": 20,
-      "pushed_at": "2026-12-25T01:03:02Z",
+      "full_name": "CRThu/clash-rules-mrs",
+      "stars": 19,
+      "pushed_at": "2026-12-31T03:27:14Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4979,7 +4714,7 @@
     {
       "full_name": "T3stAcc/V2Ray",
       "stars": 18,
-      "pushed_at": "2026-12-30T21:14:06Z",
+      "pushed_at": "2026-12-31T01:51:09Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -4990,20 +4725,9 @@
       ]
     },
     {
-      "full_name": "CRThu/clash-rules-mrs",
-      "stars": 18,
-      "pushed_at": "2026-12-30T03:16:14Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "pie-with-jam/PulseProxy",
       "stars": 17,
-      "pushed_at": "2026-12-30T22:34:11Z",
+      "pushed_at": "2026-12-31T04:06:20Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5016,7 +4740,7 @@
     {
       "full_name": "fluxorb/clash-one",
       "stars": 17,
-      "pushed_at": "2026-12-30T17:12:24Z",
+      "pushed_at": "2026-12-31T03:17:13Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5027,7 +4751,7 @@
     {
       "full_name": "nodesfree/nodesfree.github.io",
       "stars": 16,
-      "pushed_at": "2026-12-29T23:51:32Z",
+      "pushed_at": "2026-12-31T01:15:18Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5041,7 +4765,18 @@
     {
       "full_name": "sakullla/Billow",
       "stars": 14,
-      "pushed_at": "2026-12-30T16:18:16Z",
+      "pushed_at": "2026-12-31T00:45:23Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "v2raynnodes/clashfree",
+      "stars": 13,
+      "pushed_at": "2026-12-31T04:05:05Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5052,12 +4787,34 @@
     {
       "full_name": "MohammadBahemmat/npvt-collector",
       "stars": 13,
-      "pushed_at": "2026-12-30T17:23:12Z",
+      "pushed_at": "2026-12-31T00:08:24Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:v2ray"
+      ]
+    },
+    {
+      "full_name": "Amesu-afk/TarnVPN",
+      "stars": 13,
+      "pushed_at": "2026-12-30T23:42:11Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "longwudf/zteplus-plugin-zteclash",
+      "stars": 13,
+      "pushed_at": "2026-12-30T17:44:31Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
       ]
     },
     {
@@ -5069,17 +4826,6 @@
       "commit_date": null,
       "matched_queries": [
         "topic:v2ray"
-      ]
-    },
-    {
-      "full_name": "v2raynnodes/clashfree",
-      "stars": 13,
-      "pushed_at": "2026-12-30T01:03:40Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
       ]
     },
     {
@@ -5095,19 +4841,8 @@
       ]
     },
     {
-      "full_name": "longwudf/zteplus-plugin-zteclash",
-      "stars": 12,
-      "pushed_at": "2026-12-30T17:44:31Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "byx020119/Clash-ADBlock-Rules-AI",
-      "stars": 11,
+      "stars": 12,
       "pushed_at": "2026-12-30T17:46:10Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -5126,6 +4861,19 @@
       "matched_queries": [
         "topic:v2ray",
         "topic:clash",
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "clashvpnss/clash-config-guide-2026",
+      "stars": 10,
+      "pushed_at": "2026-12-31T00:32:11Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash",
+        "topic:clash-config",
         "topic:shadowsocks"
       ]
     },
@@ -5191,12 +4939,23 @@
     {
       "full_name": "cook369/proxy-collect",
       "stars": 9,
-      "pushed_at": "2026-12-30T20:41:56Z",
+      "pushed_at": "2026-12-31T02:28:24Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:clash-config"
+      ]
+    },
+    {
+      "full_name": "mehrdadmb2/V2ray_Sub",
+      "stars": 9,
+      "pushed_at": "2026-12-30T23:36:19Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray"
       ]
     },
     {
@@ -5208,17 +4967,6 @@
       "commit_date": null,
       "matched_queries": [
         "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "mehrdadmb2/V2ray_Sub",
-      "stars": 9,
-      "pushed_at": "2026-12-30T16:24:14Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray"
       ]
     },
     {
@@ -5236,6 +4984,18 @@
       ]
     },
     {
+      "full_name": "clashv2ray-hub/clashv2rayshare",
+      "stars": 8,
+      "pushed_at": "2026-12-31T01:23:58Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray",
+        "topic:clash"
+      ]
+    },
+    {
       "full_name": "moonfruit/sing-rules",
       "stars": 8,
       "pushed_at": "2026-12-30T19:23:00Z",
@@ -5248,46 +5008,9 @@
       ]
     },
     {
-      "full_name": "clashv2ray-hub/clashv2rayshare",
-      "stars": 8,
-      "pushed_at": "2026-12-30T00:01:24Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "batonogov/xray-health-exporter",
-      "stars": 8,
-      "pushed_at": "2026-12-29T17:33:07Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:vmess",
-        "vmess subscription"
-      ]
-    },
-    {
-      "full_name": "jiasuqiapp/jiasuqiapp.github.io",
-      "stars": 8,
-      "pushed_at": "2026-12-25T05:33:35Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "zerodenet/core",
       "stars": 7,
-      "pushed_at": "2026-12-30T19:51:22Z",
+      "pushed_at": "2026-12-31T01:28:46Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5366,33 +5089,22 @@
       ]
     },
     {
-      "full_name": "v2rayandroid/v2rayandroid.github.io",
-      "stars": 7,
-      "pushed_at": "2026-12-25T06:34:17Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "fanqiang2025/fanqiang2025.github.io",
-      "stars": 7,
-      "pushed_at": "2026-12-25T03:22:19Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "GrandpaNiuu/cn-direct-rules",
+      "full_name": "aleksandr-miheichev/v2rayN-oldos",
       "stars": 6,
-      "pushed_at": "2026-12-30T21:47:46Z",
+      "pushed_at": "2026-12-31T01:39:52Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray",
+        "topic:shadowsocks",
+        "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "mihomet/mihomet",
+      "stars": 6,
+      "pushed_at": "2026-12-31T00:36:15Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5403,7 +5115,18 @@
     {
       "full_name": "farshidmousavii/iran-ip-ranges",
       "stars": 6,
-      "pushed_at": "2026-12-30T13:55:05Z",
+      "pushed_at": "2026-12-30T23:26:53Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "GrandpaNiuu/cn-direct-rules",
+      "stars": 6,
+      "pushed_at": "2026-12-30T21:47:46Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5434,22 +5157,9 @@
       ]
     },
     {
-      "full_name": "aleksandr-miheichev/v2rayN-oldos",
-      "stars": 6,
-      "pushed_at": "2026-12-29T13:52:23Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "mihomet/mihomet",
-      "stars": 6,
-      "pushed_at": "2026-12-29T07:04:32Z",
+      "full_name": "Fadouse/clash-threat-intel",
+      "stars": 5,
+      "pushed_at": "2026-12-31T02:29:57Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5458,9 +5168,9 @@
       ]
     },
     {
-      "full_name": "v2raydog/v2raydog.github.io",
-      "stars": 6,
-      "pushed_at": "2026-12-25T05:29:17Z",
+      "full_name": "ddaada11/cheap-airport-guide",
+      "stars": 5,
+      "pushed_at": "2026-12-31T02:00:04Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5472,12 +5182,23 @@
     {
       "full_name": "heliataromi/ConfigHub",
       "stars": 5,
-      "pushed_at": "2026-12-30T21:16:20Z",
+      "pushed_at": "2026-12-31T01:46:06Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:v2ray-configs"
+      ]
+    },
+    {
+      "full_name": "MirrorGroup/airlane-rulesets",
+      "stars": 5,
+      "pushed_at": "2026-12-30T19:27:31Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
       ]
     },
     {
@@ -5502,17 +5223,7 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "ddaada11/cheap-airport-guide",
-      "stars": 5,
-      "pushed_at": "2026-12-30T02:18:27Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
+        "topic:v2ray",
         "topic:clash"
       ]
     },
@@ -5528,14 +5239,58 @@
       ]
     },
     {
-      "full_name": "ssrfanqiang/ssrfanqiang.github.io",
+      "full_name": "clashhubs/jichang-tuijian-clash",
       "stars": 5,
-      "pushed_at": "2026-12-25T06:42:33Z",
+      "pushed_at": "2026-12-27T03:05:51Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:v2ray"
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "vpnjichangdaquan/smjc",
+      "stars": 4,
+      "pushed_at": "2026-12-31T03:36:40Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "LceAn/proxy-filter-rules",
+      "stars": 4,
+      "pushed_at": "2026-12-31T03:12:58Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "SkinAir/ProxyExitFlag",
+      "stars": 4,
+      "pushed_at": "2026-12-31T03:04:04Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "KH-Danial/my.vtoray.con",
+      "stars": 4,
+      "pushed_at": "2026-12-30T23:55:18Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:vmess"
       ]
     },
     {
@@ -5546,20 +5301,33 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
+        "topic:clash",
         "topic:shadowsocks",
         "topic:vmess",
         "vmess subscription"
       ]
     },
     {
-      "full_name": "KH-Danial/my.vtoray.con",
+      "full_name": "kondrulevila-bot/warp-singbox-bot",
       "stars": 4,
-      "pushed_at": "2026-12-30T13:35:18Z",
+      "pushed_at": "2026-12-30T20:44:19Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:vmess"
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "danielgzd/proxy-rules",
+      "stars": 4,
+      "pushed_at": "2026-12-30T10:52:43Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
       ]
     },
     {
@@ -5583,13 +5351,59 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:clash",
         "topic:hysteria"
+      ]
+    },
+    {
+      "full_name": "caseyjie-create/anchor-ip-clash-verge",
+      "stars": 4,
+      "pushed_at": "2026-12-29T16:03:00Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "woniuzfb/openwrt-aios",
+      "stars": 4,
+      "pushed_at": "2026-12-28T08:55:05Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray"
       ]
     },
     {
       "full_name": "sivpn/sivpn.github.io",
       "stars": 2,
-      "pushed_at": "2026-12-30T23:01:06Z",
+      "pushed_at": "2026-12-31T04:00:43Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "gedouluhui/pc-phone-proxy",
+      "stars": 2,
+      "pushed_at": "2026-12-31T00:51:21Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks",
+        "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "ValenokMC/SvoRay",
+      "stars": 2,
+      "pushed_at": "2026-12-30T23:53:35Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -5657,18 +5471,6 @@
       ]
     },
     {
-      "full_name": "gedouluhui/pc-phone-proxy",
-      "stars": 2,
-      "pushed_at": "2026-12-29T15:47:54Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
       "full_name": "therewasluna/umiji",
       "stars": 2,
       "pushed_at": "2026-12-28T19:37:48Z",
@@ -5691,17 +5493,6 @@
       ]
     },
     {
-      "full_name": "ValenokMC/SvoRay",
-      "stars": 2,
-      "pushed_at": "2026-12-28T10:12:10Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks"
-      ]
-    },
-    {
       "full_name": "Bemly/hy2dash",
       "stars": 2,
       "pushed_at": "2026-12-28T08:42:05Z",
@@ -5713,14 +5504,13 @@
       ]
     },
     {
-      "full_name": "Shamnick/XiaoArk",
-      "stars": 2,
-      "pushed_at": "2026-12-25T08:05:23Z",
+      "full_name": "pashadolf/Eternal-Sub",
+      "stars": 1,
+      "pushed_at": "2026-12-31T01:20:37Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:shadowsocks",
         "topic:vmess",
         "vmess subscription"
       ]
@@ -5747,18 +5537,6 @@
       "commit_date": null,
       "matched_queries": [
         "topic:shadowsocks"
-      ]
-    },
-    {
-      "full_name": "pashadolf/Eternal-Sub",
-      "stars": 1,
-      "pushed_at": "2026-12-30T12:57:18Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:vmess",
-        "vmess subscription"
       ]
     },
     {
@@ -5814,6 +5592,28 @@
       "commit_date": null,
       "matched_queries": [
         "topic:hysteria"
+      ]
+    },
+    {
+      "full_name": "uucc1213-netizen/honk-simple-obfs",
+      "stars": 1,
+      "pushed_at": "2026-12-27T11:47:25Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "xiaokeaiagent/clash-config-gen",
+      "stars": 1,
+      "pushed_at": "2026-12-26T09:19:47Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
       ]
     },
     {
@@ -5942,6 +5742,17 @@
       ]
     },
     {
+      "full_name": "dotfrankruan/RelayCat",
+      "stars": 0,
+      "pushed_at": "2026-12-29T08:02:15Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
       "full_name": "mablue/MariaRay",
       "stars": 0,
       "pushed_at": "2026-12-28T15:55:31Z",
@@ -5949,6 +5760,7 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:shadowsocks",
         "topic:vmess",
         "vmess subscription"
       ]
@@ -6000,42 +5812,9 @@
       ]
     },
     {
-      "full_name": "wwintj/clash-yaml-manager",
-      "stars": 0,
-      "pushed_at": "2026-12-25T19:55:07Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "vmess subscription"
-      ]
-    },
-    {
-      "full_name": "hongdou9022/xray-lite-panel",
-      "stars": 0,
-      "pushed_at": "2026-12-25T14:39:03Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "vmess subscription"
-      ]
-    },
-    {
-      "full_name": "clashvmess/clashvmess.github.io",
-      "stars": 0,
-      "pushed_at": "2026-12-25T04:08:23Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:vmess"
-      ]
-    },
-    {
       "full_name": "hiddify/hiddify-app",
-      "stars": 35597,
-      "pushed_at": "2026-12-30T20:38:35Z",
+      "stars": 35595,
+      "pushed_at": "2026-12-31T01:34:01Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6049,8 +5828,8 @@
     },
     {
       "full_name": "igareck/vpn-configs-for-russia",
-      "stars": 10227,
-      "pushed_at": "2026-12-30T23:01:10Z",
+      "stars": 10229,
+      "pushed_at": "2026-12-31T04:00:39Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6072,8 +5851,8 @@
     },
     {
       "full_name": "hello-world-1989/cn-news",
-      "stars": 736,
-      "pushed_at": "2026-12-30T22:54:16Z",
+      "stars": 737,
+      "pushed_at": "2026-12-31T04:04:13Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6125,7 +5904,7 @@
     {
       "full_name": "nikita29a/FreeProxyList",
       "stars": 295,
-      "pushed_at": "2026-12-30T21:11:33Z",
+      "pushed_at": "2026-12-31T01:50:28Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6147,19 +5926,8 @@
     },
     {
       "full_name": "BloumeSAS/UHQ-Panel-OS",
-      "stars": 171,
+      "stars": 172,
       "pushed_at": "2026-12-30T02:34:33Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray"
-      ]
-    },
-    {
-      "full_name": "m4hdisa/Bridge-app",
-      "stars": 129,
-      "pushed_at": "2026-12-25T01:18:58Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6170,7 +5938,7 @@
     {
       "full_name": "aviamastersgh/vpn-free-russia",
       "stars": 121,
-      "pushed_at": "2026-12-30T21:18:14Z",
+      "pushed_at": "2026-12-31T02:40:32Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6181,20 +5949,9 @@
       ]
     },
     {
-      "full_name": "m4hdisa/Bridge-Android",
-      "stars": 108,
-      "pushed_at": "2026-12-25T01:17:45Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray"
-      ]
-    },
-    {
       "full_name": "0xkaka/cf-node-launcher",
       "stars": 101,
-      "pushed_at": "2026-12-30T22:07:34Z",
+      "pushed_at": "2026-12-31T02:11:31Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6227,8 +5984,8 @@
     },
     {
       "full_name": "Mehinator/Derafsh",
-      "stars": 84,
-      "pushed_at": "2026-12-30T22:56:37Z",
+      "stars": 86,
+      "pushed_at": "2026-12-31T02:52:24Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6239,7 +5996,7 @@
     {
       "full_name": "pog7x/vpn-configs",
       "stars": 77,
-      "pushed_at": "2026-12-30T13:29:42Z",
+      "pushed_at": "2026-12-30T23:09:30Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6261,7 +6018,7 @@
     },
     {
       "full_name": "Wmimo/Wmimo",
-      "stars": 66,
+      "stars": 67,
       "pushed_at": "2026-12-30T16:17:08Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6296,21 +6053,9 @@
       ]
     },
     {
-      "full_name": "batonogov/terraform-provider-threexui",
-      "stars": 60,
-      "pushed_at": "2026-12-25T19:15:46Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
       "full_name": "DavidVoitenko/proxy-workbench",
       "stars": 53,
-      "pushed_at": "2026-12-30T22:35:00Z",
+      "pushed_at": "2026-12-31T03:10:12Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6334,7 +6079,7 @@
     {
       "full_name": "svinakraft-maker/FlareFeed",
       "stars": 37,
-      "pushed_at": "2026-12-30T22:54:44Z",
+      "pushed_at": "2026-12-31T03:56:05Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6357,21 +6102,9 @@
       ]
     },
     {
-      "full_name": "SSStingg/SSSing-box",
-      "stars": 30,
-      "pushed_at": "2026-12-25T16:28:48Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash",
-        "topic:shadowsocks"
-      ]
-    },
-    {
       "full_name": "OneForAllHub/HotaruNet",
       "stars": 25,
-      "pushed_at": "2026-12-30T13:41:53Z",
+      "pushed_at": "2026-12-30T23:17:30Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6384,7 +6117,7 @@
     {
       "full_name": "meisamodin/v2fall-updates",
       "stars": 14,
-      "pushed_at": "2026-12-30T22:02:04Z",
+      "pushed_at": "2026-12-31T01:57:25Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6417,28 +6150,26 @@
       ]
     },
     {
-      "full_name": "MyNameIsNikki/NikkiNet",
-      "stars": 7,
-      "pushed_at": "2026-12-25T08:39:13Z",
+      "full_name": "hzcht/protator",
+      "stars": 5,
+      "pushed_at": "2026-12-31T04:00:03Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:v2ray",
         "topic:clash",
-        "topic:shadowsocks",
-        "topic:vmess"
+        "topic:shadowsocks"
       ]
     },
     {
-      "full_name": "hzcht/protator",
+      "full_name": "Andrejewild/vless-free-keys-russia",
       "stars": 5,
-      "pushed_at": "2026-12-30T23:00:03Z",
+      "pushed_at": "2026-12-31T03:23:35Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:shadowsocks"
+        "topic:v2ray"
       ]
     },
     {
@@ -6449,6 +6180,7 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
         "topic:shadowsocks"
       ]
     },
@@ -6460,6 +6192,8 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
+        "topic:clash",
         "topic:shadowsocks"
       ]
     },
@@ -6478,11 +6212,12 @@
     {
       "full_name": "EPODONIOSz/ARISTON",
       "stars": 1,
-      "pushed_at": "2026-12-30T23:02:38Z",
+      "pushed_at": "2026-12-31T04:05:42Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:shadowsocks",
         "topic:vmess"
       ]
     },
@@ -6521,6 +6256,29 @@
       ]
     },
     {
+      "full_name": "s2vzbh5s2t-crypto/hakimi",
+      "stars": 1,
+      "pushed_at": "2026-12-27T13:50:06Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "dohwanyeo/MerlinV2Ray",
+      "stars": 0,
+      "pushed_at": "2026-12-31T03:30:44Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks",
+        "topic:vmess"
+      ]
+    },
+    {
       "full_name": "SandBaad/Shabah",
       "stars": 0,
       "pushed_at": "2026-12-30T22:43:47Z",
@@ -6528,13 +6286,14 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:shadowsocks",
         "topic:vmess"
       ]
     },
     {
       "full_name": "clash-verge-rev/clash-verge-rev",
-      "stars": 169128,
-      "pushed_at": "2026-12-30T16:12:41Z",
+      "stars": 169188,
+      "pushed_at": "2026-12-31T01:58:41Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6544,21 +6303,8 @@
     },
     {
       "full_name": "2dust/v2rayN",
-      "stars": 124157,
-      "pushed_at": "2026-12-29T18:44:58Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "2dust/v2rayNG",
-      "stars": 68862,
-      "pushed_at": "2026-12-25T02:24:05Z",
+      "stars": 124171,
+      "pushed_at": "2026-12-31T02:32:05Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6570,8 +6316,8 @@
     },
     {
       "full_name": "XTLS/Xray-core",
-      "stars": 43804,
-      "pushed_at": "2026-12-30T22:21:00Z",
+      "stars": 43807,
+      "pushed_at": "2026-12-31T03:51:24Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6583,7 +6329,7 @@
     {
       "full_name": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
       "stars": 33356,
-      "pushed_at": "2026-12-29T23:02:52Z",
+      "pushed_at": "2026-12-30T23:45:41Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6593,7 +6339,7 @@
     },
     {
       "full_name": "Loyalsoldier/clash-rules",
-      "stars": 29924,
+      "stars": 29927,
       "pushed_at": "2026-12-30T22:35:46Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6606,7 +6352,7 @@
     },
     {
       "full_name": "vernesong/OpenClash",
-      "stars": 28712,
+      "stars": 28714,
       "pushed_at": "2026-12-30T20:19:00Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6620,7 +6366,7 @@
     },
     {
       "full_name": "mihomo-party-org/clash-party",
-      "stars": 27799,
+      "stars": 27801,
       "pushed_at": "2026-12-29T21:51:02Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6643,7 +6389,7 @@
     },
     {
       "full_name": "DiningFactory/panda-vpn-pro",
-      "stars": 19842,
+      "stars": 19851,
       "pushed_at": "2026-12-30T19:01:16Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6668,8 +6414,8 @@
     },
     {
       "full_name": "passteque/gluetun",
-      "stars": 16575,
-      "pushed_at": "2026-12-30T05:22:00Z",
+      "stars": 16580,
+      "pushed_at": "2026-12-31T01:46:43Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6679,7 +6425,7 @@
     },
     {
       "full_name": "v2rayA/v2rayA",
-      "stars": 16013,
+      "stars": 16012,
       "pushed_at": "2026-12-30T03:08:52Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6691,8 +6437,8 @@
     },
     {
       "full_name": "hq450/fancyss",
-      "stars": 13931,
-      "pushed_at": "2026-12-30T16:56:40Z",
+      "stars": 13929,
+      "pushed_at": "2026-12-30T23:37:22Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6718,8 +6464,8 @@
     },
     {
       "full_name": "throneproj/Throne",
-      "stars": 9464,
-      "pushed_at": "2026-12-30T22:57:17Z",
+      "stars": 9473,
+      "pushed_at": "2026-12-31T03:48:58Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6730,7 +6476,7 @@
     },
     {
       "full_name": "limbopro/Paolujichang",
-      "stars": 8626,
+      "stars": 8632,
       "pushed_at": "2026-12-27T16:26:24Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6753,8 +6499,8 @@
     },
     {
       "full_name": "217heidai/adblockfilters",
-      "stars": 8042,
-      "pushed_at": "2026-12-30T21:57:45Z",
+      "stars": 8045,
+      "pushed_at": "2026-12-31T00:56:42Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6765,8 +6511,8 @@
     },
     {
       "full_name": "Hackl0us/GeoIP2-CN",
-      "stars": 7482,
-      "pushed_at": "2026-12-28T02:16:20Z",
+      "stars": 7481,
+      "pushed_at": "2026-12-31T02:14:55Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6778,7 +6524,7 @@
     {
       "full_name": "Loyalsoldier/geoip",
       "stars": 6852,
-      "pushed_at": "2026-12-30T03:06:49Z",
+      "pushed_at": "2026-12-31T00:17:59Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6789,20 +6535,9 @@
       ]
     },
     {
-      "full_name": "appshubcc/Bettbox",
-      "stars": 6506,
-      "pushed_at": "2026-12-25T14:32:33Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "OutlineFoundation/outline-server",
       "stars": 6270,
-      "pushed_at": "2026-12-28T22:46:08Z",
+      "pushed_at": "2026-12-31T04:02:07Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6845,7 +6580,7 @@
     },
     {
       "full_name": "peasoft/NoMoreWalls",
-      "stars": 3724,
+      "stars": 3725,
       "pushed_at": "2026-12-30T21:03:25Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6918,8 +6653,8 @@
     },
     {
       "full_name": "21stware/bowel",
-      "stars": 1777,
-      "pushed_at": "2026-12-30T15:53:19Z",
+      "stars": 1781,
+      "pushed_at": "2026-12-31T03:48:29Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6966,7 +6701,7 @@
     },
     {
       "full_name": "dalroot/antigravity-cleaner",
-      "stars": 976,
+      "stars": 1000,
       "pushed_at": "2026-12-26T15:24:31Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -6979,7 +6714,7 @@
     {
       "full_name": "Leadaxe/LxBox",
       "stars": 920,
-      "pushed_at": "2026-12-30T17:06:07Z",
+      "pushed_at": "2026-12-31T01:33:25Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -6991,7 +6726,7 @@
     {
       "full_name": "whoahaow/rjsxrd",
       "stars": 916,
-      "pushed_at": "2026-12-30T22:23:06Z",
+      "pushed_at": "2026-12-31T03:45:17Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7004,7 +6739,7 @@
     },
     {
       "full_name": "chenhg5/linker",
-      "stars": 890,
+      "stars": 896,
       "pushed_at": "2026-12-30T19:36:59Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -7015,7 +6750,7 @@
     },
     {
       "full_name": "ermaozi01/free_clash_vpn",
-      "stars": 879,
+      "stars": 880,
       "pushed_at": "2026-12-30T19:17:27Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -7064,7 +6799,7 @@
     {
       "full_name": "Juwan-Hwang/Zephyr",
       "stars": 762,
-      "pushed_at": "2026-12-30T22:52:19Z",
+      "pushed_at": "2026-12-31T03:22:10Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7084,20 +6819,9 @@
       ]
     },
     {
-      "full_name": "AnyPortal/AnyPortal",
-      "stars": 578,
-      "pushed_at": "2026-12-25T12:55:20Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray"
-      ]
-    },
-    {
       "full_name": "cbusifabcap/daily_free_vpn",
       "stars": 565,
-      "pushed_at": "2026-12-30T23:00:10Z",
+      "pushed_at": "2026-12-31T04:05:11Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7122,7 +6846,7 @@
     {
       "full_name": "ShatakVPN/ConfigForge-V2Ray",
       "stars": 402,
-      "pushed_at": "2026-12-30T19:38:28Z",
+      "pushed_at": "2026-12-31T00:05:38Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7135,7 +6859,7 @@
     {
       "full_name": "REIJI007/AdBlock_Rule_For_Clash",
       "stars": 383,
-      "pushed_at": "2026-12-30T22:32:52Z",
+      "pushed_at": "2026-12-31T03:08:14Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7157,7 +6881,7 @@
     },
     {
       "full_name": "MhdiTaheri/V2rayCollector",
-      "stars": 330,
+      "stars": 329,
       "pushed_at": "2026-12-30T22:38:32Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -7172,7 +6896,7 @@
     {
       "full_name": "Potterli20/hosts",
       "stars": 317,
-      "pushed_at": "2026-12-30T22:36:47Z",
+      "pushed_at": "2026-12-31T03:17:31Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7183,7 +6907,7 @@
     {
       "full_name": "linzjian666/chromego_extractor",
       "stars": 313,
-      "pushed_at": "2026-12-30T03:52:10Z",
+      "pushed_at": "2026-12-31T03:58:41Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7193,8 +6917,19 @@
       ]
     },
     {
+      "full_name": "StinkyPeach/clash-moon",
+      "stars": 307,
+      "pushed_at": "2026-12-31T03:45:11Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
       "full_name": "legiz-ru/mihomo-rule-sets",
-      "stars": 296,
+      "stars": 297,
       "pushed_at": "2026-12-30T04:10:27Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -7204,19 +6939,8 @@
       ]
     },
     {
-      "full_name": "StinkyPeach/clash-moon",
-      "stars": 295,
-      "pushed_at": "2026-12-30T14:36:20Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "jichangtuijian-1024/anliangfufeijichang",
-      "stars": 287,
+      "stars": 288,
       "pushed_at": "2026-12-26T18:02:18Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -7228,8 +6952,8 @@
     },
     {
       "full_name": "CatEacc/vps-xray-runbook",
-      "stars": 262,
-      "pushed_at": "2026-12-30T16:00:56Z",
+      "stars": 263,
+      "pushed_at": "2026-12-31T04:00:45Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7239,7 +6963,7 @@
     },
     {
       "full_name": "clash-sing/clash_sing_app",
-      "stars": 246,
+      "stars": 250,
       "pushed_at": "2026-12-26T04:32:16Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -7296,13 +7020,24 @@
     },
     {
       "full_name": "Fu021/Clash-of-Rust",
-      "stars": 184,
+      "stars": 185,
       "pushed_at": "2026-12-30T21:14:02Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:clash"
+      ]
+    },
+    {
+      "full_name": "pichi-router/pichi",
+      "stars": 180,
+      "pushed_at": "2026-12-31T00:58:14Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
       ]
     },
     {
@@ -7319,7 +7054,7 @@
     {
       "full_name": "fcshark-org/openwrt-fchomo",
       "stars": 163,
-      "pushed_at": "2026-12-30T16:43:49Z",
+      "pushed_at": "2026-12-31T03:39:08Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7350,21 +7085,9 @@
       ]
     },
     {
-      "full_name": "ChaselDutt/VPN-Deep-Test",
-      "stars": 121,
-      "pushed_at": "2026-12-30T19:14:07Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "ghostlane-project/ghostlane",
-      "stars": 120,
-      "pushed_at": "2026-12-30T22:49:23Z",
+      "stars": 121,
+      "pushed_at": "2026-12-31T03:41:48Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7374,14 +7097,15 @@
       ]
     },
     {
-      "full_name": "FrontierTM/Pantegnos",
-      "stars": 119,
-      "pushed_at": "2026-12-25T18:07:38Z",
+      "full_name": "ChaselDutt/VPN-Deep-Test",
+      "stars": 121,
+      "pushed_at": "2026-12-31T00:56:00Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:v2ray"
+        "topic:v2ray",
+        "topic:clash"
       ]
     },
     {
@@ -7398,7 +7122,7 @@
     },
     {
       "full_name": "lprensoft/antlane",
-      "stars": 103,
+      "stars": 105,
       "pushed_at": "2026-12-30T18:10:49Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -7410,7 +7134,7 @@
     {
       "full_name": "t0mi99i/fanqiang",
       "stars": 103,
-      "pushed_at": "2026-12-30T15:47:20Z",
+      "pushed_at": "2026-12-31T03:54:03Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7456,25 +7180,13 @@
     {
       "full_name": "ermaozi/ermao.net",
       "stars": 89,
-      "pushed_at": "2026-12-29T07:13:33Z",
+      "pushed_at": "2026-12-31T02:35:43Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:v2ray",
         "topic:clash"
-      ]
-    },
-    {
-      "full_name": "FrankoonG/hy2scale",
-      "stars": 83,
-      "pushed_at": "2026-12-28T14:52:58Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:hysteria"
       ]
     },
     {
@@ -7512,9 +7224,20 @@
       ]
     },
     {
+      "full_name": "KnifelfStudio/cantabox-gui",
+      "stars": 74,
+      "pushed_at": "2026-12-29T16:19:42Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
       "full_name": "Shayanthn/V2ray-Tester-Pro",
       "stars": 71,
-      "pushed_at": "2026-12-30T21:12:25Z",
+      "pushed_at": "2026-12-31T03:42:48Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7536,8 +7259,8 @@
     },
     {
       "full_name": "wanwushequ/cfyxip",
-      "stars": 68,
-      "pushed_at": "2026-12-30T23:02:35Z",
+      "stars": 69,
+      "pushed_at": "2026-12-31T04:08:14Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7549,18 +7272,7 @@
     {
       "full_name": "ClaspApprentice/clash-of-clans-private-server",
       "stars": 67,
-      "pushed_at": "2026-12-30T22:51:21Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "KnifelfStudio/cantabox-gui",
-      "stars": 67,
-      "pushed_at": "2026-12-29T16:19:42Z",
+      "pushed_at": "2026-12-31T03:58:56Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7571,7 +7283,7 @@
     {
       "full_name": "Mr-Meshky/vify",
       "stars": 64,
-      "pushed_at": "2026-12-30T22:41:00Z",
+      "pushed_at": "2026-12-31T03:23:05Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7583,7 +7295,7 @@
     {
       "full_name": "yaoiwi/VpnAutoSwitch",
       "stars": 62,
-      "pushed_at": "2026-12-30T09:28:46Z",
+      "pushed_at": "2026-12-31T04:05:11Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7710,7 +7422,7 @@
     {
       "full_name": "dlsrms/clash-for-windows-rule-manager",
       "stars": 51,
-      "pushed_at": "2026-12-30T21:53:09Z",
+      "pushed_at": "2026-12-31T02:16:51Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7723,7 +7435,7 @@
     {
       "full_name": "tbnei/JiChangTuiJian",
       "stars": 50,
-      "pushed_at": "2026-12-30T16:02:22Z",
+      "pushed_at": "2026-12-31T03:21:16Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7841,20 +7553,9 @@
       ]
     },
     {
-      "full_name": "m1racle1217/miwifi-ssh-unlock",
-      "stars": 42,
-      "pushed_at": "2026-12-25T08:02:47Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "wlunlocker/vpn-configs",
       "stars": 41,
-      "pushed_at": "2026-12-30T22:35:03Z",
+      "pushed_at": "2026-12-31T03:15:50Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -7920,6 +7621,17 @@
       ]
     },
     {
+      "full_name": "zzzgydi/verge",
+      "stars": 33,
+      "pushed_at": "2026-12-31T02:09:10Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
       "full_name": "MaksimSamarin/AntiGoblin",
       "stars": 33,
       "pushed_at": "2026-12-28T19:28:40Z",
@@ -7931,20 +7643,9 @@
       ]
     },
     {
-      "full_name": "zzzgydi/verge",
-      "stars": 32,
-      "pushed_at": "2026-12-30T18:57:36Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "Banten-IT-Solutions/BITS-VPN-Cloudflare",
       "stars": 32,
-      "pushed_at": "2026-12-30T13:27:01Z",
+      "pushed_at": "2026-12-30T23:07:23Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8149,7 +7850,7 @@
     {
       "full_name": "XigmaDev/cf2tg",
       "stars": 19,
-      "pushed_at": "2026-12-30T21:30:25Z",
+      "pushed_at": "2026-12-31T01:51:31Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8158,27 +7859,27 @@
       ]
     },
     {
-      "full_name": "flaafix/AetrisVPN-white-list-lite",
-      "stars": 18,
-      "pushed_at": "2026-12-30T22:21:53Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:shadowsocks"
-      ]
-    },
-    {
       "full_name": "aimalygin/xray-rust-mobile",
       "stars": 18,
-      "pushed_at": "2026-12-30T01:05:33Z",
+      "pushed_at": "2026-12-31T03:42:48Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:hysteria",
         "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "flaafix/AetrisVPN-white-list-lite",
+      "stars": 18,
+      "pushed_at": "2026-12-31T02:56:46Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray",
+        "topic:shadowsocks"
       ]
     },
     {
@@ -8215,22 +7916,9 @@
       ]
     },
     {
-      "full_name": "mrlurix/zefira-panel",
-      "stars": 17,
-      "pushed_at": "2026-12-25T22:41:47Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash",
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
       "full_name": "YawStar/Proxy-Hunter",
       "stars": 15,
-      "pushed_at": "2026-12-30T22:53:21Z",
+      "pushed_at": "2026-12-31T03:36:31Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8243,7 +7931,7 @@
     {
       "full_name": "flaafix/AetrisVPN-black-list",
       "stars": 15,
-      "pushed_at": "2026-12-30T20:28:34Z",
+      "pushed_at": "2026-12-31T01:24:08Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8263,21 +7951,20 @@
       ]
     },
     {
-      "full_name": "c0010c/Routa",
-      "stars": 15,
-      "pushed_at": "2026-12-25T06:53:58Z",
+      "full_name": "echo-edai/LabVPN-client",
+      "stars": 14,
+      "pushed_at": "2026-12-31T03:44:51Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:clash",
-        "topic:shadowsocks"
+        "topic:clash"
       ]
     },
     {
-      "full_name": "echo-edai/LabVPN-client",
+      "full_name": "haoyongjichang/sanmaojichang",
       "stars": 14,
-      "pushed_at": "2026-12-30T09:17:36Z",
+      "pushed_at": "2026-12-31T03:37:47Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8297,9 +7984,20 @@
       ]
     },
     {
-      "full_name": "haoyongjichang/sanmaojichang",
-      "stars": 14,
-      "pushed_at": "2026-12-29T01:28:44Z",
+      "full_name": "DarkRoyalty/shnajder-vpn-configs",
+      "stars": 13,
+      "pushed_at": "2026-12-31T01:26:51Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "MFSGA/AChimera",
+      "stars": 13,
+      "pushed_at": "2026-12-31T00:57:45Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8310,7 +8008,7 @@
     {
       "full_name": "Piwqust/V2pn",
       "stars": 13,
-      "pushed_at": "2026-12-30T22:13:05Z",
+      "pushed_at": "2026-12-31T00:33:51Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8320,31 +8018,9 @@
       ]
     },
     {
-      "full_name": "DarkRoyalty/shnajder-vpn-configs",
-      "stars": 13,
-      "pushed_at": "2026-12-30T20:57:24Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks"
-      ]
-    },
-    {
       "full_name": "ClashGate/ClashGate",
       "stars": 13,
       "pushed_at": "2026-12-30T19:52:54Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "MFSGA/AChimera",
-      "stars": 13,
-      "pushed_at": "2026-12-30T19:07:59Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8435,55 +8111,9 @@
       ]
     },
     {
-      "full_name": "m-a-prod/DUORAY",
-      "stars": 12,
-      "pushed_at": "2026-12-25T23:53:32Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "xjokerabab/ipforai",
-      "stars": 12,
-      "pushed_at": "2026-12-25T15:04:31Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "vpnclashv2ray/vpnclashv2ray.github.io",
-      "stars": 12,
-      "pushed_at": "2026-12-25T07:34:47Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
-      ]
-    },
-    {
       "full_name": "qiu-yuxiao/clash-mini",
       "stars": 11,
       "pushed_at": "2026-12-30T04:40:50Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "standardsemiconductor/ice40-prim",
-      "stars": 11,
-      "pushed_at": "2026-12-25T00:12:27Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8503,20 +8133,9 @@
       ]
     },
     {
-      "full_name": "soroushse7o/ASiRi-web-panel",
-      "stars": 10,
-      "pushed_at": "2026-12-25T15:24:04Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks"
-      ]
-    },
-    {
       "full_name": "qubertuwu/whitelist",
       "stars": 9,
-      "pushed_at": "2026-12-30T21:52:28Z",
+      "pushed_at": "2026-12-31T02:15:31Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8528,29 +8147,16 @@
       ]
     },
     {
-      "full_name": "SnishaperTeam/FlowWeaver",
-      "stars": 9,
-      "pushed_at": "2026-12-25T19:53:52Z",
+      "full_name": "JasperYubo/Fanqiang-Guide",
+      "stars": 8,
+      "pushed_at": "2026-12-31T02:46:05Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
         "topic:clash",
-        "topic:shadowsocks",
-        "topic:vmess",
-        "vmess subscription"
-      ]
-    },
-    {
-      "full_name": "app-vpn/app-vpn.github.io",
-      "stars": 9,
-      "pushed_at": "2026-12-25T05:31:19Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
-        "topic:clash"
+        "topic:shadowsocks"
       ]
     },
     {
@@ -8565,16 +8171,38 @@
       ]
     },
     {
-      "full_name": "JasperYubo/Fanqiang-Guide",
-      "stars": 8,
-      "pushed_at": "2026-12-30T02:44:11Z",
+      "full_name": "ddaada11/cheap-airport-direct",
+      "stars": 7,
+      "pushed_at": "2026-12-31T03:14:12Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
         "topic:v2ray",
-        "topic:clash",
-        "topic:shadowsocks"
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "freenodess/freenode",
+      "stars": 7,
+      "pushed_at": "2026-12-31T01:57:59Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray",
+        "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "YangLang116/auto_gen",
+      "stars": 7,
+      "pushed_at": "2026-12-30T23:42:48Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
       ]
     },
     {
@@ -8587,29 +8215,6 @@
       "matched_queries": [
         "topic:v2ray",
         "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "YangLang116/auto_gen",
-      "stars": 7,
-      "pushed_at": "2026-12-30T13:55:16Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
-      ]
-    },
-    {
-      "full_name": "freenodess/freenode",
-      "stars": 7,
-      "pushed_at": "2026-12-30T00:52:14Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:v2ray",
         "topic:vmess"
       ]
     },
@@ -8726,9 +8331,20 @@
       ]
     },
     {
-      "full_name": "vegamoviesproxy/vegamoviesproxy.github.io",
-      "stars": 6,
-      "pushed_at": "2026-12-25T04:59:21Z",
+      "full_name": "jat001/scoop-ox",
+      "stars": 5,
+      "pushed_at": "2026-12-30T16:16:29Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "vrzdrb/unified-mihomo-rulesets",
+      "stars": 5,
+      "pushed_at": "2026-12-30T13:23:15Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8744,6 +8360,7 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
         "topic:clash"
       ]
     },
@@ -8790,13 +8407,25 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "Travis0234/ChuiXueYun",
+      "stars": 5,
+      "pushed_at": "2026-12-26T08:08:35Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
         "topic:clash"
       ]
     },
     {
       "full_name": "riftglow/Rift",
       "stars": 4,
-      "pushed_at": "2026-12-30T21:45:09Z",
+      "pushed_at": "2026-12-31T03:36:26Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8814,6 +8443,39 @@
       "matched_queries": [
         "topic:shadowsocks",
         "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "Paxxs/clash-skk",
+      "stars": 4,
+      "pushed_at": "2026-12-30T20:58:53Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "nofantasysorry/mihomo-runet-mrs",
+      "stars": 4,
+      "pushed_at": "2026-12-30T20:27:39Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray"
+      ]
+    },
+    {
+      "full_name": "Parsa3323/Leonida",
+      "stars": 4,
+      "pushed_at": "2026-12-30T19:53:10Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray"
       ]
     },
     {
@@ -8836,6 +8498,8 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
+        "topic:clash",
         "topic:shadowsocks",
         "topic:hysteria",
         "topic:vmess"
@@ -8871,6 +8535,7 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:v2ray",
         "topic:shadowsocks"
       ]
     },
@@ -8882,6 +8547,7 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:clash",
         "topic:shadowsocks",
         "topic:vmess"
       ]
@@ -8899,6 +8565,28 @@
       ]
     },
     {
+      "full_name": "ashayesteh86/MahanRouter",
+      "stars": 4,
+      "pushed_at": "2026-12-29T08:00:58Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray"
+      ]
+    },
+    {
+      "full_name": "Q3dlaXpoaQ/Q3dlaXpoaQ.github.io",
+      "stars": 4,
+      "pushed_at": "2026-12-26T15:27:23Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray"
+      ]
+    },
+    {
       "full_name": "Ktoto59/obhod-releases",
       "stars": 4,
       "pushed_at": "2026-12-26T08:28:25Z",
@@ -8912,7 +8600,7 @@
     {
       "full_name": "dohwanyeo/V2Ray",
       "stars": 3,
-      "pushed_at": "2026-12-30T15:39:41Z",
+      "pushed_at": "2026-12-31T03:30:46Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -8955,9 +8643,32 @@
       ]
     },
     {
+      "full_name": "parewes/UniConnect",
+      "stars": 2,
+      "pushed_at": "2026-12-31T04:01:07Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
       "full_name": "aristateam/AristaPanel",
       "stars": 2,
-      "pushed_at": "2026-12-30T22:43:17Z",
+      "pushed_at": "2026-12-31T03:46:55Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks",
+        "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "mdaltoon10/D-UI",
+      "stars": 2,
+      "pushed_at": "2026-12-31T00:39:03Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9058,18 +8769,6 @@
       ]
     },
     {
-      "full_name": "mdaltoon10/D-UI",
-      "stars": 2,
-      "pushed_at": "2026-12-29T10:55:22Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
       "full_name": "bestvpn-recommend/bestvpn",
       "stars": 2,
       "pushed_at": "2026-12-28T02:01:24Z",
@@ -9114,6 +8813,28 @@
       ]
     },
     {
+      "full_name": "perevara563-r/vpn-status-ru",
+      "stars": 1,
+      "pushed_at": "2026-12-31T04:06:52Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "sunshuaibo/myvpn",
+      "stars": 1,
+      "pushed_at": "2026-12-30T23:04:27Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
       "full_name": "bimeron/bimeron-core",
       "stars": 1,
       "pushed_at": "2026-12-30T22:45:36Z",
@@ -9132,6 +8853,7 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:shadowsocks",
         "topic:vmess"
       ]
     },
@@ -9139,17 +8861,6 @@
       "full_name": "CoreyHsu69/jichang-jingxuan",
       "stars": 1,
       "pushed_at": "2026-12-30T18:31:41Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks"
-      ]
-    },
-    {
-      "full_name": "sunshuaibo/myvpn",
-      "stars": 1,
-      "pushed_at": "2026-12-30T13:22:19Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9196,17 +8907,6 @@
       "full_name": "kuc114514/soliton",
       "stars": 1,
       "pushed_at": "2026-12-30T05:32:02Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks"
-      ]
-    },
-    {
-      "full_name": "perevara563-r/vpn-status-ru",
-      "stars": 1,
-      "pushed_at": "2026-12-30T04:07:53Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9360,26 +9060,47 @@
       ]
     },
     {
-      "full_name": "MadBl1ss/astra-app",
-      "stars": 1,
-      "pushed_at": "2026-12-25T22:29:24Z",
+      "full_name": "SeyedZellollahi/V2ray-Collector",
+      "stars": 0,
+      "pushed_at": "2026-12-31T04:08:06Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:shadowsocks"
+        "topic:vmess"
       ]
     },
     {
-      "full_name": "mhshahin/slipway",
-      "stars": 1,
-      "pushed_at": "2026-12-25T13:24:06Z",
+      "full_name": "labi-le/murmur",
+      "stars": 0,
+      "pushed_at": "2026-12-31T04:02:38Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
       "matched_queries": [
-        "topic:shadowsocks",
         "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "VieNchikkk/VieNLink",
+      "stars": 0,
+      "pushed_at": "2026-12-31T03:32:54Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "Lolicandae/blacklist-rules",
+      "stars": 0,
+      "pushed_at": "2026-12-31T00:32:37Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash-config"
       ]
     },
     {
@@ -9392,28 +9113,6 @@
       "matched_queries": [
         "topic:vmess",
         "vmess subscription"
-      ]
-    },
-    {
-      "full_name": "labi-le/murmur",
-      "stars": 0,
-      "pushed_at": "2026-12-30T22:21:41Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "VieNchikkk/VieNLink",
-      "stars": 0,
-      "pushed_at": "2026-12-30T20:40:34Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:vmess"
       ]
     },
     {
@@ -9431,17 +9130,6 @@
       "full_name": "SPW-SL/netpulse-vpn-android",
       "stars": 0,
       "pushed_at": "2026-12-30T14:43:18Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "SeyedZellollahi/V2ray-Collector",
-      "stars": 0,
-      "pushed_at": "2026-12-30T13:20:15Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9494,17 +9182,6 @@
       ]
     },
     {
-      "full_name": "Lolicandae/blacklist-rules",
-      "stars": 0,
-      "pushed_at": "2026-12-30T00:52:17Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash-config"
-      ]
-    },
-    {
       "full_name": "kitten443/hellcat-raw",
       "stars": 0,
       "pushed_at": "2026-12-30T00:44:39Z",
@@ -9512,6 +9189,7 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:shadowsocks",
         "topic:vmess"
       ]
     },
@@ -9567,7 +9245,19 @@
       "commit": null,
       "commit_date": null,
       "matched_queries": [
+        "topic:shadowsocks",
         "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "cloverzrg/honkscope",
+      "stars": 0,
+      "pushed_at": "2026-12-28T16:46:09Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
       ]
     },
     {
@@ -9593,8 +9283,19 @@
       ]
     },
     {
+      "full_name": "Ktoto59/obhod-source",
+      "stars": 0,
+      "pushed_at": "2026-12-26T08:26:03Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
       "full_name": "amnezia-vpn/amnezia-client",
-      "stars": 16697,
+      "stars": 16699,
       "pushed_at": "2026-12-30T13:34:49Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -9605,7 +9306,7 @@
     },
     {
       "full_name": "alireza0/s-ui",
-      "stars": 10524,
+      "stars": 10525,
       "pushed_at": "2026-12-30T20:50:23Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -9670,8 +9371,8 @@
     },
     {
       "full_name": "chatgpt-helper-tech/airport-access",
-      "stars": 1005,
-      "pushed_at": "2026-12-30T13:30:56Z",
+      "stars": 1009,
+      "pushed_at": "2026-12-31T01:31:50Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9683,8 +9384,8 @@
     },
     {
       "full_name": "zhaoyang51/vpn-tizi-fanqiang",
-      "stars": 782,
-      "pushed_at": "2026-12-30T22:59:48Z",
+      "stars": 790,
+      "pushed_at": "2026-12-31T04:04:48Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9721,7 +9422,7 @@
     {
       "full_name": "radkesvat/WaterWall",
       "stars": 602,
-      "pushed_at": "2026-12-29T21:01:22Z",
+      "pushed_at": "2026-12-31T02:56:52Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9731,8 +9432,8 @@
     },
     {
       "full_name": "obinnaalmeida/fly-machines",
-      "stars": 581,
-      "pushed_at": "2026-12-29T22:15:37Z",
+      "stars": 583,
+      "pushed_at": "2026-12-31T00:24:38Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9767,7 +9468,7 @@
     },
     {
       "full_name": "frank-vpl/Veloce",
-      "stars": 173,
+      "stars": 174,
       "pushed_at": "2026-12-28T23:16:11Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -9826,7 +9527,7 @@
     {
       "full_name": "MonadBoxLab/MonadBox",
       "stars": 128,
-      "pushed_at": "2026-12-29T23:27:09Z",
+      "pushed_at": "2026-12-30T23:38:31Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9836,8 +9537,8 @@
     },
     {
       "full_name": "Quiet-Crafts/unbraid",
-      "stars": 102,
-      "pushed_at": "2026-12-30T16:35:49Z",
+      "stars": 103,
+      "pushed_at": "2026-12-31T00:22:49Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9859,7 +9560,7 @@
     {
       "full_name": "vpntuijian-jichangtuijian/vpntuijian-jichangtuijian.github.io",
       "stars": 96,
-      "pushed_at": "2026-12-30T03:51:00Z",
+      "pushed_at": "2026-12-31T03:57:27Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9906,7 +9607,7 @@
     {
       "full_name": "frank-vpl/Veloce-Desktop",
       "stars": 67,
-      "pushed_at": "2026-12-29T11:00:06Z",
+      "pushed_at": "2026-12-31T01:06:58Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9916,7 +9617,7 @@
     },
     {
       "full_name": "Quiet-Crafts/unbraid-mac",
-      "stars": 60,
+      "stars": 61,
       "pushed_at": "2026-12-30T16:36:08Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -9951,7 +9652,7 @@
     {
       "full_name": "link-kuajing/awesome-network-optimization",
       "stars": 34,
-      "pushed_at": "2026-12-30T02:01:02Z",
+      "pushed_at": "2026-12-31T02:01:03Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -9983,7 +9684,7 @@
     },
     {
       "full_name": "The-Veil-Foundation/veil-android",
-      "stars": 17,
+      "stars": 18,
       "pushed_at": "2026-12-30T10:06:13Z",
       "reason": "not_verified_cap",
       "commit": null,
@@ -10011,7 +9712,7 @@
     {
       "full_name": "feiniao25789/feiniao-vpn",
       "stars": 15,
-      "pushed_at": "2026-12-30T17:51:45Z",
+      "pushed_at": "2026-12-31T03:40:24Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -10067,6 +9768,17 @@
       ]
     },
     {
+      "full_name": "WangZhongDian/mihomo-tui",
+      "stars": 9,
+      "pushed_at": "2026-12-27T11:42:14Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
       "full_name": "AIcivilization/dsh-vps-manager",
       "stars": 8,
       "pushed_at": "2026-12-28T09:12:14Z",
@@ -10075,17 +9787,6 @@
       "commit_date": null,
       "matched_queries": [
         "topic:vmess"
-      ]
-    },
-    {
-      "full_name": "WangZhongDian/mihomo-tui",
-      "stars": 8,
-      "pushed_at": "2026-12-27T11:42:14Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:clash"
       ]
     },
     {
@@ -10134,6 +9835,17 @@
       ]
     },
     {
+      "full_name": "morooi/homebrew-xray",
+      "stars": 5,
+      "pushed_at": "2026-12-30T22:42:49Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray"
+      ]
+    },
+    {
       "full_name": "Flirexa/flirexa",
       "stars": 5,
       "pushed_at": "2026-12-28T21:25:30Z",
@@ -10142,6 +9854,17 @@
       "commit_date": null,
       "matched_queries": [
         "topic:hysteria"
+      ]
+    },
+    {
+      "full_name": "vpnjichangdaquan/Xingchen-VPN",
+      "stars": 4,
+      "pushed_at": "2026-12-31T03:37:15Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:clash"
       ]
     },
     {
@@ -10154,6 +9877,29 @@
       "matched_queries": [
         "topic:shadowsocks",
         "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "Arman2122/IR-Geo-DB",
+      "stars": 4,
+      "pushed_at": "2026-12-30T11:22:36Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray",
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "KeepC-Pro/KeepConnect-Pro",
+      "stars": 4,
+      "pushed_at": "2026-12-28T13:16:26Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:v2ray"
       ]
     },
     {
@@ -10171,7 +9917,7 @@
     {
       "full_name": "eoftgge/rosetun",
       "stars": 3,
-      "pushed_at": "2026-12-30T15:04:30Z",
+      "pushed_at": "2026-12-31T03:29:40Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -10228,7 +9974,7 @@
     {
       "full_name": "AMIRspel/Xenet",
       "stars": 1,
-      "pushed_at": "2026-12-30T12:23:06Z",
+      "pushed_at": "2026-12-31T02:54:34Z",
       "reason": "not_verified_cap",
       "commit": null,
       "commit_date": null,
@@ -10305,18 +10051,6 @@
       ]
     },
     {
-      "full_name": "RepowerVPN/RepowerVPN",
-      "stars": 1,
-      "pushed_at": "2026-12-25T17:33:13Z",
-      "reason": "not_verified_cap",
-      "commit": null,
-      "commit_date": null,
-      "matched_queries": [
-        "topic:shadowsocks",
-        "topic:vmess"
-      ]
-    },
-    {
       "full_name": "fittxni/IcyNG",
       "stars": 0,
       "pushed_at": "2026-12-30T16:54:55Z",
@@ -10361,9 +10095,20 @@
       ]
     },
     {
+      "full_name": "HagimeLab/SiphonGe-Android",
+      "stars": 0,
+      "pushed_at": "2026-12-26T06:58:32Z",
+      "reason": "not_verified_cap",
+      "commit": null,
+      "commit_date": null,
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
       "full_name": "junjun266/FreeProxyGo",
-      "stars": 167,
-      "pushed_at": "2026-12-30T16:00:02Z",
+      "stars": 168,
+      "pushed_at": "2026-12-31T02:00:01Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "00c29cb30158bd2ea1dff4e11af93f7a339bdd0c",
@@ -10399,7 +10144,7 @@
     {
       "full_name": "skka3134/Free-servers",
       "stars": 44,
-      "pushed_at": "2026-12-30T12:00:39Z",
+      "pushed_at": "2026-12-31T00:00:40Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "8e8c4fab7be7f348474d3bb82cb7e4814faa4adc",
@@ -10419,7 +10164,7 @@
     {
       "full_name": "lerjtl/Testfree",
       "stars": 27,
-      "pushed_at": "2026-12-30T18:00:52Z",
+      "pushed_at": "2026-12-31T00:00:52Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "c5a88d87c232c1ad09d4c25609356c457a179c67",
@@ -10439,7 +10184,7 @@
     {
       "full_name": "ma-1003/pony-nodes",
       "stars": 1,
-      "pushed_at": "2026-12-30T19:37:19Z",
+      "pushed_at": "2026-12-31T01:10:40Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "0a8f420de99577e72bdb5b4548f133787eff7fa8",
@@ -10453,7 +10198,7 @@
     {
       "full_name": "liuweicool77-maker/free-node-hub",
       "stars": 1,
-      "pushed_at": "2026-12-30T06:24:23Z",
+      "pushed_at": "2026-12-30T23:37:21Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "5db997228ab11c9e151fbb325de6a1473104c69e",
@@ -10467,7 +10212,7 @@
     {
       "full_name": "xzm1219311/node-pipeline",
       "stars": 0,
-      "pushed_at": "2026-12-30T21:04:39Z",
+      "pushed_at": "2026-12-31T03:04:37Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "fe00d67d141f68ba213b9cda657341e13304e74c",
@@ -10495,7 +10240,7 @@
     {
       "full_name": "crossxx-labs/free-proxy",
       "stars": 1941,
-      "pushed_at": "2026-12-30T20:00:07Z",
+      "pushed_at": "2026-12-31T04:00:07Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "68bc48247c4fae727b14361da2f0b8892cfcb28a",
@@ -10511,7 +10256,7 @@
     },
     {
       "full_name": "Jonnyhlkw/free-home-line",
-      "stars": 1169,
+      "stars": 1170,
       "pushed_at": "2026-12-30T10:24:56Z",
       "reason": "no_subscription_file",
       "commit": {
@@ -10526,7 +10271,7 @@
     },
     {
       "full_name": "mehdirzfx/v2ray-sub",
-      "stars": 222,
+      "stars": 223,
       "pushed_at": "2026-12-30T10:43:58Z",
       "reason": "no_subscription_file",
       "commit": {
@@ -10559,7 +10304,7 @@
     {
       "full_name": "mahdyaralipor/v2all",
       "stars": 5,
-      "pushed_at": "2026-12-30T13:21:01Z",
+      "pushed_at": "2026-12-31T04:05:42Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "636ff1977a1def94c61064c60cea016f72985008",
@@ -10575,7 +10320,7 @@
     {
       "full_name": "nilvox/node-subscription",
       "stars": 1,
-      "pushed_at": "2026-12-30T17:46:46Z",
+      "pushed_at": "2026-12-30T23:42:30Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "e19ec94e3da62bca54471478b4091654387b99ba",
@@ -10590,8 +10335,8 @@
     },
     {
       "full_name": "sub-store-org/Sub-Store",
-      "stars": 11175,
-      "pushed_at": "2026-12-30T00:27:29Z",
+      "stars": 11174,
+      "pushed_at": "2026-12-31T00:27:19Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "ab7afad4a56eea0bcdb3f5f09058a8147254662d",
@@ -10607,7 +10352,7 @@
     },
     {
       "full_name": "SubBoost/subboost",
-      "stars": 1270,
+      "stars": 1287,
       "pushed_at": "2026-12-30T20:52:40Z",
       "reason": "no_subscription_file",
       "commit": {
@@ -10622,7 +10367,7 @@
     {
       "full_name": "Silentely/AdBlock-Acceleration",
       "stars": 556,
-      "pushed_at": "2026-12-30T13:30:51Z",
+      "pushed_at": "2026-12-30T23:10:30Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "4adef2866ee3e939d24f8550a887753af1cdaa94",
@@ -10636,7 +10381,7 @@
     {
       "full_name": "crashgfw/free-airport-nodes",
       "stars": 327,
-      "pushed_at": "2026-12-30T20:07:36Z",
+      "pushed_at": "2026-12-31T02:20:47Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "c7554dcf2bb814216dc1d2367729b5353458a4f5",
@@ -10651,7 +10396,7 @@
     {
       "full_name": "xyfqzy/free-nodes",
       "stars": 215,
-      "pushed_at": "2026-12-30T11:54:26Z",
+      "pushed_at": "2026-12-31T01:03:58Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "5cdd9b47d8f7b1ab3195b2d289ef8936385f739b",
@@ -10668,7 +10413,7 @@
     {
       "full_name": "HakurouKen/free-node",
       "stars": 180,
-      "pushed_at": "2026-12-30T05:28:48Z",
+      "pushed_at": "2026-12-30T23:36:27Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "5721919131f1baa066989b85f9cb198ff952eb03",
@@ -10682,7 +10427,7 @@
     {
       "full_name": "VoroninaYanina/free-nodes",
       "stars": 109,
-      "pushed_at": "2026-12-30T20:07:44Z",
+      "pushed_at": "2026-12-31T02:20:55Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "c157b7cd021b6f75795d465a85471ebdd6f9ef25",
@@ -10714,7 +10459,7 @@
     {
       "full_name": "raphal1998/alpine-proxy-scraper-checker",
       "stars": 52,
-      "pushed_at": "2026-12-30T02:23:49Z",
+      "pushed_at": "2026-12-30T23:13:09Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "7808fb9c40e0bcfcbb3acb7c67697b88c5592802",
@@ -10728,7 +10473,7 @@
     {
       "full_name": "free-proxy-nodes/free-nodes",
       "stars": 41,
-      "pushed_at": "2026-12-30T20:07:40Z",
+      "pushed_at": "2026-12-31T02:20:51Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "b24e58dcb24658530ec561a0ffc37a69262c3be5",
@@ -10770,7 +10515,7 @@
     {
       "full_name": "Agumuzi/crhopper",
       "stars": 2,
-      "pushed_at": "2026-12-30T21:07:05Z",
+      "pushed_at": "2026-12-31T03:07:33Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "5b4ae5c20925cb32d196e1c0501221505dca92f4",
@@ -10816,7 +10561,7 @@
     {
       "full_name": "GitWay0227/sub-filter-private",
       "stars": 0,
-      "pushed_at": "2026-12-30T22:47:41Z",
+      "pushed_at": "2026-12-31T04:06:04Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "1360eebdb31728322608adf84d8da4c9da8b0c2a",
@@ -10830,7 +10575,7 @@
     {
       "full_name": "akpig/foxdetector",
       "stars": 0,
-      "pushed_at": "2026-12-30T20:12:45Z",
+      "pushed_at": "2026-12-31T01:15:17Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "87235f3f4022395e9d5facbeec8eaa7f73e5ff63",
@@ -10901,7 +10646,7 @@
     },
     {
       "full_name": "bq2015/FreeProxies",
-      "stars": 1031,
+      "stars": 1032,
       "pushed_at": "2026-12-30T18:06:48Z",
       "reason": "no_subscription_file",
       "commit": {
@@ -10947,7 +10692,7 @@
     {
       "full_name": "kazeyukiro/3m-ui",
       "stars": 239,
-      "pushed_at": "2026-12-30T16:00:43Z",
+      "pushed_at": "2026-12-31T03:05:12Z",
       "reason": "no_subscription_file",
       "commit": {
         "sha": "26b4394015ddc6033333ea6a66372549e7b99017",
@@ -10978,7 +10723,7 @@
     {
       "full_name": "Abol-Ghasem/v2ray-sub",
       "stars": 1,
-      "pushed_at": "2026-12-30T05:52:11Z",
+      "pushed_at": "2026-12-31T03:46:18Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "de9bf840670408a43d17fa77add8213546a2b559",
@@ -10992,7 +10737,7 @@
     {
       "full_name": "Kurdeus/V2ray-Workflow",
       "stars": 3,
-      "pushed_at": "2026-12-30T22:37:14Z",
+      "pushed_at": "2026-12-31T03:19:55Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "ff620888135abbe7e30f4f4d1ee15c300da7980f",
@@ -11021,7 +10766,7 @@
     {
       "full_name": "iboxz/free-v2ray-collector",
       "stars": 198,
-      "pushed_at": "2026-12-30T20:06:41Z",
+      "pushed_at": "2026-12-31T02:09:02Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "2a5e4e128147ed5b4889f2edb0f82baa52e2ee94",
@@ -11078,7 +10823,7 @@
     {
       "full_name": "bushilian/bushilian",
       "stars": 7,
-      "pushed_at": "2026-12-30T13:23:52Z",
+      "pushed_at": "2026-12-31T00:01:25Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "dc8729754d51fbb298a52f8b31aa53af66a08b9c",
@@ -11111,7 +10856,7 @@
     },
     {
       "full_name": "free-nodes/v2rayfree",
-      "stars": 16300,
+      "stars": 16304,
       "pushed_at": "2026-12-30T21:54:17Z",
       "reason": "max_repos_reached",
       "commit": {
@@ -11126,8 +10871,8 @@
     },
     {
       "full_name": "Pawdroid/Free-servers",
-      "stars": 20765,
-      "pushed_at": "2026-12-30T22:04:37Z",
+      "stars": 20769,
+      "pushed_at": "2026-12-31T04:04:28Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "5eb836b964ffe38d02ee230bc5129060abc728ca",
@@ -11147,7 +10892,7 @@
     {
       "full_name": "gfpcom/free-proxy-list",
       "stars": 460,
-      "pushed_at": "2026-12-30T11:35:43Z",
+      "pushed_at": "2026-12-31T00:35:24Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "d0072d6775f25764b3f33e597294517684c71373",
@@ -11163,7 +10908,7 @@
     {
       "full_name": "roosterkid/openproxylist",
       "stars": 980,
-      "pushed_at": "2026-12-30T23:00:48Z",
+      "pushed_at": "2026-12-31T04:00:42Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "fb573a922c098b974dc2fd6b569872c320c29929",
@@ -11179,7 +10924,7 @@
     {
       "full_name": "romeo5460/unified-proxy-rules",
       "stars": 0,
-      "pushed_at": "2026-12-30T02:52:53Z",
+      "pushed_at": "2026-12-31T02:53:04Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "e18380f2554b196d86007daa9a11d716995e3107",
@@ -11206,7 +10951,7 @@
     },
     {
       "full_name": "shenaba/2s-ui",
-      "stars": 344,
+      "stars": 345,
       "pushed_at": "2026-12-30T16:22:09Z",
       "reason": "max_repos_reached",
       "commit": {
@@ -11223,7 +10968,7 @@
     {
       "full_name": "shaoyouvip/free",
       "stars": 1503,
-      "pushed_at": "2026-12-30T20:59:52Z",
+      "pushed_at": "2026-12-31T01:41:41Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "fe1e7cf965be878b3dfa013a25077405e3e69f91",
@@ -11252,7 +10997,7 @@
     {
       "full_name": "Surfboardv2ray/phoenix",
       "stars": 1,
-      "pushed_at": "2026-12-30T22:28:18Z",
+      "pushed_at": "2026-12-31T00:39:09Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "06092cd9d3db1a5603ce4b348f35d4939cf3e17b",
@@ -11267,7 +11012,7 @@
     {
       "full_name": "skxxxkx666/freeport-manifest",
       "stars": 0,
-      "pushed_at": "2026-12-30T16:15:11Z",
+      "pushed_at": "2026-12-31T01:07:31Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "2181d7276050a72ac7cc6cbd0a87707c1f1cb552",
@@ -11281,7 +11026,7 @@
     {
       "full_name": "mheidari98/.proxy",
       "stars": 195,
-      "pushed_at": "2026-12-30T22:11:17Z",
+      "pushed_at": "2026-12-31T02:47:57Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "3d1f524d0cabdbe6d936ee168a8073eec064e3f7",
@@ -11295,7 +11040,7 @@
     {
       "full_name": "V2RayRoot/V2RayConfig",
       "stars": 178,
-      "pushed_at": "2026-12-30T19:05:34Z",
+      "pushed_at": "2026-12-31T00:34:27Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "0a4bf472d70c07708ab4ed81ba90b92503881b90",
@@ -11311,7 +11056,7 @@
     {
       "full_name": "hamedcode/port-based-v2ray-configs",
       "stars": 148,
-      "pushed_at": "2026-12-30T18:51:17Z",
+      "pushed_at": "2026-12-31T00:45:19Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "a829824eeeff38df4f76e639c983e9f25c8d4102",
@@ -11326,7 +11071,7 @@
     {
       "full_name": "MahanKenway/Freedom-V2Ray",
       "stars": 135,
-      "pushed_at": "2026-12-30T20:38:24Z",
+      "pushed_at": "2026-12-31T02:18:00Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "95d518a679457a665ba6506959f5ba7c1169ced2",
@@ -11342,7 +11087,7 @@
     {
       "full_name": "MohammadBahemmat/V2ray-Collector",
       "stars": 100,
-      "pushed_at": "2026-12-30T23:02:03Z",
+      "pushed_at": "2026-12-31T03:57:52Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "d2c4e7f374412d39a447c9992dcdc85316e40dcd",
@@ -11358,7 +11103,7 @@
     {
       "full_name": "LalatinaHub/Mineral",
       "stars": 87,
-      "pushed_at": "2026-12-30T13:44:13Z",
+      "pushed_at": "2026-12-30T23:33:36Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "1436f289d7f0a703fe5048ecf07470e4d410b3f0",
@@ -11388,7 +11133,7 @@
     {
       "full_name": "LoneKingCode/free-proxy-db",
       "stars": 44,
-      "pushed_at": "2026-12-30T00:00:29Z",
+      "pushed_at": "2026-12-31T00:00:26Z",
       "reason": "max_repos_reached",
       "commit": {
         "sha": "5efd6c813bde8ccbfd2cac8c7f92e8b478b21fab",
@@ -11399,6 +11144,138 @@
         "topic:v2ray",
         "topic:shadowsocks",
         "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "flaafix/AetrisVPN",
+      "stars": 36,
+      "pushed_at": "2026-12-31T01:27:57Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "8f72757ae06a5359d631d0a51a07985e37f135b1",
+        "date": "2026-12-31T01:27:55Z"
+      },
+      "commit_date": "2026-12-31T01:27:55Z",
+      "matched_queries": [
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "Kwisma/Sub-Store-node",
+      "stars": 35,
+      "pushed_at": "2026-12-29T22:01:34Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "604f7dedd149a4cf2973939c1f0138e7c6c8e46d",
+        "date": "2026-12-29T22:01:15Z"
+      },
+      "commit_date": "2026-12-29T22:01:15Z",
+      "matched_queries": [
+        "topic:clash",
+        "topic:shadowsocks",
+        "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "share-daily/node",
+      "stars": 32,
+      "pushed_at": "2026-12-31T00:55:39Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "16e2a986bf96a52dd6f4e2542d6f05d552367ed6",
+        "date": "2026-12-31T00:55:38Z"
+      },
+      "commit_date": "2026-12-31T00:55:38Z",
+      "matched_queries": [
+        "topic:v2ray",
+        "topic:clash",
+        "topic:vmess"
+      ]
+    },
+    {
+      "full_name": "wzmwayne/proxy-node",
+      "stars": 28,
+      "pushed_at": "2026-12-30T22:02:11Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "49b49602b15d9ded40e660768b53d8287b0fdf0d",
+        "date": "2026-12-30T22:02:09Z"
+      },
+      "commit_date": "2026-12-30T22:02:09Z",
+      "matched_queries": [
+        "topic:v2ray",
+        "topic:clash",
+        "topic:shadowsocks"
+      ]
+    },
+    {
+      "full_name": "666OS/m-ui",
+      "stars": 19,
+      "pushed_at": "2026-12-30T17:38:49Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "08aa0c03c7e31cdc868677788b57cfcd27fc5195",
+        "date": "2026-12-30T17:06:28Z"
+      },
+      "commit_date": "2026-12-30T17:06:28Z",
+      "matched_queries": [
+        "topic:clash"
+      ]
+    },
+    {
+      "full_name": "Mokafela/Config-Finder",
+      "stars": 17,
+      "pushed_at": "2026-12-31T01:48:05Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "7afb8bcc4940bca4ae4a376d2a7292fbc837d0fb",
+        "date": "2026-12-31T01:48:04Z"
+      },
+      "commit_date": "2026-12-31T01:48:04Z",
+      "matched_queries": [
+        "topic:v2ray"
+      ]
+    },
+    {
+      "full_name": "Andrejewild/hiddify-singbox-configs-ru",
+      "stars": 14,
+      "pushed_at": "2026-12-31T03:24:11Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "184fbe8f8189458c5e580b57c31a0fb94eea7d77",
+        "date": "2026-12-31T03:24:10Z"
+      },
+      "commit_date": "2026-12-31T03:24:10Z",
+      "matched_queries": [
+        "topic:v2ray"
+      ]
+    },
+    {
+      "full_name": "indelingDanil/MyAppVPN-subs",
+      "stars": 12,
+      "pushed_at": "2026-12-30T23:49:02Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "f38bc0e06ca64901c47f07977e0d4c08955c0c4c",
+        "date": "2026-12-28T13:41:50Z"
+      },
+      "commit_date": "2026-12-28T13:41:50Z",
+      "matched_queries": [
+        "topic:v2ray"
+      ]
+    },
+    {
+      "full_name": "vluma/free-vpn2clash",
+      "stars": 11,
+      "pushed_at": "2026-12-30T05:44:54Z",
+      "reason": "max_repos_reached",
+      "commit": {
+        "sha": "938f39740a069cb78c131195ba11250c45fa91c8",
+        "date": "2026-12-30T05:44:53Z"
+      },
+      "commit_date": "2026-12-30T05:44:53Z",
+      "matched_queries": [
+        "topic:clash"
       ]
     }
   ],
@@ -11411,8 +11288,8 @@
       "commit": "2026-12-30T13:44:57Z",
       "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/vmess.txt.yaml",
       "status": 200,
-      "bytes": 578942,
-      "parsed": 2214,
+      "bytes": 597193,
+      "parsed": 2269,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -11425,8 +11302,8 @@
       "commit": "2026-12-30T13:44:57Z",
       "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/vless.txt.yaml",
       "status": 200,
-      "bytes": 75573,
-      "parsed": 228,
+      "bytes": 69854,
+      "parsed": 208,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -11453,7 +11330,7 @@
       "commit": "2026-12-30T22:14:29Z",
       "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-clash.yaml",
       "status": 200,
-      "bytes": 579491,
+      "bytes": 585244,
       "parsed": 2000,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -11467,8 +11344,8 @@
       "commit": "2026-12-30T22:14:29Z",
       "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-clash.yaml",
       "status": 200,
-      "bytes": 41032,
-      "parsed": 135,
+      "bytes": 35021,
+      "parsed": 111,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -11481,7 +11358,7 @@
       "commit": "2026-12-30T22:14:29Z",
       "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-singbox.json",
       "status": 200,
-      "bytes": 812349,
+      "bytes": 769599,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -11496,8 +11373,8 @@
       "commit": "2026-12-30T20:32:40Z",
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt",
       "status": 200,
-      "bytes": 1128838,
-      "parsed": 3953,
+      "bytes": 1138794,
+      "parsed": 3947,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -11510,8 +11387,8 @@
       "commit": "2026-12-30T20:32:40Z",
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/vmess.txt",
       "status": 200,
-      "bytes": 1207664,
-      "parsed": 2338,
+      "bytes": 1223344,
+      "parsed": 2379,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -11524,7 +11401,7 @@
       "commit": "2026-12-30T20:32:40Z",
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt",
       "status": 200,
-      "bytes": 76092,
+      "bytes": 80736,
       "parsed": 197,
       "transport": "raw-direct",
       "shape": "base64-list",
@@ -11538,8 +11415,8 @@
       "commit": "2026-12-30T20:47:01Z",
       "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vmess-base64.txt",
       "status": 200,
-      "bytes": 4384152,
-      "parsed": 9155,
+      "bytes": 4395576,
+      "parsed": 9107,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -11552,8 +11429,8 @@
       "commit": "2026-12-30T20:47:01Z",
       "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vmess.txt",
       "status": 200,
-      "bytes": 4079168,
-      "parsed": 11404,
+      "bytes": 3296986,
+      "parsed": 9107,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -11566,8 +11443,8 @@
       "commit": "2026-12-30T20:47:01Z",
       "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/trojan.txt",
       "status": 200,
-      "bytes": 1492179,
-      "parsed": 10101,
+      "bytes": 1107037,
+      "parsed": 7271,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -11665,8 +11542,8 @@
       "commit": "2026-12-30T14:03:20Z",
       "url": "https://raw.githubusercontent.com/samur005/free-subs/master/free_subs.txt",
       "status": 200,
-      "bytes": 456099,
-      "parsed": 1622,
+      "bytes": 454128,
+      "parsed": 1634,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -11679,7 +11556,7 @@
       "commit": "2026-12-30T14:03:20Z",
       "url": "https://raw.githubusercontent.com/samur005/free-subs/master/free_subs_small.txt",
       "status": 200,
-      "bytes": 113325,
+      "bytes": 112321,
       "parsed": 400,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -11807,8 +11684,8 @@
       "commit": "2026-12-30T22:23:35Z",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_base64_Sub.txt",
       "status": 200,
-      "bytes": 2661580,
-      "parsed": 8263,
+      "bytes": 2601688,
+      "parsed": 8089,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -11821,8 +11698,8 @@
       "commit": "2026-12-30T22:23:35Z",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt",
       "status": 200,
-      "bytes": 1996185,
-      "parsed": 8263,
+      "bytes": 1951266,
+      "parsed": 8089,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -11835,8 +11712,8 @@
       "commit": "2026-12-30T22:23:35Z",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Base64/Sub15_base64.txt",
       "status": 200,
-      "bytes": 234024,
-      "parsed": 485,
+      "bytes": 250236,
+      "parsed": 495,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -11891,8 +11768,8 @@
       "commit": "2026-12-30T22:30:39Z",
       "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/All/All_Configs_Sub.txt",
       "status": 200,
-      "bytes": 1988845,
-      "parsed": 8218,
+      "bytes": 1938818,
+      "parsed": 8023,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -11905,8 +11782,8 @@
       "commit": "2026-12-30T22:30:39Z",
       "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/All/Base64/All_Configs_base64_Sub.txt",
       "status": 200,
-      "bytes": 2651796,
-      "parsed": 8218,
+      "bytes": 2585092,
+      "parsed": 8023,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -11919,8 +11796,8 @@
       "commit": "2026-12-30T22:30:39Z",
       "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted/500/Sub10.txt",
       "status": 200,
-      "bytes": 126403,
-      "parsed": 498,
+      "bytes": 123895,
+      "parsed": 499,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -11975,7 +11852,7 @@
       "commit": "2026-12-30T18:32:10Z",
       "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/subscriptions.json",
       "status": 200,
-      "bytes": 5788,
+      "bytes": 5792,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -11990,8 +11867,8 @@
       "commit": "2026-12-30T18:32:10Z",
       "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/all.yaml",
       "status": 200,
-      "bytes": 46066,
-      "parsed": 150,
+      "bytes": 98741,
+      "parsed": 404,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12004,8 +11881,8 @@
       "commit": "2026-12-30T18:32:10Z",
       "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/high-anon.yaml",
       "status": 200,
-      "bytes": 31853,
-      "parsed": 102,
+      "bytes": 77807,
+      "parsed": 294,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12018,8 +11895,8 @@
       "commit": "2026-12-30T06:51:05Z",
       "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt",
       "status": 200,
-      "bytes": 336210,
-      "parsed": 1634,
+      "bytes": 321930,
+      "parsed": 1557,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12032,8 +11909,8 @@
       "commit": "2026-12-30T06:51:05Z",
       "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt",
       "status": 200,
-      "bytes": 448281,
-      "parsed": 1634,
+      "bytes": 429241,
+      "parsed": 1557,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -12046,7 +11923,7 @@
       "commit": "2026-12-30T06:51:05Z",
       "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/stats.json",
       "status": 200,
-      "bytes": 3099,
+      "bytes": 3097,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -12103,7 +11980,7 @@
       "commit": "2026-12-30T09:31:56Z",
       "url": "https://raw.githubusercontent.com/vincent20240707/free-v2ray-nodes/main/subscriptions.txt",
       "status": 200,
-      "bytes": 2072,
+      "bytes": 2584,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -12221,7 +12098,7 @@
       "commit": "2026-12-30T22:30:40Z",
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub14.txt",
       "status": 200,
-      "bytes": 16395,
+      "bytes": 8617,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -12235,7 +12112,7 @@
       "commit": "2026-12-30T22:30:40Z",
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub15.txt",
       "status": 200,
-      "bytes": 15941,
+      "bytes": 13368,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -12249,7 +12126,7 @@
       "commit": "2026-12-30T22:30:40Z",
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub19.txt",
       "status": 200,
-      "bytes": 15536,
+      "bytes": 10824,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -12263,8 +12140,8 @@
       "commit": "2026-12-30T17:03:26Z",
       "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless.txt",
       "status": 200,
-      "bytes": 5558816,
-      "parsed": 21930,
+      "bytes": 5589070,
+      "parsed": 22063,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12277,8 +12154,8 @@
       "commit": "2026-12-30T17:03:26Z",
       "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless/reality.txt",
       "status": 200,
-      "bytes": 501415,
-      "parsed": 1966,
+      "bytes": 505312,
+      "parsed": 1982,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12291,8 +12168,8 @@
       "commit": "2026-12-30T17:03:26Z",
       "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless/reality-vision.txt",
       "status": 200,
-      "bytes": 399581,
-      "parsed": 1569,
+      "bytes": 402971,
+      "parsed": 1583,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12305,8 +12182,8 @@
       "commit": "2026-12-30T22:23:39Z",
       "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt",
       "status": 200,
-      "bytes": 10629,
-      "parsed": 25,
+      "bytes": 322267,
+      "parsed": 726,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12319,8 +12196,8 @@
       "commit": "2026-12-30T22:23:39Z",
       "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt",
       "status": 200,
-      "bytes": 3662,
-      "parsed": 14,
+      "bytes": 121837,
+      "parsed": 487,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12333,8 +12210,8 @@
       "commit": "2026-12-30T22:23:39Z",
       "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml",
       "status": 200,
-      "bytes": 14107,
-      "parsed": 40,
+      "bytes": 425577,
+      "parsed": 1225,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12347,8 +12224,8 @@
       "commit": "2026-12-30T22:37:36Z",
       "url": "https://raw.githubusercontent.com/mohammadaz2/v2rayConfigsForYou/main/sub/vless.txt",
       "status": 200,
-      "bytes": 115516,
-      "parsed": 330,
+      "bytes": 109355,
+      "parsed": 317,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12361,8 +12238,8 @@
       "commit": "2026-12-30T22:37:36Z",
       "url": "https://raw.githubusercontent.com/mohammadaz2/v2rayConfigsForYou/main/sub/vmess.txt",
       "status": 200,
-      "bytes": 18189,
-      "parsed": 42,
+      "bytes": 18839,
+      "parsed": 44,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12375,8 +12252,8 @@
       "commit": "2026-12-30T22:37:36Z",
       "url": "https://raw.githubusercontent.com/mohammadaz2/v2rayConfigsForYou/main/sub/trojan.txt",
       "status": 200,
-      "bytes": 3769,
-      "parsed": 13,
+      "bytes": 3980,
+      "parsed": 14,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -12431,7 +12308,7 @@
       "commit": "2026-12-30T02:05:11Z",
       "url": "https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/nodes.json",
       "status": 200,
-      "bytes": 385574,
+      "bytes": 383943,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -12446,7 +12323,7 @@
       "commit": "2026-12-30T02:05:11Z",
       "url": "https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/clash.yaml",
       "status": 200,
-      "bytes": 220269,
+      "bytes": 237312,
       "parsed": 600,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -12502,8 +12379,8 @@
       "commit": "2026-12-30T19:59:28Z",
       "url": "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
       "status": 200,
-      "bytes": 29252,
-      "parsed": 159,
+      "bytes": 29304,
+      "parsed": 158,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12516,8 +12393,8 @@
       "commit": "2026-12-30T19:59:28Z",
       "url": "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub",
       "status": 200,
-      "bytes": 43944,
-      "parsed": 159,
+      "bytes": 44268,
+      "parsed": 158,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -12573,8 +12450,8 @@
       "commit": "2026-12-30T18:31:40Z",
       "url": "https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/clash.yaml",
       "status": 200,
-      "bytes": 839093,
-      "parsed": 3071,
+      "bytes": 954988,
+      "parsed": 3366,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12587,8 +12464,8 @@
       "commit": "2026-12-30T18:31:40Z",
       "url": "https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/fast/clash.yaml",
       "status": 200,
-      "bytes": 220075,
-      "parsed": 864,
+      "bytes": 246529,
+      "parsed": 971,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12601,8 +12478,8 @@
       "commit": "2026-12-30T18:31:40Z",
       "url": "https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/v2rayng.txt",
       "status": 200,
-      "bytes": 832088,
-      "parsed": 2867,
+      "bytes": 922148,
+      "parsed": 3156,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -12615,8 +12492,8 @@
       "commit": "2026-12-30T23:03:13Z",
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
       "status": 200,
-      "bytes": 3776649,
-      "parsed": 9035,
+      "bytes": 3824191,
+      "parsed": 9160,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12629,8 +12506,8 @@
       "commit": "2026-12-30T23:03:13Z",
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/clash.yaml",
       "status": 200,
-      "bytes": 2449289,
-      "parsed": 6083,
+      "bytes": 2495668,
+      "parsed": 6197,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12643,8 +12520,8 @@
       "commit": "2026-12-30T23:03:13Z",
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/heavy/clash.yaml",
       "status": 200,
-      "bytes": 1913552,
-      "parsed": 4444,
+      "bytes": 1910902,
+      "parsed": 4440,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12657,8 +12534,8 @@
       "commit": "2026-12-30T19:14:15Z",
       "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash.yaml",
       "status": 200,
-      "bytes": 472112,
-      "parsed": 946,
+      "bytes": 522697,
+      "parsed": 1046,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12671,8 +12548,8 @@
       "commit": "2026-12-30T19:14:15Z",
       "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash-provider.yaml",
       "status": 200,
-      "bytes": 222165,
-      "parsed": 946,
+      "bytes": 250688,
+      "parsed": 1046,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -12685,8 +12562,8 @@
       "commit": "2026-12-30T19:14:15Z",
       "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/sub.txt",
       "status": 200,
-      "bytes": 311496,
-      "parsed": 950,
+      "bytes": 362636,
+      "parsed": 1046,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -12741,7 +12618,7 @@
       "commit": "2026-12-30T13:27:16Z",
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/clash.yaml",
       "status": 200,
-      "bytes": 236790,
+      "bytes": 257129,
       "parsed": 500,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -12755,7 +12632,7 @@
       "commit": "2026-12-30T13:27:16Z",
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/nodes",
       "status": 200,
-      "bytes": 96530,
+      "bytes": 140299,
       "parsed": 500,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -12769,7 +12646,7 @@
       "commit": "2026-12-30T13:27:16Z",
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/sub",
       "status": 200,
-      "bytes": 128708,
+      "bytes": 187068,
       "parsed": 500,
       "transport": "raw-direct",
       "shape": "base64-list",
@@ -12783,7 +12660,7 @@
       "commit": "2026-12-30T06:36:05Z",
       "url": "https://raw.githubusercontent.com/zueston/proxy-hub/main/out/clash.yaml",
       "status": 200,
-      "bytes": 422151,
+      "bytes": 437297,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -12798,7 +12675,7 @@
       "commit": "2026-12-30T06:36:05Z",
       "url": "https://raw.githubusercontent.com/zueston/proxy-hub/main/out/nodes.json",
       "status": 200,
-      "bytes": 188522,
+      "bytes": 193580,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -12930,7 +12807,7 @@
       "commit": "2026-12-30T23:02:09Z",
       "url": "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/clash.yaml",
       "status": 200,
-      "bytes": 32553,
+      "bytes": 32224,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -12944,7 +12821,7 @@
       "commit": "2026-12-30T23:02:09Z",
       "url": "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-nodes.txt",
       "status": 200,
-      "bytes": 12756,
+      "bytes": 12216,
       "parsed": 50,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -13000,8 +12877,8 @@
       "commit": "2026-12-30T18:56:59Z",
       "url": "https://raw.githubusercontent.com/yugezhang27-bit/my-free-nodes/main/clash.yaml",
       "status": 200,
-      "bytes": 28581,
-      "parsed": 31,
+      "bytes": 71164,
+      "parsed": 89,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -13014,8 +12891,8 @@
       "commit": "2026-12-30T19:01:07Z",
       "url": "https://raw.githubusercontent.com/sunmiao4458/free-proxy-airport/main/output/clash.yaml",
       "status": 200,
-      "bytes": 22396,
-      "parsed": 64,
+      "bytes": 24342,
+      "parsed": 68,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -13028,7 +12905,7 @@
       "commit": "2026-12-30T22:53:36Z",
       "url": "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.yaml",
       "status": 200,
-      "bytes": 6653,
+      "bytes": 6726,
       "parsed": 0,
       "transport": "raw-direct",
       "shape": "unknown",
@@ -13057,7 +12934,7 @@
       "commit": "2026-12-30T22:53:36Z",
       "url": "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.txt",
       "status": 200,
-      "bytes": 3665,
+      "bytes": 3715,
       "parsed": 20,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -13071,8 +12948,8 @@
       "commit": "2026-12-30T22:47:56Z",
       "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash.yaml",
       "status": 200,
-      "bytes": 82013,
-      "parsed": 277,
+      "bytes": 81543,
+      "parsed": 263,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -13085,8 +12962,8 @@
       "commit": "2026-12-30T22:47:56Z",
       "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-ai.yaml",
       "status": 200,
-      "bytes": 68947,
-      "parsed": 237,
+      "bytes": 66643,
+      "parsed": 213,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -13099,8 +12976,8 @@
       "commit": "2026-12-30T22:47:56Z",
       "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-stable.yaml",
       "status": 200,
-      "bytes": 55428,
-      "parsed": 181,
+      "bytes": 54751,
+      "parsed": 174,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -13113,7 +12990,7 @@
       "commit": "2026-12-30T03:39:09Z",
       "url": "https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-clash.yaml",
       "status": 200,
-      "bytes": 79226,
+      "bytes": 91135,
       "parsed": 200,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -13127,7 +13004,7 @@
       "commit": "2026-12-30T03:39:09Z",
       "url": "https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-v2ray.txt",
       "status": 200,
-      "bytes": 79309,
+      "bytes": 83269,
       "parsed": 200,
       "transport": "raw-direct",
       "shape": "base64-list",
@@ -13141,7 +13018,7 @@
       "commit": "2026-12-30T03:39:09Z",
       "url": "https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-v2ray-plain.txt",
       "status": 200,
-      "bytes": 59480,
+      "bytes": 62451,
       "parsed": 200,
       "transport": "raw-direct",
       "shape": "uri-list",
@@ -13241,7 +13118,7 @@
       "commit": "2026-12-30T13:29:58Z",
       "url": "https://raw.githubusercontent.com/owenlee3/my-nodes/main/output/clash.yaml",
       "status": 200,
-      "bytes": 45682,
+      "bytes": 44447,
       "parsed": 150,
       "transport": "raw-direct",
       "shape": "clash-yaml",
@@ -13299,8 +13176,8 @@
       "commit": "2026-12-30T22:26:20Z",
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
       "status": 200,
-      "bytes": 6121,
-      "parsed": 34,
+      "bytes": 7706,
+      "parsed": 42,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -13313,8 +13190,8 @@
       "commit": "2026-12-30T22:26:20Z",
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
       "status": 200,
-      "bytes": 3320,
-      "parsed": 4,
+      "bytes": 3460,
+      "parsed": 3,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -13341,8 +13218,8 @@
       "commit": "2026-12-30T21:47:06Z",
       "url": "https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/submerge/converted.txt",
       "status": 200,
-      "bytes": 1474093,
-      "parsed": 3643,
+      "bytes": 1470413,
+      "parsed": 3617,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -13355,8 +13232,8 @@
       "commit": "2026-12-30T21:47:06Z",
       "url": "https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/submerge/US.txt",
       "status": 200,
-      "bytes": 322121,
-      "parsed": 727,
+      "bytes": 328265,
+      "parsed": 732,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -13369,8 +13246,8 @@
       "commit": "2026-12-30T21:47:06Z",
       "url": "https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/submerge/IR.txt",
       "status": 200,
-      "bytes": 84493,
-      "parsed": 204,
+      "bytes": 90141,
+      "parsed": 212,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -13440,8 +13317,8 @@
       "commit": "2026-12-30T21:34:57Z",
       "url": "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt",
       "status": 200,
-      "bytes": 280752,
-      "parsed": 937,
+      "bytes": 259748,
+      "parsed": 857,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -13454,8 +13331,8 @@
       "commit": "2026-12-30T21:34:57Z",
       "url": "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt",
       "status": 200,
-      "bytes": 210563,
-      "parsed": 937,
+      "bytes": 194810,
+      "parsed": 857,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -13468,8 +13345,8 @@
       "commit": "2026-12-30T12:00:15Z",
       "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
       "status": 200,
-      "bytes": 1219,
-      "parsed": 3,
+      "bytes": 3039,
+      "parsed": 8,
       "transport": "raw-direct",
       "shape": "clash-yaml",
       "attempts_tried": 1
@@ -13482,8 +13359,8 @@
       "commit": "2026-12-30T12:00:15Z",
       "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt",
       "status": 200,
-      "bytes": 868,
-      "parsed": 3,
+      "bytes": 2168,
+      "parsed": 8,
       "transport": "raw-direct",
       "shape": "uri-list",
       "attempts_tried": 1
@@ -13496,8 +13373,8 @@
       "commit": "2026-12-30T12:00:15Z",
       "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt",
       "status": 200,
-      "bytes": 1161,
-      "parsed": 3,
+      "bytes": 2893,
+      "parsed": 8,
       "transport": "raw-direct",
       "shape": "base64-list",
       "attempts_tried": 1
@@ -13566,7 +13443,7 @@
       "commit": "2026-12-30T19:22:04Z",
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub3.txt",
       "status": 200,
-      "bytes": 36520,
+      "bytes": 38024,
       "parsed": 100,
       "transport": "raw-direct",
       "shape": "base64-list",
@@ -13580,7 +13457,7 @@
       "commit": "2026-12-30T19:22:04Z",
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt",
       "status": 200,
-      "bytes": 33672,
+      "bytes": 33796,
       "parsed": 100,
       "transport": "raw-direct",
       "shape": "base64-list",
@@ -13594,7 +13471,7 @@
       "commit": "2026-12-30T19:22:04Z",
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub2.txt",
       "status": 200,
-      "bytes": 32252,
+      "bytes": 31284,
       "parsed": 100,
       "transport": "raw-direct",
       "shape": "base64-list",
@@ -13603,93 +13480,81 @@
   ],
   "registry": {
     "total": 60,
-    "refreshed": 58,
+    "refreshed": 60,
     "added": [
-      "vincent20240707/free-v2ray-nodes",
       "sakha1370/OpenRay",
-      "Leechuihui/FreeHarbor",
       "free-nodes/clashfree",
       "zueston/proxy-hub",
       "yafeisun/v2raynode",
-      "sunmiao4458/free-proxy-airport",
+      "yugezhang27-bit/my-free-nodes",
       "wenxig/free-nodes-sub",
       "hbc1997/nodefusion",
       "hproxy-com/n8n-nodes-hproxy",
       "Aethersailor/Custom_OpenClash_Rules",
-      "zhuhaiuk/free-nodes",
       "SnapdragonLee/SystemProxy",
-      "v2raydog-node/free-nodes"
+      "v2raydog-node/free-nodes",
+      "yuluo688/clash-hot-countries"
     ],
     "removed": [
       {
-        "repo": "kasesm/Free-Config",
-        "reason": "forgotten_unverified",
-        "at": "2026-12-30T23:05:58.335Z"
-      },
-      {
-        "repo": "wzmwayne/proxy-node",
-        "reason": "forgotten_unverified",
-        "at": "2026-12-30T23:05:58.335Z"
-      },
-      {
         "repo": "sakha1370/OpenRay",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "zueston/proxy-hub",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "yafeisun/v2raynode",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "hproxy-com/n8n-nodes-hproxy",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "SnapdragonLee/SystemProxy",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "Aethersailor/Custom_OpenClash_Rules",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "free-nodes/clashfree",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
-      },
-      {
-        "repo": "v2raydog-node/free-nodes",
-        "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "hbc1997/nodefusion",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "wenxig/free-nodes-sub",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
-        "repo": "yugezhang27-bit/my-free-nodes",
+        "repo": "v2raydog-node/free-nodes",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
       },
       {
         "repo": "yuluo688/clash-hot-countries",
         "reason": "evicted_max_sources",
-        "at": "2026-12-30T23:05:58.335Z"
+        "at": "2026-12-31T04:10:12.222Z"
+      },
+      {
+        "repo": "zhuhaiuk/free-nodes",
+        "reason": "evicted_max_sources",
+        "at": "2026-12-31T04:10:12.222Z"
       }
     ],
     "evicted": [
@@ -13700,11 +13565,11 @@
       "SnapdragonLee/SystemProxy",
       "Aethersailor/Custom_OpenClash_Rules",
       "free-nodes/clashfree",
-      "v2raydog-node/free-nodes",
       "hbc1997/nodefusion",
       "wenxig/free-nodes-sub",
-      "yugezhang27-bit/my-free-nodes",
-      "yuluo688/clash-hot-countries"
+      "v2raydog-node/free-nodes",
+      "yuluo688/clash-hot-countries",
+      "zhuhaiuk/free-nodes"
     ],
     "unverified": [],
     "note": "removed = 本轮被请出花名册的源（stale/404/archived/连续未验证/超上限）"
